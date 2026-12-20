@@ -2,8 +2,8 @@ module.exports = {
   main: {
     name: 'Menu',
     shortDesc: 'Wróć do menu głównego.',
-    desc: '{info} • **O **\n> Zacznij integrować swoje media społecznościowe z Discordem w łatwy sposób. To jest Disping.\n\n**{award} • Credits**\n{allCredits}\n...I wszystkich naszych [\\`tłumaczów\\`](https://cdn.ch1ll.dev/r/translators. ng)!\n\n**{robot} • Inne Boty Ch1llDev**\n{allBots}\n\n**{discord} • Dołącz do naszej społeczności! *\n> Dołącz do naszego [\\`Serwera Discord\\`]({support}) o wsparcie lub porozmawiaj z naszą społecznością.',
-    footer: 'Designed by Jake McQuade',
+    desc: '**Pierwsze kroki**\nZacznij łączyć swoje media społecznościowe z Discordem. W prosty sposób. To jest Disping.\n\n**Kroki**\n- Zaloguj się do [panelu]({dashboard}).\n - Wybierz swój serwer.\n- Śledź za darmo do {accounts} kont na każdej platformie.\n\n**Nadal potrzebujesz pomocy?**\nDołącz do naszego [serwera Discord]({support}), aby uzyskać pomoc lub porozmawiać ze społecznością.\n\n**Twórcy**\n{credits}',
+    footer: 'Zaprojektowane przez Jake McQuade',
   },
   feedback: {
     name: 'Opinia',
@@ -12,6 +12,8 @@ module.exports = {
   buttons: {
     invite: 'Zaproś',
     website: 'Strona',
+    docs: 'Dokumentacja',
+    vote: 'Głosuj',
     feedback: 'Opinia',
   },
 };
