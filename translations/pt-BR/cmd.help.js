@@ -1,17 +1,19 @@
 module.exports = {
   main: {
     name: 'Menu',
-    shortDesc: 'Return to the main menu.',
-    desc: "**Getting Started**\nStart integrating your socials to Discord. The easy way. That's Disping.\n\n**Steps**\n- Login to the [dashboard]({dashboard}).\n - Select your server.\n- Enjoy 32 users you can add.\n\n**Still need help?**\nFeel free to join our [Discord server]({support}) for support, or to talk to the community.\n\n**Credits**\n{credits}",
-    footer: 'Designed by Jake McQuade',
+    shortDesc: 'Voltar ao menu principal.',
+    desc: '**Primeiros passos**\nComece a integrar suas redes sociais ao Discord. Do jeito fácil. Isso é o Disping.\n\n**Passos**\n- Entre no [painel]({dashboard}).\n - Selecione seu servidor.\n- Acompanhe até {accounts} contas por plataforma de graça.\n\n**Ainda precisa de ajuda?**\nEntre no nosso [servidor do Discord]({support}) para receber suporte ou conversar com a comunidade.\n\n**Créditos**\n{credits}',
+    footer: 'Criado por Jake McQuade',
   },
   feedback: {
     name: 'Feedback',
-    message: 'Message',
+    message: 'Mensagem',
   },
   buttons: {
-    invite: 'Invite',
-    website: 'Website',
+    invite: 'Convidar',
+    website: 'Site',
+    docs: 'Documentação',
+    vote: 'Votar',
     feedback: 'Feedback',
   },
 };
