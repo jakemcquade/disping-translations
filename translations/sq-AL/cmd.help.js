@@ -1,17 +1,19 @@
 module.exports = {
-  main: {
-    name: 'Menu',
-    shortDesc: 'Kthehuni në menunë kryesore.',
-    desc: '{info} • **Rreth Disping**\n> Filloni të integroni rrjetet tuaja sociale në Discord. Mënyra e lehtë. Ky është Disping.\n\n**{award} • Kredite**\n{allCredits}\n...Dhe të gjithë [\\`përkthyesit\\`] tanë (https://cdn.ch1ll.dev/r/translators.png)!\n\n**{robot} • Bots të tjerë të Ch1llDev**\n{allBots}\n\n**{discord} • Bashkohuni me komunitetin tonë!**\n> Mos ngurroni të bashkoheni me [\\`Discord server\\`]({support}) për mbështetje ose për të folur me komunitetin.',
-    footer: 'Designed by Jake McQuade',
-  },
-  feedback: {
-    name: 'Vlerësim',
-    message: 'Mesazh',
-  },
-  buttons: {
-    invite: 'Ftesa',
-    website: 'Faqe interneti',
-    feedback: 'Vlerësim',
-  },
+    main: {
+        name: "Menyja",
+        shortDesc: "Kthehu te menyja kryesore.",
+        desc: "**Si të fillosh**\nLidh rrjetet e tua sociale me Discord. Në mënyrën e lehtë. Ky është Disping.\n\n**Hapat**\n- Hyr në [panel]({dashboard}).\n - Zgjidh serverin tënd.\n- Ndiq falas deri në {accounts} llogari për platformë.\n\n**Të duhet ende ndihmë?**\nBashkohu me [serverin tonë në Discord]({support}) për ndihmë ose për të biseduar me komunitetin.\n\n**Kreditet**\n{credits}",
+        footer: "Projektuar nga Jake McQuade"
+    },
+    feedback: {
+        name: "Komente",
+        message: "Mesazh"
+    },
+    buttons: {
+        invite: "Fto",
+        website: "Faqja",
+        docs: "Dokumentimi",
+        vote: "Voto",
+        feedback: "Komente"
+    }
 };

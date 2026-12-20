@@ -1,17 +1,19 @@
 module.exports = {
-  main: {
-    name: 'Menú',
-    shortDesc: 'Volver al menú principal.',
-    desc: "{info} • **About**\n> Start integrating your socials to Discord. The easy way. That's Disping.\n\n**{award} • Credits**\n{allCredits}\n...And all our [`translators`](https://cdn.ch1ll.dev/r/translators.png)!\n\n**{robot} • Ch1llDev's Other Bots**\n{allBots}\n\n**{discord} • Join Our Community!**\n> Feel free to join our [`Discord server`]({support}) for support, or to talk to the community.",
-    footer: 'Designed by Jake McQuade',
-  },
-  feedback: {
-    name: 'Comentarios',
-    message: 'Mensaje',
-  },
-  buttons: {
-    invite: 'Invitar',
-    website: 'Sitio Web',
-    feedback: 'Comentarios',
-  },
+    main: {
+        name: "Menú",
+        shortDesc: "Volver al menú principal.",
+        desc: "**Primeros pasos**\nEmpieza a conectar tus redes sociales con Discord. De la forma fácil. Eso es Disping.\n\n**Pasos**\n- Inicia sesión en el [panel]({dashboard}).\n - Selecciona tu servidor.\n- Sigue hasta {accounts} cuentas por plataforma gratis.\n\n**¿Aún necesitas ayuda?**\nÚnete a nuestro [servidor de Discord]({support}) para recibir ayuda o hablar con la comunidad.\n\n**Créditos**\n{credits}",
+        footer: "Diseñado por Jake McQuade"
+    },
+    feedback: {
+        name: "Comentarios",
+        message: "Mensaje"
+    },
+    buttons: {
+        invite: "Invitar",
+        website: "Sitio web",
+        docs: "Documentación",
+        vote: "Votar",
+        feedback: "Comentarios"
+    }
 };
