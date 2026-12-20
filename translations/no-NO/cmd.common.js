@@ -1,8 +1,8 @@
 module.exports = {
   guild_only:
-    'This command is guild only. Please join a server with Disping in it or invite Disping to your own server.',
+    'Denne kommandoen fungerer bare på servere. Bli med på en server med Disping, eller inviter Disping til din egen server.',
   vote_required:
-    'This command requires you to vote before you can use it! Most of the time we limit commands to vote only when it costs us money if we use the api too much. You can vote by clicking below!\n{url}',
+    'Du må stemme før du kan bruke denne kommandoen! Vanligvis begrenser vi kommandoer til de som stemmer når mye API-bruk koster oss penger. Stem via lenken nedenfor!\n{url}',
   error:
-    'Sorry, something went wrong. Please join the [Discord server]({support}), create a new forum post, and send the following error.\n```{error}```',
+    'Beklager, noe gikk galt. Bli med på [Discord-serveren]({support}), lag et nytt foruminnlegg og send følgende feil.\n```{error}```',
 };
