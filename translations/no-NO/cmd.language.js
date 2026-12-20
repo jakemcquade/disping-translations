@@ -1,3 +1,3 @@
 module.exports = {
-  reply: '{alert} • Språk oppdatert til **{language}**. Takk for at du bruker Disping!',
+  reply: '{alert} • Språket er endret til **{language}**. Takk for at du bruker Disping!',
 };
