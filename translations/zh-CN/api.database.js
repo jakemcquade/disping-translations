@@ -70,10 +70,44 @@ module.exports = {
         portal_failed: "无法打开账单页面。请一分钟后重试。",
         cancel_before_delete: "删除数据前，请先在“管理账单”中取消你的 Premium 订阅。"
     },
+    validation: {
+        social_missing: "请选择要追踪的平台。",
+        social_invalid: "平台无效。",
+        social_unknown: "无效的平台。",
+        author_max: "作者不能超过 256 个字符。",
+        author_url_invalid: "作者 URL 必须是有效的 URL 或 {author.avatar}。",
+        author_url_max: "作者 URL 不能超过 256 个字符。",
+        title_max: "标题不能超过 256 个字符。",
+        description_max: "描述不能超过 4096 个字符。",
+        footer_max: "页脚不能超过 1024 个字符。",
+        thumbnail_invalid: "缩略图必须是 https:// 开头的 URL 或 {author.avatar}。",
+        thumbnail_max: "缩略图 URL 不能超过 512 个字符。",
+        keywords_max: "关键词不能超过 500 个字符。",
+        blocked_keywords_max: "屏蔽关键词不能超过 500 个字符。",
+        color_invalid: "颜色无效或不受支持。",
+        content_type_required: "请至少选择一种需要通知的内容类型。",
+        channel_invalid: "请选择一个有效的频道来发送帖子。如果你使用新的 Webhook 系统，它将作为备用选项。",
+        username_invalid: "请输入 1–50 个字符的有效用户名。",
+        role_invalid: "请选择一个有效的提及身份组。",
+        message_min: "消息至少需要 5 个字符。",
+        message_max: "消息不能超过 1500 个字符。",
+        webhook_url: "Webhook 必须是有效的 URL。",
+        webhook_max: "Webhook URL 不能超过 250 个字符。",
+        webhook_discord: "Webhook URL 必须是有效的 Discord Webhook。",
+        name_empty: "名称不能为空。",
+        name_max: "名称不能超过 {max} 个字符。",
+        name_blocked: "不允许使用此名称。",
+        avatar_type: "头像必须是 PNG、JPEG、WebP 或 GIF 图片。",
+        avatar_size: "头像不能超过 256 KB。",
+        bio_max: "简介不能超过 {max} 个字符。"
+    },
     identity: {
         ratelimit_retry: "Discord 正在限制此更改。请 {seconds} 秒后重试。",
         ratelimit: "Discord 正在限制此更改。请稍后重试。",
         too_fast: "你的更改太频繁了。请几秒后重试。",
-        rejected: "Discord 拒绝了此更改。请重试。"
+        rejected: "Discord 拒绝了此更改。请重试。",
+        missing_nickname_permission: "Disping 需要在此服务器中拥有“更改昵称”权限。",
+        invalid_image: "Discord 无法使用这张图片。",
+        reset_partial: "已移除头像和简介。Disping 需要“更改昵称”权限才能移除其昵称，或者你可以在服务器设置中重置。"
     }
 };

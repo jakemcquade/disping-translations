@@ -70,10 +70,44 @@ module.exports = {
         portal_failed: "Não foi possível abrir a cobrança. Tente novamente em um minuto.",
         cancel_before_delete: "Cancele sua assinatura Premium em \"Gerenciar cobrança\" antes de excluir seus dados."
     },
+    validation: {
+        social_missing: "Selecione uma rede social para acompanhar.",
+        social_invalid: "A rede social é inválida.",
+        social_unknown: "Rede social inválida.",
+        author_max: "O autor não pode ter mais de 256 caracteres.",
+        author_url_invalid: "A URL do autor deve ser uma URL válida ou {author.avatar}.",
+        author_url_max: "A URL do autor não pode ter mais de 256 caracteres.",
+        title_max: "O título não pode ter mais de 256 caracteres.",
+        description_max: "A descrição não pode ter mais de 4096 caracteres.",
+        footer_max: "O rodapé não pode ter mais de 1024 caracteres.",
+        thumbnail_invalid: "A miniatura deve ser uma URL https:// ou {author.avatar}.",
+        thumbnail_max: "A URL da miniatura não pode ter mais de 512 caracteres.",
+        keywords_max: "As palavras-chave não podem ter mais de 500 caracteres.",
+        blocked_keywords_max: "As palavras-chave bloqueadas não podem ter mais de 500 caracteres.",
+        color_invalid: "Cor inválida ou não suportada.",
+        content_type_required: "Selecione pelo menos um tipo de conteúdo para receber notificações.",
+        channel_invalid: "Selecione um canal válido para enviar as publicações. Se você usa o novo sistema de webhooks, ele serve como alternativa.",
+        username_invalid: "Digite um nome de usuário válido, entre 1 e 50 caracteres.",
+        role_invalid: "Selecione um cargo válido para mencionar.",
+        message_min: "A mensagem deve ter pelo menos 5 caracteres.",
+        message_max: "A mensagem não pode ter mais de 1500 caracteres.",
+        webhook_url: "O webhook deve ser uma URL válida.",
+        webhook_max: "A URL do webhook não pode ter mais de 250 caracteres.",
+        webhook_discord: "A URL do webhook deve ser um webhook válido do Discord.",
+        name_empty: "O nome não pode ficar vazio.",
+        name_max: "O nome não pode ter mais de {max} caracteres.",
+        name_blocked: "Este nome não é permitido.",
+        avatar_type: "O avatar deve ser uma imagem PNG, JPEG, WebP ou GIF.",
+        avatar_size: "O avatar deve ter no máximo 256 KB.",
+        bio_max: "A bio não pode ter mais de {max} caracteres."
+    },
     identity: {
         ratelimit_retry: "O Discord está limitando esta alteração. Tente novamente em {seconds} segundos.",
         ratelimit: "O Discord está limitando esta alteração. Tente novamente mais tarde.",
         too_fast: "Você está alterando isso rápido demais. Tente novamente em alguns segundos.",
-        rejected: "O Discord recusou a alteração. Tente novamente."
+        rejected: "O Discord recusou a alteração. Tente novamente.",
+        missing_nickname_permission: "O Disping precisa da permissão \"Alterar apelido\" neste servidor.",
+        invalid_image: "O Discord não conseguiu usar esta imagem.",
+        reset_partial: "O avatar e a bio foram removidos. O Disping precisa da permissão \"Alterar apelido\" para remover o apelido, ou você pode redefini-lo nas configurações do servidor."
     }
 };

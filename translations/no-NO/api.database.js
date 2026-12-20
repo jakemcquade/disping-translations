@@ -70,10 +70,44 @@ module.exports = {
         portal_failed: "Kunne ikke åpne fakturering. Prøv igjen om et minutt.",
         cancel_before_delete: "Avslutt Premium-abonnementet ditt under Administrer fakturering før du sletter dataene dine."
     },
+    validation: {
+        social_missing: "Velg en plattform du vil følge.",
+        social_invalid: "Plattformen er ugyldig.",
+        social_unknown: "Ugyldig plattform.",
+        author_max: "Forfatter kan ikke være lengre enn 256 tegn.",
+        author_url_invalid: "Forfatter-URL-en må være en gyldig URL eller {author.avatar}.",
+        author_url_max: "Forfatter-URL-en kan ikke være lengre enn 256 tegn.",
+        title_max: "Tittelen kan ikke være lengre enn 256 tegn.",
+        description_max: "Beskrivelsen kan ikke være lengre enn 4096 tegn.",
+        footer_max: "Bunnteksten kan ikke være lengre enn 1024 tegn.",
+        thumbnail_invalid: "Miniatyrbildet må være en https://-URL eller {author.avatar}.",
+        thumbnail_max: "URL-en til miniatyrbildet kan ikke være lengre enn 512 tegn.",
+        keywords_max: "Nøkkelordene kan ikke være lengre enn 500 tegn.",
+        blocked_keywords_max: "De blokkerte nøkkelordene kan ikke være lengre enn 500 tegn.",
+        color_invalid: "Ugyldig eller ikke-støttet farge.",
+        content_type_required: "Velg minst én type innhold å varsle om.",
+        channel_invalid: "Velg en gyldig kanal å sende innlegg til. Hvis du bruker det nye webhook-systemet, fungerer den som reserve.",
+        username_invalid: "Skriv inn et gyldig brukernavn på 1–50 tegn.",
+        role_invalid: "Velg en gyldig rolle å pinge.",
+        message_min: "Meldingen må være minst 5 tegn.",
+        message_max: "Meldingen kan ikke være lengre enn 1500 tegn.",
+        webhook_url: "Webhooken må være en gyldig URL.",
+        webhook_max: "Webhook-URL-en kan ikke være lengre enn 250 tegn.",
+        webhook_discord: "Webhook-URL-en må være en gyldig Discord-webhook.",
+        name_empty: "Navnet kan ikke være tomt.",
+        name_max: "Navnet kan ikke være lengre enn {max} tegn.",
+        name_blocked: "Dette navnet er ikke tillatt.",
+        avatar_type: "Avataren må være et PNG-, JPEG-, WebP- eller GIF-bilde.",
+        avatar_size: "Avataren må være 256 KB eller mindre.",
+        bio_max: "Bioen kan ikke være lengre enn {max} tegn."
+    },
     identity: {
         ratelimit_retry: "Discord begrenser denne endringen. Prøv igjen om {seconds} sekunder.",
         ratelimit: "Discord begrenser denne endringen. Prøv igjen senere.",
         too_fast: "Du endrer dette for raskt. Prøv igjen om noen sekunder.",
-        rejected: "Discord avviste endringen. Prøv igjen."
+        rejected: "Discord avviste endringen. Prøv igjen.",
+        missing_nickname_permission: "Disping trenger tillatelsen Endre kallenavn på denne serveren.",
+        invalid_image: "Discord kunne ikke bruke dette bildet.",
+        reset_partial: "Avataren og bioen er fjernet. Disping trenger tillatelsen Endre kallenavn for å fjerne kallenavnet sitt, eller du kan tilbakestille det i serverinnstillingene."
     }
 };

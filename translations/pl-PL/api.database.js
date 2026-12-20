@@ -70,10 +70,44 @@ module.exports = {
         portal_failed: "Nie udało się otworzyć płatności. Spróbuj ponownie za minutę.",
         cancel_before_delete: "Anuluj subskrypcję Premium w sekcji Zarządzaj płatnościami, zanim usuniesz swoje dane."
     },
+    validation: {
+        social_missing: "Wybierz platformę do śledzenia.",
+        social_invalid: "Platforma jest nieprawidłowa.",
+        social_unknown: "Nieprawidłowa platforma.",
+        author_max: "Autor może mieć maksymalnie 256 znaków.",
+        author_url_invalid: "URL autora musi być prawidłowym adresem URL lub {author.avatar}.",
+        author_url_max: "URL autora może mieć maksymalnie 256 znaków.",
+        title_max: "Tytuł może mieć maksymalnie 256 znaków.",
+        description_max: "Opis może mieć maksymalnie 4096 znaków.",
+        footer_max: "Stopka może mieć maksymalnie 1024 znaki.",
+        thumbnail_invalid: "Miniatura musi być adresem https:// lub {author.avatar}.",
+        thumbnail_max: "URL miniatury może mieć maksymalnie 512 znaków.",
+        keywords_max: "Słowa kluczowe mogą mieć maksymalnie 500 znaków.",
+        blocked_keywords_max: "Zablokowane słowa kluczowe mogą mieć maksymalnie 500 znaków.",
+        color_invalid: "Nieprawidłowy lub nieobsługiwany kolor.",
+        content_type_required: "Wybierz co najmniej jeden rodzaj treści do powiadomień.",
+        channel_invalid: "Wybierz prawidłowy kanał, na który będą wysyłane posty. Jeśli używasz nowego systemu webhooków, służy on jako opcja zapasowa.",
+        username_invalid: "Wpisz prawidłową nazwę użytkownika (1–50 znaków).",
+        role_invalid: "Wybierz prawidłową rolę do oznaczenia.",
+        message_min: "Wiadomość musi mieć co najmniej 5 znaków.",
+        message_max: "Wiadomość może mieć maksymalnie 1500 znaków.",
+        webhook_url: "Webhook musi być prawidłowym adresem URL.",
+        webhook_max: "URL webhooka może mieć maksymalnie 250 znaków.",
+        webhook_discord: "URL webhooka musi być prawidłowym webhookiem Discorda.",
+        name_empty: "Nazwa nie może być pusta.",
+        name_max: "Nazwa może mieć maksymalnie {max} znaków.",
+        name_blocked: "Ta nazwa jest niedozwolona.",
+        avatar_type: "Awatar musi być obrazem PNG, JPEG, WebP lub GIF.",
+        avatar_size: "Awatar może mieć maksymalnie 256 KB.",
+        bio_max: "Bio może mieć maksymalnie {max} znaków."
+    },
     identity: {
         ratelimit_retry: "Discord ogranicza tę zmianę. Spróbuj ponownie za {seconds} s.",
         ratelimit: "Discord ogranicza tę zmianę. Spróbuj ponownie później.",
         too_fast: "Zmieniasz to zbyt szybko. Spróbuj ponownie za kilka sekund.",
-        rejected: "Discord odrzucił zmianę. Spróbuj ponownie."
+        rejected: "Discord odrzucił zmianę. Spróbuj ponownie.",
+        missing_nickname_permission: "Disping potrzebuje uprawnienia Zmiana pseudonimu na tym serwerze.",
+        invalid_image: "Discord nie mógł użyć tego obrazu.",
+        reset_partial: "Usunięto awatar i bio. Disping potrzebuje uprawnienia Zmiana pseudonimu, aby usunąć swój pseudonim, albo zresetuj go w ustawieniach serwera."
     }
 };

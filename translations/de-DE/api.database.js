@@ -70,10 +70,44 @@ module.exports = {
         portal_failed: "Die Abrechnung konnte nicht geöffnet werden. Bitte versuche es in einer Minute erneut.",
         cancel_before_delete: "Kündige dein Premium-Abo unter „Abrechnung verwalten“, bevor du deine Daten löschst."
     },
+    validation: {
+        social_missing: "Bitte wähle eine Plattform aus, die verfolgt werden soll.",
+        social_invalid: "Die Plattform ist ungültig.",
+        social_unknown: "Ungültige Plattform.",
+        author_max: "Der Autor darf höchstens 256 Zeichen lang sein.",
+        author_url_invalid: "Die Autor-URL muss eine gültige URL oder {author.avatar} sein.",
+        author_url_max: "Die Autor-URL darf höchstens 256 Zeichen lang sein.",
+        title_max: "Der Titel darf höchstens 256 Zeichen lang sein.",
+        description_max: "Die Beschreibung darf höchstens 4096 Zeichen lang sein.",
+        footer_max: "Die Fußzeile darf höchstens 1024 Zeichen lang sein.",
+        thumbnail_invalid: "Das Vorschaubild muss eine https://-URL oder {author.avatar} sein.",
+        thumbnail_max: "Die Vorschaubild-URL darf höchstens 512 Zeichen lang sein.",
+        keywords_max: "Die Schlüsselwörter dürfen höchstens 500 Zeichen lang sein.",
+        blocked_keywords_max: "Die blockierten Schlüsselwörter dürfen höchstens 500 Zeichen lang sein.",
+        color_invalid: "Ungültige oder nicht unterstützte Farbe.",
+        content_type_required: "Wähle mindestens eine Art von Inhalt aus, über die benachrichtigt werden soll.",
+        channel_invalid: "Bitte wähle einen gültigen Kanal für die Beiträge aus. Wenn du das neue Webhook-System nutzt, dient er als Ausweichoption.",
+        username_invalid: "Bitte gib einen gültigen Benutzernamen mit 1–50 Zeichen ein.",
+        role_invalid: "Bitte wähle eine gültige Rolle zum Pingen aus.",
+        message_min: "Die Nachricht muss mindestens 5 Zeichen lang sein.",
+        message_max: "Die Nachricht darf höchstens 1500 Zeichen lang sein.",
+        webhook_url: "Der Webhook muss eine gültige URL sein.",
+        webhook_max: "Die Webhook-URL darf höchstens 250 Zeichen lang sein.",
+        webhook_discord: "Die Webhook-URL muss ein gültiger Discord-Webhook sein.",
+        name_empty: "Der Name darf nicht leer sein.",
+        name_max: "Der Name darf höchstens {max} Zeichen lang sein.",
+        name_blocked: "Dieser Name ist nicht erlaubt.",
+        avatar_type: "Der Avatar muss ein PNG-, JPEG-, WebP- oder GIF-Bild sein.",
+        avatar_size: "Der Avatar darf höchstens 256 KB groß sein.",
+        bio_max: "Die Bio darf höchstens {max} Zeichen lang sein."
+    },
     identity: {
         ratelimit_retry: "Discord begrenzt diese Änderung gerade. Versuche es in {seconds} Sekunden erneut.",
         ratelimit: "Discord begrenzt diese Änderung gerade. Versuche es später erneut.",
         too_fast: "Du änderst das zu schnell. Versuche es in ein paar Sekunden erneut.",
-        rejected: "Discord hat die Änderung abgelehnt. Bitte versuche es erneut."
+        rejected: "Discord hat die Änderung abgelehnt. Bitte versuche es erneut.",
+        missing_nickname_permission: "Disping braucht auf diesem Server die Berechtigung „Nickname ändern“.",
+        invalid_image: "Discord konnte dieses Bild nicht verwenden.",
+        reset_partial: "Avatar und Bio wurden entfernt. Disping braucht die Berechtigung „Nickname ändern“, um seinen Nickname zu entfernen, oder du setzt ihn in den Servereinstellungen zurück."
     }
 };

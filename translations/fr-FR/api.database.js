@@ -70,10 +70,44 @@ module.exports = {
         portal_failed: "Impossible d'ouvrir la facturation. Réessayez dans une minute.",
         cancel_before_delete: "Annulez votre abonnement Premium depuis « Gérer la facturation » avant de supprimer vos données."
     },
+    validation: {
+        social_missing: "Veuillez choisir un réseau social à suivre.",
+        social_invalid: "Le réseau social est invalide.",
+        social_unknown: "Réseau social invalide.",
+        author_max: "L'auteur ne peut pas dépasser 256 caractères.",
+        author_url_invalid: "L'URL de l'auteur doit être une URL valide ou {author.avatar}.",
+        author_url_max: "L'URL de l'auteur ne peut pas dépasser 256 caractères.",
+        title_max: "Le titre ne peut pas dépasser 256 caractères.",
+        description_max: "La description ne peut pas dépasser 4096 caractères.",
+        footer_max: "Le pied de page ne peut pas dépasser 1024 caractères.",
+        thumbnail_invalid: "La miniature doit être une URL https:// ou {author.avatar}.",
+        thumbnail_max: "L'URL de la miniature ne peut pas dépasser 512 caractères.",
+        keywords_max: "Les mots-clés ne peuvent pas dépasser 500 caractères.",
+        blocked_keywords_max: "Les mots-clés bloqués ne peuvent pas dépasser 500 caractères.",
+        color_invalid: "Couleur invalide ou non prise en charge.",
+        content_type_required: "Choisissez au moins un type de contenu pour les notifications.",
+        channel_invalid: "Veuillez choisir un salon valide où envoyer les publications. Si vous utilisez le nouveau système de webhooks, il sert de solution de secours.",
+        username_invalid: "Veuillez saisir un nom d'utilisateur valide, entre 1 et 50 caractères.",
+        role_invalid: "Veuillez choisir un rôle valide à mentionner.",
+        message_min: "Le message doit contenir au moins 5 caractères.",
+        message_max: "Le message ne peut pas dépasser 1500 caractères.",
+        webhook_url: "Le webhook doit être une URL valide.",
+        webhook_max: "L'URL du webhook ne peut pas dépasser 250 caractères.",
+        webhook_discord: "L'URL du webhook doit être un webhook Discord valide.",
+        name_empty: "Le nom ne peut pas être vide.",
+        name_max: "Le nom ne peut pas dépasser {max} caractères.",
+        name_blocked: "Ce nom n'est pas autorisé.",
+        avatar_type: "L'avatar doit être une image PNG, JPEG, WebP ou GIF.",
+        avatar_size: "L'avatar doit faire 256 Ko ou moins.",
+        bio_max: "La bio ne peut pas dépasser {max} caractères."
+    },
     identity: {
         ratelimit_retry: "Discord limite cette modification. Réessayez dans {seconds} secondes.",
         ratelimit: "Discord limite cette modification. Réessayez plus tard.",
         too_fast: "Vous modifiez cela trop vite. Réessayez dans quelques secondes.",
-        rejected: "Discord a refusé la modification. Veuillez réessayer."
+        rejected: "Discord a refusé la modification. Veuillez réessayer.",
+        missing_nickname_permission: "Disping a besoin de la permission « Changer le pseudo » sur ce serveur.",
+        invalid_image: "Discord n'a pas pu utiliser cette image.",
+        reset_partial: "L'avatar et la bio ont été retirés. Disping a besoin de la permission « Changer le pseudo » pour retirer son pseudo, ou vous pouvez le réinitialiser dans les paramètres du serveur."
     }
 };

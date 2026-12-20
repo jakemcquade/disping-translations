@@ -70,10 +70,44 @@ module.exports = {
         portal_failed: "Couldn't open billing. Please try again in a minute.",
         cancel_before_delete: "Cancel your Premium subscription from Manage billing before deleting your data."
     },
+    validation: {
+        social_missing: "Please select a social to track.",
+        social_invalid: "Social is not a string or is invalid.",
+        social_unknown: "Invalid social.",
+        author_max: "Author cannot be more than 256 characters.",
+        author_url_invalid: "Author URL must be a valid URL or {author.avatar}.",
+        author_url_max: "Author URL cannot be more than 256 characters.",
+        title_max: "Title cannot be more than 256 characters.",
+        description_max: "Description cannot be more than 4096 characters.",
+        footer_max: "Footer cannot be more than 1024 characters.",
+        thumbnail_invalid: "Thumbnail must be an https:// URL or {author.avatar}.",
+        thumbnail_max: "Thumbnail URL cannot be more than 512 characters.",
+        keywords_max: "Keywords cannot be more than 500 characters.",
+        blocked_keywords_max: "Blocked keywords cannot be more than 500 characters.",
+        color_invalid: "Invalid or unsupported color.",
+        content_type_required: "Select at least one type of content to notify about.",
+        channel_invalid: "Please select a valid channel to send posts to. If you are using the new webhook system, this acts as a fallback option.",
+        username_invalid: "Please enter a valid username, between 1-50 characters.",
+        role_invalid: "Please select a valid role to ping.",
+        message_min: "The message must be at least 5 characters.",
+        message_max: "The message cannot be more than 1500 characters.",
+        webhook_url: "Webhook must be a valid url.",
+        webhook_max: "The webhook URL cannot be more than 250 characters.",
+        webhook_discord: "Webhook URL must be a valid Discord webhook.",
+        name_empty: "Name can't be empty.",
+        name_max: "Name can't be more than {max} characters.",
+        name_blocked: "This name isn't allowed.",
+        avatar_type: "Avatar must be a PNG, JPEG, WebP or GIF image.",
+        avatar_size: "Avatar must be 256 KB or smaller.",
+        bio_max: "Bio can't be more than {max} characters."
+    },
     identity: {
         ratelimit_retry: "Discord is rate limiting this change. Try again in {seconds} seconds.",
         ratelimit: "Discord is rate limiting this change. Try again later.",
         too_fast: "You're changing this too fast. Try again in a few seconds.",
-        rejected: "Discord rejected the change. Please try again."
+        rejected: "Discord rejected the change. Please try again.",
+        missing_nickname_permission: "Disping needs the Change Nickname permission in this server.",
+        invalid_image: "Discord couldn't use this image.",
+        reset_partial: "Removed the avatar and bio. Disping needs the Change Nickname permission to remove its nickname, or reset it in Server Settings."
     }
 }

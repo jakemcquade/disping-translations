@@ -70,10 +70,44 @@ module.exports = {
         portal_failed: "Tidak dapat membuka penagihan. Silakan coba lagi dalam satu menit.",
         cancel_before_delete: "Batalkan langganan Premium Anda dari Kelola penagihan sebelum menghapus data Anda."
     },
+    validation: {
+        social_missing: "Silakan pilih platform yang ingin dipantau.",
+        social_invalid: "Platform tidak valid.",
+        social_unknown: "Platform tidak valid.",
+        author_max: "Nama penulis tidak boleh lebih dari 256 karakter.",
+        author_url_invalid: "URL penulis harus berupa URL yang valid atau {author.avatar}.",
+        author_url_max: "URL penulis tidak boleh lebih dari 256 karakter.",
+        title_max: "Judul tidak boleh lebih dari 256 karakter.",
+        description_max: "Deskripsi tidak boleh lebih dari 4096 karakter.",
+        footer_max: "Footer tidak boleh lebih dari 1024 karakter.",
+        thumbnail_invalid: "Thumbnail harus berupa URL https:// atau {author.avatar}.",
+        thumbnail_max: "URL thumbnail tidak boleh lebih dari 512 karakter.",
+        keywords_max: "Kata kunci tidak boleh lebih dari 500 karakter.",
+        blocked_keywords_max: "Kata kunci yang diblokir tidak boleh lebih dari 500 karakter.",
+        color_invalid: "Warna tidak valid atau tidak didukung.",
+        content_type_required: "Pilih setidaknya satu jenis konten untuk diberi notifikasi.",
+        channel_invalid: "Silakan pilih channel yang valid untuk mengirim postingan. Jika Anda memakai sistem webhook baru, ini menjadi opsi cadangan.",
+        username_invalid: "Masukkan nama pengguna yang valid, antara 1–50 karakter.",
+        role_invalid: "Silakan pilih role yang valid untuk di-ping.",
+        message_min: "Pesan harus terdiri dari minimal 5 karakter.",
+        message_max: "Pesan tidak boleh lebih dari 1500 karakter.",
+        webhook_url: "Webhook harus berupa URL yang valid.",
+        webhook_max: "URL webhook tidak boleh lebih dari 250 karakter.",
+        webhook_discord: "URL webhook harus berupa webhook Discord yang valid.",
+        name_empty: "Nama tidak boleh kosong.",
+        name_max: "Nama tidak boleh lebih dari {max} karakter.",
+        name_blocked: "Nama ini tidak diizinkan.",
+        avatar_type: "Avatar harus berupa gambar PNG, JPEG, WebP, atau GIF.",
+        avatar_size: "Ukuran avatar maksimal 256 KB.",
+        bio_max: "Bio tidak boleh lebih dari {max} karakter."
+    },
     identity: {
         ratelimit_retry: "Discord sedang membatasi perubahan ini. Coba lagi dalam {seconds} detik.",
         ratelimit: "Discord sedang membatasi perubahan ini. Coba lagi nanti.",
         too_fast: "Anda mengubah ini terlalu cepat. Coba lagi dalam beberapa detik.",
-        rejected: "Discord menolak perubahan ini. Silakan coba lagi."
+        rejected: "Discord menolak perubahan ini. Silakan coba lagi.",
+        missing_nickname_permission: "Disping memerlukan izin Ubah Nickname di server ini.",
+        invalid_image: "Discord tidak dapat menggunakan gambar ini.",
+        reset_partial: "Avatar dan bio telah dihapus. Disping memerlukan izin Ubah Nickname untuk menghapus nickname-nya, atau Anda bisa mengaturnya ulang di Pengaturan Server."
     }
 };
