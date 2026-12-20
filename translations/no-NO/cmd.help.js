@@ -2,8 +2,8 @@ module.exports = {
   main: {
     name: 'Meny',
     shortDesc: 'Tilbake til hovedmenyen.',
-    desc: "{info} • **About**\n> Begynn å integrere dine samfunn til Discord. Det er enkelt å Disping.\n\n**{award} • Credits**\n{allCredits}\n...Og alt vårt [\\`translators\\`](https://cdn.ch1ll.dev/r/translators. ng)!\n\n**{robot} • Ch1lDev's Andre boter**\n{allBots}\n\n**{discord} • Delta i vårt fellesskap! *\n> Du kan gjerne bli med i vårt [\\`Discord server\\`]({support}) for å støtte eller snakke med samfunnet.",
-    footer: 'Designed by Jake McQuade',
+    desc: '**Kom i gang**\nKoble sosiale medier til Discord. På den enkle måten. Det er Disping.\n\n**Steg**\n- Logg inn på [dashbordet]({dashboard}).\n - Velg serveren din.\n- Følg opptil {accounts} kontoer per plattform gratis.\n\n**Trenger du fortsatt hjelp?**\nBli med på [Discord-serveren]({support}) vår for hjelp, eller for å prate med fellesskapet.\n\n**Bidragsytere**\n{credits}',
+    footer: 'Designet av Jake McQuade',
   },
   feedback: {
     name: 'Tilbakemelding',
@@ -11,7 +11,9 @@ module.exports = {
   },
   buttons: {
     invite: 'Inviter',
-    website: 'Nettsted',
+    website: 'Nettside',
+    docs: 'Dokumentasjon',
+    vote: 'Stem',
     feedback: 'Tilbakemelding',
   },
 };
