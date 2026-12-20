@@ -13,7 +13,15 @@ module.exports = {
     },
     channel: {
         not_found: "Channel tidak ditemukan. Pastikan Disping bisa melihat channel yang dipilih dan mengirim pesan di sana.",
-        no_channel: "Belum ada channel atau webhook yang ditambahkan untuk akun ini."
+        no_channel: "Belum ada channel atau webhook yang ditambahkan untuk akun ini.",
+        gone: "Channel telah dihapus atau Disping tidak bisa melihatnya",
+        missing: "Izin {permissions} tidak ada di #{channel}",
+        missing_here: "Izin {permissions} tidak ada di channel ini",
+        rejected: "Discord menolak pesan ini"
+    },
+    permission: {
+        ViewChannel: "Lihat Saluran",
+        SendMessages: "Kirim Pesan"
     },
     test: {
         cooldown: "Anda baru saja mengirim pesan uji! Mohon tunggu {cooldown} detik.",

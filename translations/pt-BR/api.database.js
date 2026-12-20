@@ -13,7 +13,15 @@ module.exports = {
     },
     channel: {
         not_found: "Canal não encontrado. Verifique se o Disping consegue ver o canal selecionado e enviar mensagens nele.",
-        no_channel: "Nenhum canal ou webhook foi adicionado a esta conta."
+        no_channel: "Nenhum canal ou webhook foi adicionado a esta conta.",
+        gone: "O canal foi excluído ou o Disping não consegue vê-lo",
+        missing: "Falta a permissão {permissions} em #{channel}",
+        missing_here: "Falta a permissão {permissions} neste canal",
+        rejected: "O Discord recusou a mensagem"
+    },
+    permission: {
+        ViewChannel: "Ver canal",
+        SendMessages: "Enviar mensagens"
     },
     test: {
         cooldown: "Você já enviou uma mensagem de teste recentemente! Aguarde {cooldown} segundos.",

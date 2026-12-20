@@ -13,7 +13,15 @@ module.exports = {
     },
     channel: {
         not_found: "Salon introuvable. Vérifiez que Disping peut voir le salon sélectionné et y envoyer des messages.",
-        no_channel: "Aucun salon ni webhook n'a été ajouté à ce compte."
+        no_channel: "Aucun salon ni webhook n'a été ajouté à ce compte.",
+        gone: "Le salon a été supprimé ou Disping ne peut pas le voir",
+        missing: "Permission manquante : {permissions} dans #{channel}",
+        missing_here: "Permission manquante : {permissions} dans ce salon",
+        rejected: "Discord a refusé le message"
+    },
+    permission: {
+        ViewChannel: "Voir le salon",
+        SendMessages: "Envoyer des messages"
     },
     test: {
         cooldown: "Vous avez déjà envoyé un message de test récemment ! Veuillez patienter {cooldown} secondes.",

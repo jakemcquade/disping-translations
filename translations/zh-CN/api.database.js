@@ -13,7 +13,15 @@ module.exports = {
     },
     channel: {
         not_found: "找不到频道。请确认 Disping 可以查看所选频道并在其中发送消息。",
-        no_channel: "此账号尚未添加频道或 Webhook。"
+        no_channel: "此账号尚未添加频道或 Webhook。",
+        gone: "频道已被删除，或 Disping 无法查看该频道",
+        missing: "在 #{channel} 中缺少 {permissions} 权限",
+        missing_here: "在此频道中缺少 {permissions} 权限",
+        rejected: "Discord 拒绝了该消息"
+    },
+    permission: {
+        ViewChannel: "查看频道",
+        SendMessages: "发送消息"
     },
     test: {
         cooldown: "你最近已经发送过测试消息了！请等待 {cooldown} 秒。",

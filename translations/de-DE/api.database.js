@@ -13,7 +13,15 @@ module.exports = {
     },
     channel: {
         not_found: "Kanal nicht gefunden. Bitte stelle sicher, dass Disping den ausgewählten Kanal sehen und dort Nachrichten senden kann.",
-        no_channel: "Für dieses Konto wurde kein Kanal oder Webhook festgelegt."
+        no_channel: "Für dieses Konto wurde kein Kanal oder Webhook festgelegt.",
+        gone: "Der Kanal wurde gelöscht oder Disping kann ihn nicht sehen",
+        missing: "Fehlende Berechtigung {permissions} in #{channel}",
+        missing_here: "Fehlende Berechtigung {permissions} in diesem Kanal",
+        rejected: "Discord hat die Nachricht abgelehnt"
+    },
+    permission: {
+        ViewChannel: "Kanal ansehen",
+        SendMessages: "Nachrichten senden"
     },
     test: {
         cooldown: "Du hast vor Kurzem schon eine Testnachricht gesendet! Bitte warte {cooldown} Sekunden.",

@@ -13,7 +13,15 @@ module.exports = {
     },
     channel: {
         not_found: "Fant ikke kanalen. Sørg for at Disping kan se den valgte kanalen og sende meldinger der.",
-        no_channel: "Ingen kanal eller webhook er lagt til for denne kontoen."
+        no_channel: "Ingen kanal eller webhook er lagt til for denne kontoen.",
+        gone: "Kanalen er slettet, eller Disping kan ikke se den",
+        missing: "Mangler {permissions} i #{channel}",
+        missing_here: "Mangler {permissions} i denne kanalen",
+        rejected: "Discord avviste meldingen"
+    },
+    permission: {
+        ViewChannel: "Se kanal",
+        SendMessages: "Send meldinger"
     },
     test: {
         cooldown: "Du har nylig sendt en testmelding! Vent {cooldown} sekunder.",

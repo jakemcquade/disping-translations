@@ -13,7 +13,15 @@ module.exports = {
     },
     channel: {
         not_found: "Kanali nuk u gjet. Sigurohu që Disping mund ta shohë kanalin e zgjedhur dhe të dërgojë mesazhe aty.",
-        no_channel: "Kësaj llogarie nuk i është shtuar asnjë kanal apo webhook."
+        no_channel: "Kësaj llogarie nuk i është shtuar asnjë kanal apo webhook.",
+        gone: "Kanali u fshi ose Disping nuk mund ta shohë",
+        missing: "Mungon leja {permissions} në #{channel}",
+        missing_here: "Mungon leja {permissions} në këtë kanal",
+        rejected: "Discord e refuzoi mesazhin"
+    },
+    permission: {
+        ViewChannel: "Shiko kanalin",
+        SendMessages: "Dërgo mesazhe"
     },
     test: {
         cooldown: "Ke dërguar së fundmi një mesazh provë! Prit {cooldown} sekonda.",

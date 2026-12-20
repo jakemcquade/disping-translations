@@ -13,7 +13,15 @@ module.exports = {
     },
     channel: {
         not_found: "Canale non trovato. Assicurati che Disping possa vedere il canale selezionato e inviarvi messaggi.",
-        no_channel: "Nessun canale o webhook è stato aggiunto a questo account."
+        no_channel: "Nessun canale o webhook è stato aggiunto a questo account.",
+        gone: "Il canale è stato eliminato o Disping non può vederlo",
+        missing: "Permesso mancante: {permissions} in #{channel}",
+        missing_here: "Permesso mancante: {permissions} in questo canale",
+        rejected: "Discord ha rifiutato il messaggio"
+    },
+    permission: {
+        ViewChannel: "Visualizzare il canale",
+        SendMessages: "Inviare messaggi"
     },
     test: {
         cooldown: "Hai già inviato un messaggio di prova di recente! Attendi {cooldown} secondi.",

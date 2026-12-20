@@ -14,6 +14,14 @@ module.exports = {
     channel: {
         not_found: "Failed to find channel. Please make sure Disping can send messages and view the selected channel.",
         no_channel: "No channel/webhook was added to this user.",
+        gone: "Channel was deleted or Disping can't see it",
+        missing: "Missing {permissions} in #{channel}",
+        missing_here: "Missing {permissions} in this channel",
+        rejected: "Discord rejected the message"
+    },
+    permission: {
+        ViewChannel: "View Channel",
+        SendMessages: "Send Messages"
     },
     test: {
         cooldown: "You have already sent a test message recently! Please wait {cooldown} seconds.",

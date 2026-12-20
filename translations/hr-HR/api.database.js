@@ -13,7 +13,15 @@ module.exports = {
     },
     channel: {
         not_found: "Kanal nije pronađen. Provjeri može li Disping vidjeti odabrani kanal i slati poruke u njemu.",
-        no_channel: "Ovom računu nije dodan nijedan kanal ni webhook."
+        no_channel: "Ovom računu nije dodan nijedan kanal ni webhook.",
+        gone: "Kanal je izbrisan ili ga Disping ne može vidjeti",
+        missing: "Nedostaje dopuštenje {permissions} u #{channel}",
+        missing_here: "Nedostaje dopuštenje {permissions} u ovom kanalu",
+        rejected: "Discord je odbio poruku"
+    },
+    permission: {
+        ViewChannel: "Pregledaj kanal",
+        SendMessages: "Šalji poruke"
     },
     test: {
         cooldown: "Nedavno si već poslao testnu poruku! Pričekaj {cooldown} s.",
