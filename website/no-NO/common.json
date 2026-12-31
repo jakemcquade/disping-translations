@@ -52,7 +52,7 @@
 		"UNKNOWN": "Systemstatus ukjent"
 	},
 	"sale": {
-		"label": "Julesalg:",
+		"label": "Nyttårssalg:",
 		"offer": "50 % rabatt på Premium med {code}",
 		"offerShort": "50 % rabatt på månedlig Premium med {code}",
 		"terms": "de første 3 månedene på månedsabonnement →",

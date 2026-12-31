@@ -396,5 +396,12 @@
 		"removing": "Wird entfernt...",
 		"reset": "Zurücksetzen",
 		"unlock": "Mit Premium freischalten"
+	},
+	"trial": {
+		"start": "14 Tage kostenlos testen",
+		"opening": "Checkout wird geöffnet...",
+		"failed": "Checkout konnte nicht gestartet werden. Bitte versuche es erneut.",
+		"note": "14 Tage kostenlos, danach {price}/Monat. Kündigst du vor Ende der Testphase, wird nichts abgebucht.",
+		"xNote": "Die Testphase umfasst bis zu 3 {platform}-Konten pro Server. Alle {count} werden nach der ersten Zahlung freigeschaltet."
 	}
 }

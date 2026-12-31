@@ -396,5 +396,12 @@
 		"removing": "Rimozione...",
 		"reset": "Reimposta",
 		"unlock": "Sblocca con Premium"
+	},
+	"trial": {
+		"start": "Inizia la prova gratuita di 14 giorni",
+		"opening": "Apertura del pagamento...",
+		"failed": "Impossibile avviare il pagamento. Riprova.",
+		"note": "14 giorni gratis, poi {price}/mese. Se annulli prima della fine della prova, non ti verrà addebitato nulla.",
+		"xNote": "La prova include fino a 3 account {platform} per server. Tutti e {count} si sbloccano dopo il primo pagamento."
 	}
 }

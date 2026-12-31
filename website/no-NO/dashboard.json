@@ -396,5 +396,12 @@
 		"removing": "Fjerner...",
 		"reset": "Tilbakestill",
 		"unlock": "Lås opp med Premium"
+	},
+	"trial": {
+		"start": "Start 14 dagers gratis prøveperiode",
+		"opening": "Åpner betaling...",
+		"failed": "Kunne ikke starte betalingen. Prøv igjen.",
+		"note": "14 dager gratis, deretter {price}/måned. Avslutter du før prøveperioden er over, blir du ikke belastet.",
+		"xNote": "Prøveperioden inkluderer opptil 3 {platform}-kontoer per server. Alle {count} låses opp etter første betaling."
 	}
 }

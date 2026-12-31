@@ -27,7 +27,7 @@ Endringen er synlig i Discord i løpet av noen sekunder.
 </tbody>
 </table>
 
-- Uten Premium kan siden fortsatt brukes til å prøve ut en identitet og se forhåndsvisningen. Lagre-knappen viser **Lås opp med Premium** og åpner kjøpssiden.
+- Uten Premium kan siden fortsatt brukes til å prøve ut en identitet og se forhåndsvisningen. Lagre-knappen viser **Lås opp med Premium** og åpner kjøpssiden. Hvis du fortsatt kan starte en gratis prøveperiode, viser den **Start 14 dagers gratis prøveperiode** og åpner betalingen direkte.
 - Et eget navn krever tillatelsen **Endre kallenavn**. Hvis den mangler, viser siden en advarsel med knappen **Fiks tillatelsen**. Avataren og bioen kan lagres uten den.
 - Endringer kan lagres én gang hvert 30. sekund.
 

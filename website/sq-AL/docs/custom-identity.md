@@ -27,7 +27,7 @@ Ndryshimi shfaqet në Discord brenda pak sekondash.
 </tbody>
 </table>
 
-- Pa Premium, faqja mund të përdoret ende për të provuar një identitet dhe për të parë parapamjen. Butoni i ruajtjes shfaq **Zhblloko me Premium** dhe hap faqen e blerjes.
+- Pa Premium, faqja mund të përdoret ende për të provuar një identitet dhe për të parë parapamjen. Butoni i ruajtjes shfaq **Zhblloko me Premium** dhe hap faqen e blerjes. Nëse mund të nisësh ende një provë falas, ai shfaq **Nis provën falas 14-ditore** dhe hap drejtpërdrejt pagesën.
 - Një emër i personalizuar kërkon lejen **Change Nickname**. Nëse mungon, faqja shfaq një paralajmërim me butonin **Rregullo lejen**. Avatari dhe bio mund të ruhen pa të.
 - Ndryshimet mund të ruhen një herë në 30 sekonda.
 

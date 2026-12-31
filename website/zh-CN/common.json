@@ -52,7 +52,7 @@
 		"UNKNOWN": "系统状态未知"
 	},
 	"sale": {
-		"label": "圣诞促销：",
+		"label": "新年促销：",
 		"offer": "使用 {code} 享 Premium 五折",
 		"offerShort": "使用 {code} 享按月 Premium 五折",
 		"terms": "月付方案前 3 个月适用 →",

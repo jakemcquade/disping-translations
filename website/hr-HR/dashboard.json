@@ -406,5 +406,12 @@
 		"removing": "Uklanjanje...",
 		"reset": "Poništi",
 		"unlock": "Otključaj uz Premium"
+	},
+	"trial": {
+		"start": "Započni besplatno probno razdoblje od 14 dana",
+		"opening": "Otvaranje plaćanja...",
+		"failed": "Plaćanje nije moguće pokrenuti. Pokušaj ponovno.",
+		"note": "14 dana besplatno, zatim {price} mjesečno. Ako otkažeš prije kraja probnog razdoblja, ništa se ne naplaćuje.",
+		"xNote": "Probno razdoblje uključuje do 3 {platform} računa po poslužitelju. Svih {count} otključava se nakon prvog plaćanja."
 	}
 }

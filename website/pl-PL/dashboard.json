@@ -416,5 +416,12 @@
 		"removing": "Usuwanie...",
 		"reset": "Resetuj",
 		"unlock": "Odblokuj z Premium"
+	},
+	"trial": {
+		"start": "Rozpocznij 14-dniowy darmowy okres próbny",
+		"opening": "Otwieranie płatności...",
+		"failed": "Nie udało się rozpocząć płatności. Spróbuj ponownie.",
+		"note": "14 dni za darmo, potem {price}/miesiąc. Jeśli zrezygnujesz przed końcem okresu próbnego, nic nie zapłacisz.",
+		"xNote": "Okres próbny obejmuje do 3 kont {platform} na serwer. Wszystkie {count} odblokują się po pierwszej płatności."
 	}
 }

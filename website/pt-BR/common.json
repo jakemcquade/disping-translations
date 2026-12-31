@@ -52,7 +52,7 @@
 		"UNKNOWN": "Status do sistema desconhecido"
 	},
 	"sale": {
-		"label": "Promoção de Natal:",
+		"label": "Promoção de Ano Novo:",
 		"offer": "50% de desconto no Premium com {code}",
 		"offerShort": "50% de desconto no Premium mensal com {code}",
 		"terms": "nos 3 primeiros meses dos planos mensais →",

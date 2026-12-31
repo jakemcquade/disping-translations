@@ -27,7 +27,7 @@ The change is visible in Discord within a few seconds.
 </tbody>
 </table>
 
-- Without Premium, the page can still be used to try out an identity and see the preview. The save button reads **Unlock with Premium** and opens the purchase page.
+- Without Premium, the page can still be used to try out an identity and see the preview. The save button reads **Unlock with Premium** and opens the purchase page. If you can still start a free trial, it reads **Try 14 days free** and opens checkout instead.
 - A custom name needs the **Change Nickname** permission. If it's missing, the page shows a warning with a **Fix permission** button. The avatar and bio can be saved without it.
 - Changes can be saved once every 30 seconds.
 

@@ -396,5 +396,12 @@
 		"removing": "Po hiqet...",
 		"reset": "Rikthe",
 		"unlock": "Zhblloko me Premium"
+	},
+	"trial": {
+		"start": "Nis provën falas 14-ditore",
+		"opening": "Po hapet pagesa...",
+		"failed": "Pagesa nuk mund të nisej. Provo përsëri.",
+		"note": "14 ditë falas, pastaj {price}/muaj. Nëse e anulon para se të mbarojë prova, nuk do të tarifohesh.",
+		"xNote": "Prova përfshin deri në 3 llogari {platform} për server. Të gjitha {count} hapen pas pagesës së parë."
 	}
 }

@@ -52,7 +52,7 @@
 		"UNKNOWN": "Statusi i sistemit i panjohur"
 	},
 	"sale": {
-		"label": "Ofertë Krishtlindjesh:",
+		"label": "Ofertë e Vitit të Ri:",
 		"offer": "50% zbritje për Premium me {code}",
 		"offerShort": "50% zbritje për Premium mujor me {code}",
 		"terms": "për 3 muajt e parë në planet mujore →",

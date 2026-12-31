@@ -27,7 +27,7 @@ A mudança aparece no Discord em poucos segundos.
 </tbody>
 </table>
 
-- Sem o Premium, a página ainda pode ser usada para experimentar uma identidade e ver a prévia. O botão de salvar mostra **Desbloquear com o Premium** e abre a página de compra.
+- Sem o Premium, a página ainda pode ser usada para experimentar uma identidade e ver a prévia. O botão de salvar mostra **Desbloquear com o Premium** e abre a página de compra. Se você ainda puder começar um teste grátis, ele mostra **Começar teste grátis de 14 dias** e abre o pagamento diretamente.
 - Um nome personalizado precisa da permissão **Alterar apelido**. Se ela faltar, a página mostra um aviso com o botão **Corrigir permissão**. O avatar e a bio podem ser salvos sem ela.
 - As alterações podem ser salvas uma vez a cada 30 segundos.
 

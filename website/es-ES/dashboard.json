@@ -396,5 +396,12 @@
 		"removing": "Quitando...",
 		"reset": "Restablecer",
 		"unlock": "Desbloquear con Premium"
+	},
+	"trial": {
+		"start": "Probar 14 días gratis",
+		"opening": "Abriendo el pago...",
+		"failed": "No se pudo iniciar el pago. Inténtalo de nuevo.",
+		"note": "14 días gratis; después, {price}/mes. Si cancelas antes de que termine la prueba, no se te cobrará.",
+		"xNote": "La prueba incluye hasta 3 cuentas de {platform} por servidor. Las {count} se desbloquean tras el primer pago."
 	}
 }

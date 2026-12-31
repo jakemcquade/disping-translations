@@ -52,7 +52,7 @@
 		"UNKNOWN": "Status sustava nepoznat"
 	},
 	"sale": {
-		"label": "Božićna akcija:",
+		"label": "Novogodišnja akcija:",
 		"offer": "50 % popusta na Premium uz {code}",
 		"offerShort": "50 % popusta na mjesečni Premium uz {code}",
 		"terms": "za prva 3 mjeseca na mjesečnim planovima →",

@@ -396,5 +396,12 @@
 		"removing": "Suppression...",
 		"reset": "Réinitialiser",
 		"unlock": "Débloquer avec Premium"
+	},
+	"trial": {
+		"start": "Essai gratuit de 14 jours",
+		"opening": "Ouverture du paiement...",
+		"failed": "Impossible de lancer le paiement. Veuillez réessayer.",
+		"note": "14 jours gratuits, puis {price}/mois. Résiliez avant la fin de l'essai et vous ne serez pas débité.",
+		"xNote": "L'essai inclut jusqu'à 3 comptes {platform} par serveur. Les {count} sont débloqués après le premier paiement."
 	}
 }

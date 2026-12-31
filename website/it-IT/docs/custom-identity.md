@@ -27,7 +27,7 @@ La modifica è visibile in Discord entro pochi secondi.
 </tbody>
 </table>
 
-- Senza Premium puoi comunque usare la pagina per provare un'identità e vedere l'anteprima. Il pulsante di salvataggio mostra **Sblocca con Premium** e apre la pagina di acquisto.
+- Senza Premium puoi comunque usare la pagina per provare un'identità e vedere l'anteprima. Il pulsante di salvataggio mostra **Sblocca con Premium** e apre la pagina di acquisto. Se puoi ancora iniziare una prova gratuita, mostra **Inizia la prova gratuita di 14 giorni** e apre direttamente il pagamento.
 - Un nome personalizzato richiede il permesso **Cambia nickname**. Se manca, la pagina mostra un avviso con il pulsante **Correggi permesso**. Avatar e bio si possono salvare anche senza.
 - Le modifiche si possono salvare una volta ogni 30 secondi.
 

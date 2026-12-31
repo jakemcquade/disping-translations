@@ -52,7 +52,7 @@
 		"UNKNOWN": "Statut du système inconnu"
 	},
 	"sale": {
-		"label": "Promo de Noël :",
+		"label": "Promo du Nouvel An :",
 		"offer": "-50 % sur Premium avec {code}",
 		"offerShort": "-50 % sur Premium mensuel avec {code}",
 		"terms": "pendant vos 3 premiers mois sur les forfaits mensuels →",

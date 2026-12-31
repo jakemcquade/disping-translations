@@ -27,7 +27,7 @@ La modification est visible dans Discord en quelques secondes.
 </tbody>
 </table>
 
-- Sans Premium, la page permet quand même d'essayer une identité et de voir l'aperçu. Le bouton d'enregistrement affiche **Débloquer avec Premium** et ouvre la page d'achat.
+- Sans Premium, la page permet quand même d'essayer une identité et de voir l'aperçu. Le bouton d'enregistrement affiche **Débloquer avec Premium** et ouvre la page d'achat. Si vous pouvez encore commencer un essai gratuit, il affiche **Essai gratuit de 14 jours** et ouvre directement le paiement.
 - Un nom personnalisé nécessite la permission **Changer le pseudo**. Si elle manque, la page affiche un avertissement avec le bouton **Corriger la permission**. L'avatar et la bio peuvent être enregistrés sans elle.
 - Les modifications peuvent être enregistrées une fois toutes les 30 secondes.
 

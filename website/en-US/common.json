@@ -52,7 +52,7 @@
 		"UNKNOWN": "System status unknown"
 	},
 	"sale": {
-		"label": "Christmas sale:",
+		"label": "New Year sale:",
 		"offer": "50% off Premium with {code}",
 		"offerShort": "50% off monthly Premium with {code}",
 		"terms": "for your first 3 months on monthly plans →",

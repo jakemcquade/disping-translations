@@ -396,5 +396,12 @@
 		"removing": "Menghapus...",
 		"reset": "Atur ulang",
 		"unlock": "Buka dengan Premium"
+	},
+	"trial": {
+		"start": "Mulai uji coba gratis 14 hari",
+		"opening": "Membuka checkout...",
+		"failed": "Tidak dapat memulai checkout. Silakan coba lagi.",
+		"note": "Gratis 14 hari, setelah itu {price}/bulan. Batalkan sebelum uji coba berakhir dan Anda tidak akan ditagih.",
+		"xNote": "Uji coba mencakup hingga 3 akun {platform} per server. Semua {count} akun terbuka setelah pembayaran pertama."
 	}
 }

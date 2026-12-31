@@ -27,7 +27,7 @@ Promjena je vidljiva na Discordu u roku od nekoliko sekundi.
 </tbody>
 </table>
 
-- Bez Premiuma na stranici i dalje možeš isprobati identitet i vidjeti pregled. Gumb za spremanje prikazuje **Otključaj uz Premium** i otvara stranicu za kupnju.
+- Bez Premiuma na stranici i dalje možeš isprobati identitet i vidjeti pregled. Gumb za spremanje prikazuje **Otključaj uz Premium** i otvara stranicu za kupnju. Ako još možeš započeti besplatno probno razdoblje, prikazuje **Započni besplatno probno razdoblje od 14 dana** i izravno otvara plaćanje.
 - Prilagođeno ime zahtijeva dozvolu **Promijeni nadimak**. Ako nedostaje, stranica prikazuje upozorenje s gumbom **Popravi dopuštenje**. Avatar i biografija mogu se spremiti i bez nje.
 - Promjene se mogu spremiti jednom svakih 30 sekundi.
 

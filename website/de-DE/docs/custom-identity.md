@@ -27,7 +27,7 @@ Die Änderung ist innerhalb weniger Sekunden in Discord sichtbar.
 </tbody>
 </table>
 
-- Auch ohne Premium kannst du auf der Seite eine Identität ausprobieren und die Vorschau ansehen. Der Speichern-Button heißt dann **Mit Premium freischalten** und öffnet die Kaufseite.
+- Auch ohne Premium kannst du auf der Seite eine Identität ausprobieren und die Vorschau ansehen. Der Speichern-Button heißt dann **Mit Premium freischalten** und öffnet die Kaufseite. Wenn du die kostenlose Testphase noch nutzen kannst, heißt er **14 Tage kostenlos testen** und öffnet direkt den Checkout.
 - Ein eigener Name erfordert die Berechtigung **Nickname ändern**. Fehlt sie, zeigt die Seite eine Warnung mit dem Button **Berechtigung beheben**. Avatar und Bio lassen sich auch ohne sie speichern.
 - Änderungen können alle 30 Sekunden gespeichert werden.
 

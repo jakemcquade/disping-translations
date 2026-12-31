@@ -27,7 +27,7 @@ Perubahan terlihat di Discord dalam beberapa detik.
 </tbody>
 </table>
 
-- Tanpa Premium, halaman ini tetap bisa dipakai untuk mencoba identitas dan melihat pratinjaunya. Tombol simpan bertuliskan **Buka dengan Premium** dan membuka halaman pembelian.
+- Tanpa Premium, halaman ini tetap bisa dipakai untuk mencoba identitas dan melihat pratinjaunya. Tombol simpan bertuliskan **Buka dengan Premium** dan membuka halaman pembelian. Jika Anda masih bisa memulai uji coba gratis, tombolnya bertuliskan **Mulai uji coba gratis 14 hari** dan langsung membuka checkout.
 - Nama kustom memerlukan izin **Ganti Nama Panggilan**. Jika tidak ada, halaman menampilkan peringatan dengan tombol **Perbaiki izin**. Avatar dan bio bisa disimpan tanpa izin itu.
 - Perubahan bisa disimpan sekali setiap 30 detik.
 

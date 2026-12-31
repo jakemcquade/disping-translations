@@ -27,7 +27,7 @@ Zmiana jest widoczna na Discordzie w ciągu kilku sekund.
 </tbody>
 </table>
 
-- Bez Premium nadal możesz na tej stronie wypróbować tożsamość i zobaczyć podgląd. Przycisk zapisu ma wtedy napis **Odblokuj z Premium** i otwiera stronę zakupu.
+- Bez Premium nadal możesz na tej stronie wypróbować tożsamość i zobaczyć podgląd. Przycisk zapisu ma wtedy napis **Odblokuj z Premium** i otwiera stronę zakupu. Jeśli możesz jeszcze rozpocząć darmowy okres próbny, ma napis **Rozpocznij 14-dniowy darmowy okres próbny** i od razu otwiera płatność.
 - Własna nazwa wymaga uprawnienia **Zmień pseudonim**. Jeśli go brakuje, strona pokazuje ostrzeżenie z przyciskiem **Napraw uprawnienie**. Awatar i bio można zapisać bez niego.
 - Zmiany można zapisywać raz na 30 sekund.
 

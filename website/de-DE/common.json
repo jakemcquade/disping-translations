@@ -52,7 +52,7 @@
 		"UNKNOWN": "Systemstatus unbekannt"
 	},
 	"sale": {
-		"label": "Weihnachtsangebot:",
+		"label": "Neujahrsangebot:",
 		"offer": "50 % Rabatt auf Premium mit {code}",
 		"offerShort": "50 % Rabatt auf monatliches Premium mit {code}",
 		"terms": "für deine ersten 3 Monate bei Monatsabos →",

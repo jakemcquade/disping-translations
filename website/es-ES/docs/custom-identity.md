@@ -27,7 +27,7 @@ El cambio se ve en Discord en unos segundos.
 </tbody>
 </table>
 
-- Sin Premium, puedes usar la página para probar una identidad y ver la vista previa. El botón de guardar dice **Desbloquear con Premium** y abre la página de compra.
+- Sin Premium, puedes usar la página para probar una identidad y ver la vista previa. El botón de guardar dice **Desbloquear con Premium** y abre la página de compra. Si aún puedes empezar una prueba gratuita, dice **Probar 14 días gratis** y abre directamente el pago.
 - Un nombre personalizado necesita el permiso **Cambiar apodo**. Si falta, la página muestra un aviso con el botón **Corregir permiso**. El avatar y la biografía se pueden guardar sin él.
 - Los cambios se pueden guardar una vez cada 30 segundos.
 

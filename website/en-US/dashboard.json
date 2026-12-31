@@ -396,5 +396,12 @@
 		"removing": "Removing...",
 		"reset": "Reset",
 		"unlock": "Unlock with Premium"
+	},
+	"trial": {
+		"start": "Try 14 days free",
+		"opening": "Opening checkout...",
+		"failed": "Couldn't start checkout. Please try again.",
+		"note": "Free for 14 days, then {price}/month. Cancel before the trial ends and you won't be charged.",
+		"xNote": "The trial includes up to 3 {platform} accounts per server. All {count} unlock after the first payment."
 	}
 }
