@@ -1,0 +1,90 @@
+{
+	"language": {
+		"label": "Language"
+	},
+	"meta": {
+		"site": {
+			"title": "Disping – Real-Time Discord Notifications Made Easy",
+			"description": "Notify your community on YouTube, Twitch, TikTok, X, Kick, Bluesky & more—fast and easy with Disping!"
+		},
+		"premium": {
+			"title": "Disping Premium – $2.99/month for 2 servers",
+			"description": "Compare Disping Free and Premium. Premium raises your account limit to 64 per platform and adds a custom bot identity, custom webhooks and crossposting."
+		},
+		"docs": {
+			"title": "Disping Docs – Setup & Configuration Guide",
+			"description": "Disping posts Discord notifications for new uploads, streams and posts from YouTube, Twitch, TikTok, Kick, X, Bluesky, Rumble and Mastodon. Start here to set it up."
+		},
+		"status": {
+			"title": "Disping Status – Uptime & Incident History",
+			"description": "Live status and 90-day uptime history for the Disping Discord bot, API, and website."
+		},
+		"notFound": "Page not found"
+	},
+	"nav": {
+		"home": "Home",
+		"docs": "Docs",
+		"premium": "Premium",
+		"vote": "Vote",
+		"status": "Status",
+		"terms": "Terms of Service",
+		"privacy": "Privacy Policy",
+		"support": "Support",
+		"menu": "Menu",
+		"goHome": "Go home",
+		"logoAlt": "Disping logo"
+	},
+	"user": {
+		"dashboard": "Dashboard",
+		"analytics": "Analytics",
+		"logout": "Logout",
+		"login": "Login",
+		"menu": "Account menu"
+	},
+	"footer": {
+		"createdBy": "Created by {name}"
+	},
+	"status": {
+		"UP": "All systems online",
+		"PARTIAL": "Partial system outage",
+		"DOWN": "Full system outage",
+		"MAINTENANCE": "System maintenance",
+		"UNKNOWN": "System status unknown"
+	},
+	"sale": {
+		"label": "Christmas sale:",
+		"offer": "50% off Premium with {code}",
+		"offerShort": "50% off monthly Premium with {code}",
+		"terms": "for your first 3 months on monthly plans →",
+		"dismiss": "Dismiss"
+	},
+	"cookies": {
+		"label": "Cookie consent",
+		"short": "We use essential cookies and privacy-friendly analytics. {privacy}",
+		"long": "We use essential cookies to keep you logged in, plus cookie-free, privacy-friendly analytics to see how the site is used. You can opt out of analytics. Read our {privacy}.",
+		"privacy": "Privacy Policy",
+		"necessary": "Necessary only",
+		"accept": "Accept"
+	},
+	"auth": {
+		"access_denied": "You canceled the Discord authorization prompt.",
+		"missing_code": "Discord didn't send an authorization code. Please try signing in again.",
+		"auth_failed": "Sorry, something went wrong authorizing you. Please try signing in again."
+	},
+	"error": {
+		"title": "Something went wrong",
+		"description": "An unexpected error occurred while loading this page.",
+		"retry": "Try again",
+		"home": "Home",
+		"homeLabel": "Go to Home"
+	},
+	"notFound": {
+		"eyebrow": "Error 404",
+		"title": "This page went offline.",
+		"description": "The link may be broken, or the page may have moved.",
+		"home": "Back to home",
+		"dashboard": "Open dashboard"
+	},
+	"learnMore": "Learn more",
+	"close": "Close"
+}

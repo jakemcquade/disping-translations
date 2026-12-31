@@ -1,0 +1,113 @@
+{
+	"ui": {
+		"title": "Dokumentacja Dispinga",
+		"metaTitle": "{page} | Dokumentacja Dispinga",
+		"crumb": "Dokumentacja /",
+		"menu": "Menu",
+		"navLabel": "Dokumentacja",
+		"search": "Szukaj w dokumentacji",
+		"searchFailed": "Wyszukiwanie jest teraz niedostępne.",
+		"searchHint": "Zacznij pisać, aby szukać stron, tagów i ustawień.",
+		"loading": "Wczytywanie…",
+		"noResults": "Brak wyników dla „{query}”.",
+		"pager": "Poprzednia i następna strona",
+		"previous": "Poprzednia",
+		"next": "Następna",
+		"onThisPage": "Na tej stronie",
+		"lastUpdated": "Ostatnia aktualizacja: {date}",
+		"untranslated": "Ta strona nie została jeszcze przetłumaczona, dlatego jest wyświetlana po angielsku."
+	},
+	"sections": {
+		"getting-started": "Pierwsze kroki",
+		"notifications": "Powiadomienia",
+		"platforms": "Platformy",
+		"premium": "Premium",
+		"reference": "Informacje"
+	},
+	"pages": {
+		"index": {
+			"name": "Start",
+			"description": "Disping publikuje powiadomienia na Discordzie o nowych filmach, transmisjach i postach z YouTube, Twitcha, TikToka, Kicka, X, Bluesky, Rumble i Mastodona. Zacznij tutaj, aby go skonfigurować."
+		},
+		"getting-started/invite": {
+			"name": "Zapraszanie Dispinga",
+			"description": "Jak dodać Dispinga na serwer Discord i jakich uprawnień potrzebuje."
+		},
+		"getting-started/dashboard": {
+			"name": "Panel",
+			"description": "Jak zalogować się do panelu Dispinga i się w nim poruszać."
+		},
+		"notifications": {
+			"name": "Śledzenie konta",
+			"description": "Jak śledzić konto, wybrać kanał i rolę, wysłać wiadomość testową i przestać śledzić."
+		},
+		"notifications/messages": {
+			"name": "Własne wiadomości",
+			"description": "Jak napisać własną treść powiadomienia, oraz pełna lista tagów dla każdej platformy."
+		},
+		"notifications/embeds": {
+			"name": "Embedy",
+			"description": "Jak skonfigurować embed dołączony do powiadomienia: autor, tytuł, opis, kolor i przycisk."
+		},
+		"notifications/advanced": {
+			"name": "Opcje zaawansowane",
+			"description": "Wątki i wydarzenia na żywo w powiadomieniach Dispinga oraz potrzebne do nich uprawnienia."
+		},
+		"notifications/webhooks": {
+			"name": "Własne webhooki",
+			"description": "Jak wysyłać powiadomienia konta przez webhook Discorda z własną nazwą i awatarem."
+		},
+		"platforms/youtube": {
+			"name": "YouTube",
+			"description": "Śledzenie kanałów YouTube z Dispingiem: akceptowane formaty, co uruchamia powiadomienie i dostępne tagi."
+		},
+		"platforms/twitch": {
+			"name": "Twitch",
+			"description": "Śledzenie streamerów Twitcha z Dispingiem: akceptowane formaty, co uruchamia powiadomienie i dostępne tagi."
+		},
+		"platforms/tiktok": {
+			"name": "TikTok",
+			"description": "Śledzenie twórców TikToka z Dispingiem: akceptowane formaty, co uruchamia powiadomienie i dostępne tagi."
+		},
+		"platforms/kick": {
+			"name": "Kick",
+			"description": "Śledzenie streamerów Kicka z Dispingiem: akceptowane formaty, co uruchamia powiadomienie i dostępne tagi."
+		},
+		"platforms/x": {
+			"name": "X (Twitter)",
+			"description": "Śledzenie kont X (Twitter) z Dispingiem: dostępność w Premium, akceptowane formaty, co uruchamia powiadomienie i dostępne tagi."
+		},
+		"platforms/bluesky": {
+			"name": "Bluesky",
+			"description": "Śledzenie kont Bluesky z Dispingiem: akceptowane formaty, co uruchamia powiadomienie i dostępne tagi."
+		},
+		"platforms/rumble": {
+			"name": "Rumble",
+			"description": "Śledzenie kanałów Rumble z Dispingiem: akceptowane formaty, co uruchamia powiadomienie i dostępne tagi."
+		},
+		"platforms/mastodon": {
+			"name": "Mastodon",
+			"description": "Śledzenie kont Mastodon z Dispingiem: akceptowane formaty, co uruchamia powiadomienie i dostępne tagi."
+		},
+		"premium": {
+			"name": "Disping Premium",
+			"description": "Co obejmują Disping Premium i Pro, ceny, darmowy okres próbny, jak włączyć go na serwerze i co się dzieje, gdy się skończy."
+		},
+		"custom-identity": {
+			"name": "Własna tożsamość",
+			"description": "Nadaj Dispingowi własną nazwę, awatar i opis na swoim serwerze."
+		},
+		"commands": {
+			"name": "Komendy slash",
+			"description": "Komendy slash, które Disping udostępnia na Discordzie."
+		},
+		"troubleshooting": {
+			"name": "Rozwiązywanie problemów",
+			"description": "Przyczyny i rozwiązania częstych problemów z Dispingiem, np. gdy powiadomienia nie docierają."
+		},
+		"faq": {
+			"name": "FAQ",
+			"description": "Krótkie odpowiedzi na częste pytania o Dispinga."
+		}
+	}
+}

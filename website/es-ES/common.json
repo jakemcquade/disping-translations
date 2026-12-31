@@ -1,0 +1,90 @@
+{
+	"language": {
+		"label": "Idioma"
+	},
+	"meta": {
+		"site": {
+			"title": "Disping – Notificaciones de Discord en tiempo real, sin complicaciones",
+			"description": "Avisa a tu comunidad de YouTube, Twitch, TikTok, X, Kick, Bluesky y más, de forma rápida y sencilla con Disping."
+		},
+		"premium": {
+			"title": "Disping Premium – 2,99 $/mes para 2 servidores",
+			"description": "Compara Disping Free y Premium. Premium aumenta tu límite a 64 cuentas por plataforma y añade una identidad de bot personalizada, webhooks personalizados y crossposting."
+		},
+		"docs": {
+			"title": "Documentación de Disping – Guía de configuración",
+			"description": "Disping publica notificaciones en Discord de nuevas subidas, directos y publicaciones de YouTube, Twitch, TikTok, Kick, X, Bluesky, Rumble y Mastodon. Empieza aquí para configurarlo."
+		},
+		"status": {
+			"title": "Estado de Disping – Disponibilidad e historial de incidencias",
+			"description": "Estado en directo y disponibilidad de los últimos 90 días del bot de Discord, la API y la web de Disping."
+		},
+		"notFound": "Página no encontrada"
+	},
+	"nav": {
+		"home": "Inicio",
+		"docs": "Documentación",
+		"premium": "Premium",
+		"vote": "Votar",
+		"status": "Estado",
+		"terms": "Términos del servicio",
+		"privacy": "Política de privacidad",
+		"support": "Soporte",
+		"menu": "Menú",
+		"goHome": "Ir al inicio",
+		"logoAlt": "Logotipo de Disping"
+	},
+	"user": {
+		"dashboard": "Panel",
+		"analytics": "Analíticas",
+		"logout": "Cerrar sesión",
+		"login": "Iniciar sesión",
+		"menu": "Menú de la cuenta"
+	},
+	"footer": {
+		"createdBy": "Creado por {name}"
+	},
+	"status": {
+		"UP": "Todos los sistemas funcionan",
+		"PARTIAL": "Caída parcial del sistema",
+		"DOWN": "Caída total del sistema",
+		"MAINTENANCE": "Mantenimiento del sistema",
+		"UNKNOWN": "Estado del sistema desconocido"
+	},
+	"sale": {
+		"label": "Oferta de Navidad:",
+		"offer": "50 % de descuento en Premium con {code}",
+		"offerShort": "50 % de descuento en Premium mensual con {code}",
+		"terms": "durante tus primeros 3 meses en planes mensuales →",
+		"dismiss": "Cerrar"
+	},
+	"cookies": {
+		"label": "Consentimiento de cookies",
+		"short": "Usamos cookies esenciales y analíticas respetuosas con la privacidad. {privacy}",
+		"long": "Usamos cookies esenciales para mantener tu sesión iniciada, además de analíticas sin cookies y respetuosas con la privacidad para ver cómo se usa la web. Puedes rechazar las analíticas. Lee nuestra {privacy}.",
+		"privacy": "Política de privacidad",
+		"necessary": "Solo necesarias",
+		"accept": "Aceptar"
+	},
+	"auth": {
+		"access_denied": "Has cancelado la autorización de Discord.",
+		"missing_code": "Discord no envió un código de autorización. Vuelve a iniciar sesión.",
+		"auth_failed": "Lo sentimos, algo salió mal al autorizarte. Vuelve a iniciar sesión."
+	},
+	"error": {
+		"title": "Algo ha salido mal",
+		"description": "Se produjo un error inesperado al cargar esta página.",
+		"retry": "Reintentar",
+		"home": "Inicio",
+		"homeLabel": "Ir al inicio"
+	},
+	"notFound": {
+		"eyebrow": "Error 404",
+		"title": "Esta página se ha desconectado.",
+		"description": "Puede que el enlace esté roto o que la página se haya movido.",
+		"home": "Volver al inicio",
+		"dashboard": "Abrir el panel"
+	},
+	"learnMore": "Más información",
+	"close": "Cerrar"
+}

@@ -1,0 +1,94 @@
+{
+	"announcement": {
+		"badge": "E re",
+		"text": "Njoftimet për X (Twitter) erdhën!"
+	},
+	"hero": {
+		"title": "Njoftime në kohë reale.",
+		"highlight": "Zero vonesa.",
+		"add": "Shto në Discord",
+		"dashboard": "Paneli",
+		"rating": "Vlerësuar {value}/5 nga {count} vlerësime në Top.gg"
+	},
+	"trusted": "Na besojnë {members} përdorues në {servers} serverë",
+	"members": "{count} anëtarë",
+	"socials": {
+		"title": "Platformat e mbështetura",
+		"description": "Disping mbështet këto platforma."
+	},
+	"faq": {
+		"title": "Pyetje?",
+		"more": "Më shumë përgjigje te {faq}.",
+		"faqLink": "FAQ",
+		"setup": {
+			"q": "Si ta konfiguroj Disping?",
+			"a": "Fto Disping në serverin tënd, pastaj shto llogari nga paneli. Nëse të duhet ndihmë, dokumentacioni ka një udhëzues hap pas hapi."
+		},
+		"free": {
+			"q": "A është Disping falas?",
+			"a": "Po. Ndjekja e llogarive, mesazhet dhe embed-et e personalizuara janë falas në çdo platformë përveç X, që gjatë beta-s është vetëm për Premium. Disping Premium rrit kufirin e llogarive dhe shton emër, avatar dhe bio të personalizuar për botin, webhook-e të personalizuara dhe crossposting."
+		},
+		"speed": {
+			"q": "Sa të shpejta janë njoftimet?",
+			"a": "YouTube, Twitch dhe Bluesky e njoftojnë Disping sapo diçka publikohet, ndaj njoftimet mbërrijnë brenda sekondave. TikTok dhe Kick kontrollohen çdo disa minuta. Një kontroll rezervë kap gjithçka që i shpëton një përditësimi në kohë reale."
+		},
+		"limits": {
+			"q": "Sa llogari mund të ndjek?",
+			"a": "12 llogari për platformë në çdo server falas, 64 me Premium ose 200 me Pro. X është me pagesë gjatë beta-s, me deri në 12 llogari në Premium dhe 25 në Pro."
+		}
+	},
+	"cta": {
+		"title": "Bashkohu me të ardhmen.",
+		"subtitle": "Fillo të përdorësh Disping sot.",
+		"add": "Shto në Discord",
+		"support": "Mbështetja",
+		"premium": "Të duhen më shumë llogari apo emër dhe avatar i yti për botin? {link}",
+		"premiumLink": "Shiko Premium →",
+		"imageAlt": "Paneli i Disping me listën e kanaleve të YouTube që ndiqen në një server Discord, me kërkim, shtim dhe zgjedhje të shumëfishtë"
+	},
+	"features": {
+		"title": "Gjithçka që i duhet komunitetit tënd",
+		"subtitle": "Njoftime të shpejta, ashtu si i do.",
+		"realtime": {
+			"title": "Njoftime në kohë reale",
+			"description": "YouTube, Twitch, Bluesky e të tjera postohen sapo dalin live."
+		},
+		"updates": {
+			"title": "Postimet përditësohen vetë",
+			"description": "Kur një krijues modifikon postimin, Disping modifikon edhe mesazhin në Discord.",
+			"before": "Kur postohet",
+			"after": "Pasi krijuesi e rregullon"
+		},
+		"live": {
+			"title": "Transmetime, fije dhe evente",
+			"description": "Hap një fije diskutimi për çdo njoftim dhe krijo një event në Discord kur një krijues del live.",
+			"thread": "Fije diskutimi"
+		},
+		"filters": {
+			"title": "Vetëm postimet që të interesojnë",
+			"description": "Filtrat me fjalë kyçe i mbajnë njoftimet në temë.",
+			"allow": "Njofto vetëm nëse përmend",
+			"block": "Kapërce nëse përmend"
+		},
+		"identity": {
+			"title": "Bëje Disping tëndin",
+			"description": "Emri dhe avatari i komunitetit tënd me {premium}, plus mesazhe, embed-e dhe ping-e rolesh të personalizuara.",
+			"premium": "Premium"
+		},
+		"dashboard": {
+			"title": "Një panel për gjithçka",
+			"description": "Ndiq llogari, shiko paraprakisht mesazhet live dhe dallo njoftimet e prishura nga çdo pajisje.",
+			"active": "Aktive",
+			"notPosting": "Nuk poston",
+			"open": "Hap panelin",
+			"how": "Si funksionon"
+		},
+		"messages": {
+			"posted": "{name} sapo postoi {title}",
+			"newVideo": "{name} sapo postoi një video të re!",
+			"newVideoParty": "{name} sapo postoi një video të re 🎉",
+			"live": "{name} sapo doli live në Twitch!",
+			"playing": "Luan {game}"
+		}
+	}
+}

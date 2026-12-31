@@ -1,0 +1,29 @@
+{
+	"title": "Disping 状态",
+	"refresh": "刷新",
+	"main": "主要服务",
+	"website": "网站",
+	"error": "加载时出错。",
+	"poweredBy": "由 {provider} 提供支持",
+	"daysAgo": "{count} 天前",
+	"today": "今天",
+	"downtime": "{day} - 停机时间：{duration}",
+	"noData": "暂无数据",
+	"heading": {
+		"UP": "运行正常",
+		"PARTIAL": "部分故障",
+		"DOWN": "离线",
+		"MAINTENANCE": "维护中",
+		"UNKNOWN": "未知"
+	},
+	"relays": {
+		"title": "TikTok 中继",
+		"description": "Disping 将 TikTok 检查分配到这些服务器。其中一台冷却或离线时，只会让 TikTok 通知变慢。",
+		"operational": "运行正常",
+		"degraded": "冷却中",
+		"down": "离线",
+		"history": "{name} 过去 24 小时的状态",
+		"hoursAgo": "{count} 小时前",
+		"now": "现在"
+	}
+}

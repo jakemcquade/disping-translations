@@ -1,0 +1,113 @@
+{
+	"ui": {
+		"title": "Disping-dokumentasjon",
+		"metaTitle": "{page} | Disping-dokumentasjon",
+		"crumb": "Dokumentasjon /",
+		"menu": "Meny",
+		"navLabel": "Dokumentasjon",
+		"search": "Søk i dokumentasjonen",
+		"searchFailed": "Søket er ikke tilgjengelig akkurat nå.",
+		"searchHint": "Skriv for å søke etter sider, tagger og innstillinger.",
+		"loading": "Laster inn…",
+		"noResults": "Ingen resultater for «{query}».",
+		"pager": "Forrige og neste side",
+		"previous": "Forrige",
+		"next": "Neste",
+		"onThisPage": "På denne siden",
+		"lastUpdated": "Sist oppdatert {date}",
+		"untranslated": "Denne siden er ikke oversatt ennå, så den vises på engelsk."
+	},
+	"sections": {
+		"getting-started": "Kom i gang",
+		"notifications": "Varsler",
+		"platforms": "Plattformer",
+		"premium": "Premium",
+		"reference": "Referanse"
+	},
+	"pages": {
+		"index": {
+			"name": "Hjem",
+			"description": "Disping poster Discord-varsler for nye opplastinger, strømmer og innlegg fra YouTube, Twitch, TikTok, Kick, X, Bluesky, Rumble og Mastodon. Start her for å sette det opp."
+		},
+		"getting-started/invite": {
+			"name": "Invitere Disping",
+			"description": "Hvordan du legger Disping til på en Discord-server, og hvilke tillatelser den trenger."
+		},
+		"getting-started/dashboard": {
+			"name": "Dashbordet",
+			"description": "Hvordan du logger inn på Disping-dashbordet og finner frem i det."
+		},
+		"notifications": {
+			"name": "Følge en konto",
+			"description": "Hvordan du følger en konto, velger kanal og rolle, sender en testmelding og slutter å følge."
+		},
+		"notifications/messages": {
+			"name": "Egne meldinger",
+			"description": "Hvordan du skriver en egen varselmelding, og hele listen over tagger for hver plattform."
+		},
+		"notifications/embeds": {
+			"name": "Embeds",
+			"description": "Hvordan du setter opp embeden i et varsel: forfatter, tittel, beskrivelse, farge og knapp."
+		},
+		"notifications/advanced": {
+			"name": "Avanserte valg",
+			"description": "Tråder og live-arrangementer for Disping-varsler, og tillatelsene de trenger."
+		},
+		"notifications/webhooks": {
+			"name": "Egne webhooks",
+			"description": "Hvordan du sender varslene for en konto gjennom en Discord-webhook med eget navn og avatar."
+		},
+		"platforms/youtube": {
+			"name": "YouTube",
+			"description": "Følge YouTube-kanaler med Disping: godkjente formater, hva som utløser et varsel og tilgjengelige tagger."
+		},
+		"platforms/twitch": {
+			"name": "Twitch",
+			"description": "Følge Twitch-strømmere med Disping: godkjente formater, hva som utløser et varsel og tilgjengelige tagger."
+		},
+		"platforms/tiktok": {
+			"name": "TikTok",
+			"description": "Følge TikTok-skapere med Disping: godkjente formater, hva som utløser et varsel og tilgjengelige tagger."
+		},
+		"platforms/kick": {
+			"name": "Kick",
+			"description": "Følge Kick-strømmere med Disping: godkjente formater, hva som utløser et varsel og tilgjengelige tagger."
+		},
+		"platforms/x": {
+			"name": "X (Twitter)",
+			"description": "Følge X-kontoer (Twitter) med Disping: tilgjengelighet med Premium, godkjente formater, hva som utløser et varsel og tilgjengelige tagger."
+		},
+		"platforms/bluesky": {
+			"name": "Bluesky",
+			"description": "Følge Bluesky-kontoer med Disping: godkjente formater, hva som utløser et varsel og tilgjengelige tagger."
+		},
+		"platforms/rumble": {
+			"name": "Rumble",
+			"description": "Følge Rumble-kanaler med Disping: godkjente formater, hva som utløser et varsel og tilgjengelige tagger."
+		},
+		"platforms/mastodon": {
+			"name": "Mastodon",
+			"description": "Følge Mastodon-kontoer med Disping: godkjente formater, hva som utløser et varsel og tilgjengelige tagger."
+		},
+		"premium": {
+			"name": "Disping Premium",
+			"description": "Hva Disping Premium og Pro inneholder, priser, gratis prøveperiode, hvordan du aktiverer det på en server og hva som skjer når det slutter."
+		},
+		"custom-identity": {
+			"name": "Egen identitet",
+			"description": "Gi Disping eget navn, avatar og bio på serveren din."
+		},
+		"commands": {
+			"name": "Skråstrekkommandoer",
+			"description": "Skråstrekkommandoene Disping tilbyr i Discord."
+		},
+		"troubleshooting": {
+			"name": "Feilsøking",
+			"description": "Årsaker og løsninger for vanlige problemer med Disping, for eksempel varsler som ikke kommer frem."
+		},
+		"faq": {
+			"name": "Vanlige spørsmål",
+			"description": "Korte svar på vanlige spørsmål om Disping."
+		}
+	}
+}

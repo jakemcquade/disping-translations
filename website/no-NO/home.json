@@ -1,0 +1,94 @@
+{
+	"announcement": {
+		"badge": "Nyhet",
+		"text": "Varsler fra X (Twitter) er her!"
+	},
+	"hero": {
+		"title": "Varsler i sanntid.",
+		"highlight": "Null forsinkelse.",
+		"add": "Legg til i Discord",
+		"dashboard": "Kontrollpanel",
+		"rating": "Vurdert til {value}/5 i {count} anmeldelser på Top.gg"
+	},
+	"trusted": "Brukt av {members} brukere på {servers} servere",
+	"members": "{count} medlemmer",
+	"socials": {
+		"title": "Støttede plattformer",
+		"description": "Disping støtter disse plattformene."
+	},
+	"faq": {
+		"title": "Spørsmål?",
+		"more": "Flere svar finner du i {faq}.",
+		"faqLink": "FAQ",
+		"setup": {
+			"q": "Hvordan setter jeg opp Disping?",
+			"a": "Inviter Disping til serveren din, og legg deretter til kontoer i kontrollpanelet. Trenger du hjelp, har dokumentasjonen en trinnvis veiledning."
+		},
+		"free": {
+			"q": "Er Disping gratis?",
+			"a": "Ja. Sporing av kontoer, egne meldinger og embeds er gratis på alle plattformer unntatt X, som bare er for Premium i betaperioden. Disping Premium øker kontogrensen og gir eget botnavn, avatar og bio, egne webhooks og kryssposting."
+		},
+		"speed": {
+			"q": "Hvor raske er varslene?",
+			"a": "YouTube, Twitch og Bluesky gir Disping beskjed i det noe publiseres, så varslene kommer på sekunder. TikTok og Kick sjekkes med noen minutters mellomrom. En reservesjekk fanger opp alt en sanntidsoppdatering går glipp av."
+		},
+		"limits": {
+			"q": "Hvor mange kontoer kan jeg følge?",
+			"a": "12 kontoer per plattform på hver server gratis, 64 med Premium eller 200 med Pro. X koster penger i betaperioden, med opptil 12 kontoer på Premium og 25 på Pro."
+		}
+	},
+	"cta": {
+		"title": "Bli med inn i fremtiden.",
+		"subtitle": "Begynn å bruke Disping i dag.",
+		"add": "Legg til i Discord",
+		"support": "Støtte",
+		"premium": "Trenger du flere kontoer eller eget botnavn og avatar? {link}",
+		"premiumLink": "Se Premium →",
+		"imageAlt": "Disping-kontrollpanelet med YouTube-kanalene som følges på en Discord-server, med søk, legg til og flervalg"
+	},
+	"features": {
+		"title": "Alt fellesskapet ditt trenger",
+		"subtitle": "Raske varsler, slik du vil ha dem.",
+		"realtime": {
+			"title": "Varsler i sanntid",
+			"description": "YouTube, Twitch, Bluesky og flere postes i det de går live."
+		},
+		"updates": {
+			"title": "Innlegg oppdateres automatisk",
+			"description": "Når en skaper redigerer innlegget sitt, redigerer Disping Discord-meldingen også.",
+			"before": "Ved publisering",
+			"after": "Etter at skaperen har rettet det"
+		},
+		"live": {
+			"title": "Strømmer, tråder og arrangementer",
+			"description": "Start en diskusjonstråd for hvert varsel og lag et Discord-arrangement når en skaper går live.",
+			"thread": "Diskusjonstråd"
+		},
+		"filters": {
+			"title": "Bare innleggene du bryr deg om",
+			"description": "Nøkkelordfiltre holder kunngjøringene relevante.",
+			"allow": "Varsle bare hvis det nevner",
+			"block": "Hopp over hvis det nevner"
+		},
+		"identity": {
+			"title": "Gjør Disping til din egen",
+			"description": "Fellesskapets navn og avatar med {premium}, pluss egne meldinger, embeds og rollepinger.",
+			"premium": "Premium"
+		},
+		"dashboard": {
+			"title": "Ett kontrollpanel for alt",
+			"description": "Følg kontoer, forhåndsvis meldinger i sanntid og oppdag ødelagte varsler fra hvilken som helst enhet.",
+			"active": "Aktiv",
+			"notPosting": "Poster ikke",
+			"open": "Åpne kontrollpanelet",
+			"how": "Slik fungerer det"
+		},
+		"messages": {
+			"posted": "{name} har nettopp lagt ut {title}",
+			"newVideo": "{name} har nettopp lagt ut en ny video!",
+			"newVideoParty": "{name} har nettopp lagt ut en ny video 🎉",
+			"live": "{name} er nettopp live på Twitch!",
+			"playing": "Spiller {game}"
+		}
+	}
+}

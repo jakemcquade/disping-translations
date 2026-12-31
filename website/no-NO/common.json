@@ -1,0 +1,90 @@
+{
+	"language": {
+		"label": "Språk"
+	},
+	"meta": {
+		"site": {
+			"title": "Disping – Discord-varsler i sanntid, helt enkelt",
+			"description": "Varsle fellesskapet ditt om YouTube, Twitch, TikTok, X, Kick, Bluesky og mer – raskt og enkelt med Disping!"
+		},
+		"premium": {
+			"title": "Disping Premium – 2,99 $/måned for 2 servere",
+			"description": "Sammenlign Disping Free og Premium. Premium øker kontogrensen til 64 per plattform og gir deg egen bot-identitet, egne webhooks og kryssposting."
+		},
+		"docs": {
+			"title": "Disping-dokumentasjon – oppsett og konfigurasjon",
+			"description": "Disping legger ut Discord-varsler om nye opplastinger, strømmer og innlegg fra YouTube, Twitch, TikTok, Kick, X, Bluesky, Rumble og Mastodon. Start her for å sette det opp."
+		},
+		"status": {
+			"title": "Disping-status – oppetid og hendelseslogg",
+			"description": "Status i sanntid og oppetid de siste 90 dagene for Disping-boten, API-et og nettstedet."
+		},
+		"notFound": "Fant ikke siden"
+	},
+	"nav": {
+		"home": "Hjem",
+		"docs": "Dokumentasjon",
+		"premium": "Premium",
+		"vote": "Stem",
+		"status": "Status",
+		"terms": "Vilkår for bruk",
+		"privacy": "Personvernerklæring",
+		"support": "Støtte",
+		"menu": "Meny",
+		"goHome": "Gå til forsiden",
+		"logoAlt": "Disping-logo"
+	},
+	"user": {
+		"dashboard": "Kontrollpanel",
+		"analytics": "Statistikk",
+		"logout": "Logg ut",
+		"login": "Logg inn",
+		"menu": "Kontomeny"
+	},
+	"footer": {
+		"createdBy": "Laget av {name}"
+	},
+	"status": {
+		"UP": "Alle systemer fungerer",
+		"PARTIAL": "Delvis systemfeil",
+		"DOWN": "Full systemfeil",
+		"MAINTENANCE": "Systemvedlikehold",
+		"UNKNOWN": "Systemstatus ukjent"
+	},
+	"sale": {
+		"label": "Julesalg:",
+		"offer": "50 % rabatt på Premium med {code}",
+		"offerShort": "50 % rabatt på månedlig Premium med {code}",
+		"terms": "de første 3 månedene på månedsabonnement →",
+		"dismiss": "Lukk"
+	},
+	"cookies": {
+		"label": "Samtykke til informasjonskapsler",
+		"short": "Vi bruker nødvendige informasjonskapsler og personvernvennlig statistikk. {privacy}",
+		"long": "Vi bruker nødvendige informasjonskapsler for å holde deg innlogget, og statistikk uten informasjonskapsler som tar vare på personvernet, for å se hvordan nettstedet brukes. Du kan reservere deg mot statistikken. Les mer: {privacy}.",
+		"privacy": "Personvernerklæring",
+		"necessary": "Bare nødvendige",
+		"accept": "Godta"
+	},
+	"auth": {
+		"access_denied": "Du avbrøt Discord-autorisasjonen.",
+		"missing_code": "Discord sendte ingen autorisasjonskode. Prøv å logge inn på nytt.",
+		"auth_failed": "Beklager, noe gikk galt under autorisasjonen. Prøv å logge inn på nytt."
+	},
+	"error": {
+		"title": "Noe gikk galt",
+		"description": "Det oppstod en uventet feil da siden skulle lastes.",
+		"retry": "Prøv igjen",
+		"home": "Hjem",
+		"homeLabel": "Gå til forsiden"
+	},
+	"notFound": {
+		"eyebrow": "Feil 404",
+		"title": "Denne siden har gått offline.",
+		"description": "Lenken kan være ødelagt, eller siden kan ha blitt flyttet.",
+		"home": "Tilbake til forsiden",
+		"dashboard": "Åpne kontrollpanelet"
+	},
+	"learnMore": "Les mer",
+	"close": "Lukk"
+}

@@ -1,0 +1,113 @@
+{
+	"ui": {
+		"title": "Dokumentacioni i Disping",
+		"metaTitle": "{page} | Dokumentacioni i Disping",
+		"crumb": "Dokumentacioni /",
+		"menu": "Menyja",
+		"navLabel": "Dokumentacioni",
+		"search": "Kërko në dokumentacion",
+		"searchFailed": "Kërkimi nuk është i disponueshëm tani.",
+		"searchHint": "Shkruaj për të kërkuar faqe, etiketa dhe cilësime.",
+		"loading": "Po ngarkohet…",
+		"noResults": "Asnjë rezultat për “{query}”.",
+		"pager": "Faqja e mëparshme dhe e radhës",
+		"previous": "E mëparshmja",
+		"next": "E radhës",
+		"onThisPage": "Në këtë faqe",
+		"lastUpdated": "Përditësuar më {date}",
+		"untranslated": "Kjo faqe nuk është përkthyer ende, prandaj shfaqet në anglisht."
+	},
+	"sections": {
+		"getting-started": "Fillimi",
+		"notifications": "Njoftimet",
+		"platforms": "Platformat",
+		"premium": "Premium",
+		"reference": "Referenca"
+	},
+	"pages": {
+		"index": {
+			"name": "Kreu",
+			"description": "Disping poston njoftime në Discord për ngarkime, transmetime dhe postime të reja nga YouTube, Twitch, TikTok, Kick, X, Bluesky, Rumble dhe Mastodon. Fillo këtu për ta konfiguruar."
+		},
+		"getting-started/invite": {
+			"name": "Ftesa e Disping",
+			"description": "Si ta shtosh Disping në një server Discord dhe cilat leje i duhen."
+		},
+		"getting-started/dashboard": {
+			"name": "Paneli",
+			"description": "Si të hysh në panelin e Disping dhe të orientohesh në të."
+		},
+		"notifications": {
+			"name": "Ndjekja e një llogarie",
+			"description": "Si të ndjekësh një llogari, të zgjedhësh kanalin dhe rolin, të dërgosh një mesazh prove dhe të ndalosh ndjekjen."
+		},
+		"notifications/messages": {
+			"name": "Mesazhe të personalizuara",
+			"description": "Si të shkruash një mesazh njoftimi të personalizuar, dhe lista e plotë e etiketave për çdo platformë."
+		},
+		"notifications/embeds": {
+			"name": "Embed-et",
+			"description": "Si të konfigurosh embed-in e njoftimit: autori, titulli, përshkrimi, ngjyra dhe butoni."
+		},
+		"notifications/advanced": {
+			"name": "Opsione të avancuara",
+			"description": "Fije dhe evente live për njoftimet e Disping, dhe lejet që u duhen."
+		},
+		"notifications/webhooks": {
+			"name": "Webhook-e të personalizuara",
+			"description": "Si t'i dërgosh njoftimet e një llogarie përmes një webhook-u të Discord me emrin dhe avatarin e vet."
+		},
+		"platforms/youtube": {
+			"name": "YouTube",
+			"description": "Ndjekja e kanaleve YouTube me Disping: formatet e pranuara, çfarë nis një njoftim dhe etiketat e disponueshme."
+		},
+		"platforms/twitch": {
+			"name": "Twitch",
+			"description": "Ndjekja e streamer-ave Twitch me Disping: formatet e pranuara, çfarë nis një njoftim dhe etiketat e disponueshme."
+		},
+		"platforms/tiktok": {
+			"name": "TikTok",
+			"description": "Ndjekja e krijuesve TikTok me Disping: formatet e pranuara, çfarë nis një njoftim dhe etiketat e disponueshme."
+		},
+		"platforms/kick": {
+			"name": "Kick",
+			"description": "Ndjekja e streamer-ave Kick me Disping: formatet e pranuara, çfarë nis një njoftim dhe etiketat e disponueshme."
+		},
+		"platforms/x": {
+			"name": "X (Twitter)",
+			"description": "Ndjekja e llogarive X (Twitter) me Disping: disponueshmëria me Premium, formatet e pranuara, çfarë nis një njoftim dhe etiketat e disponueshme."
+		},
+		"platforms/bluesky": {
+			"name": "Bluesky",
+			"description": "Ndjekja e llogarive Bluesky me Disping: formatet e pranuara, çfarë nis një njoftim dhe etiketat e disponueshme."
+		},
+		"platforms/rumble": {
+			"name": "Rumble",
+			"description": "Ndjekja e kanaleve Rumble me Disping: formatet e pranuara, çfarë nis një njoftim dhe etiketat e disponueshme."
+		},
+		"platforms/mastodon": {
+			"name": "Mastodon",
+			"description": "Ndjekja e llogarive Mastodon me Disping: formatet e pranuara, çfarë nis një njoftim dhe etiketat e disponueshme."
+		},
+		"premium": {
+			"name": "Disping Premium",
+			"description": "Çfarë përfshijnë Disping Premium dhe Pro, çmimet, prova falas, si ta aktivizosh në një server dhe çfarë ndodh kur mbaron."
+		},
+		"custom-identity": {
+			"name": "Identitet i personalizuar",
+			"description": "Jepi Disping emrin, avatarin dhe bion e vet në serverin tënd."
+		},
+		"commands": {
+			"name": "Komandat slash",
+			"description": "Komandat slash që ofron Disping në Discord."
+		},
+		"troubleshooting": {
+			"name": "Zgjidhja e problemeve",
+			"description": "Shkaqet dhe zgjidhjet e problemeve të zakonshme me Disping, si njoftimet që nuk mbërrijnë."
+		},
+		"faq": {
+			"name": "Pyetje të shpeshta",
+			"description": "Përgjigje të shkurtra për pyetjet e zakonshme rreth Disping."
+		}
+	}
+}

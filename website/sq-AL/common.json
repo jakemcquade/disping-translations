@@ -1,0 +1,90 @@
+{
+	"language": {
+		"label": "Gjuha"
+	},
+	"meta": {
+		"site": {
+			"title": "Disping – Njoftime Discord në kohë reale, pa mundim",
+			"description": "Njofto komunitetin tënd për YouTube, Twitch, TikTok, X, Kick, Bluesky e të tjera – shpejt dhe lehtë me Disping!"
+		},
+		"premium": {
+			"title": "Disping Premium – 2,99 $/muaj për 2 serverë",
+			"description": "Krahaso Disping Free dhe Premium. Premium e rrit kufirin në 64 llogari për platformë dhe shton identitet të personalizuar të botit, webhook-e të personalizuara dhe crossposting."
+		},
+		"docs": {
+			"title": "Dokumentacioni i Disping – Udhëzues për konfigurimin",
+			"description": "Disping poston njoftime në Discord për ngarkime, transmetime dhe postime të reja nga YouTube, Twitch, TikTok, Kick, X, Bluesky, Rumble dhe Mastodon. Fillo këtu për ta konfiguruar."
+		},
+		"status": {
+			"title": "Statusi i Disping – Disponueshmëria dhe historiku i incidenteve",
+			"description": "Statusi i drejtpërdrejtë dhe disponueshmëria për 90 ditë e botit të Discord, API-së dhe faqes së Disping."
+		},
+		"notFound": "Faqja nuk u gjet"
+	},
+	"nav": {
+		"home": "Kreu",
+		"docs": "Dokumentacioni",
+		"premium": "Premium",
+		"vote": "Voto",
+		"status": "Statusi",
+		"terms": "Kushtet e shërbimit",
+		"privacy": "Politika e privatësisë",
+		"support": "Mbështetja",
+		"menu": "Menyja",
+		"goHome": "Shko te kreu",
+		"logoAlt": "Logoja e Disping"
+	},
+	"user": {
+		"dashboard": "Paneli",
+		"analytics": "Analitika",
+		"logout": "Dil",
+		"login": "Hyr",
+		"menu": "Menyja e llogarisë"
+	},
+	"footer": {
+		"createdBy": "Krijuar nga {name}"
+	},
+	"status": {
+		"UP": "Të gjitha sistemet funksionojnë",
+		"PARTIAL": "Ndërprerje e pjesshme e sistemit",
+		"DOWN": "Ndërprerje e plotë e sistemit",
+		"MAINTENANCE": "Mirëmbajtje e sistemit",
+		"UNKNOWN": "Statusi i sistemit i panjohur"
+	},
+	"sale": {
+		"label": "Ofertë Krishtlindjesh:",
+		"offer": "50% zbritje për Premium me {code}",
+		"offerShort": "50% zbritje për Premium mujor me {code}",
+		"terms": "për 3 muajt e parë në planet mujore →",
+		"dismiss": "Mbyll"
+	},
+	"cookies": {
+		"label": "Pëlqimi për cookie-t",
+		"short": "Përdorim cookie të domosdoshme dhe analitikë që respekton privatësinë. {privacy}",
+		"long": "Përdorim cookie të domosdoshme që të mbetesh i identifikuar, si dhe analitikë pa cookie që respekton privatësinë për të parë si përdoret faqja. Mund ta refuzosh analitikën. Më shumë: {privacy}.",
+		"privacy": "Politika e privatësisë",
+		"necessary": "Vetëm të domosdoshmet",
+		"accept": "Prano"
+	},
+	"auth": {
+		"access_denied": "E anulove autorizimin në Discord.",
+		"missing_code": "Discord nuk dërgoi kod autorizimi. Provo të hysh përsëri.",
+		"auth_failed": "Na vjen keq, diçka shkoi keq gjatë autorizimit. Provo të hysh përsëri."
+	},
+	"error": {
+		"title": "Diçka shkoi keq",
+		"description": "Ndodhi një gabim i papritur gjatë ngarkimit të kësaj faqeje.",
+		"retry": "Provo përsëri",
+		"home": "Kreu",
+		"homeLabel": "Shko te kreu"
+	},
+	"notFound": {
+		"eyebrow": "Gabim 404",
+		"title": "Kjo faqe doli offline.",
+		"description": "Lidhja mund të jetë e prishur ose faqja mund të jetë zhvendosur.",
+		"home": "Kthehu te kreu",
+		"dashboard": "Hap panelin"
+	},
+	"learnMore": "Mëso më shumë",
+	"close": "Mbyll"
+}

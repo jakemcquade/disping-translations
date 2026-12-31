@@ -1,0 +1,90 @@
+{
+	"language": {
+		"label": "语言"
+	},
+	"meta": {
+		"site": {
+			"title": "Disping – 轻松实现实时 Discord 通知",
+			"description": "通过 Disping，快速轻松地把 YouTube、Twitch、TikTok、X、Kick、Bluesky 等平台的动态通知给你的社区！"
+		},
+		"premium": {
+			"title": "Disping Premium – 每月 2.99 美元，可用于 2 个服务器",
+			"description": "比较 Disping 免费版和 Premium。Premium 将每个平台的账号上限提高到 64 个，并提供自定义机器人身份、自定义 Webhook 和跨频道发布。"
+		},
+		"docs": {
+			"title": "Disping 文档 – 安装与配置指南",
+			"description": "Disping 会在 Discord 中推送 YouTube、Twitch、TikTok、Kick、X、Bluesky、Rumble 和 Mastodon 上的新视频、直播和帖子通知。从这里开始设置。"
+		},
+		"status": {
+			"title": "Disping 状态 – 运行时间与事件历史",
+			"description": "Disping Discord 机器人、API 和网站的实时状态及 90 天运行时间记录。"
+		},
+		"notFound": "页面未找到"
+	},
+	"nav": {
+		"home": "首页",
+		"docs": "文档",
+		"premium": "Premium",
+		"vote": "投票",
+		"status": "状态",
+		"terms": "服务条款",
+		"privacy": "隐私政策",
+		"support": "支持",
+		"menu": "菜单",
+		"goHome": "返回首页",
+		"logoAlt": "Disping 标志"
+	},
+	"user": {
+		"dashboard": "控制面板",
+		"analytics": "数据分析",
+		"logout": "退出登录",
+		"login": "登录",
+		"menu": "账号菜单"
+	},
+	"footer": {
+		"createdBy": "由 {name} 创建"
+	},
+	"status": {
+		"UP": "所有系统运行正常",
+		"PARTIAL": "部分系统故障",
+		"DOWN": "系统全面故障",
+		"MAINTENANCE": "系统维护中",
+		"UNKNOWN": "系统状态未知"
+	},
+	"sale": {
+		"label": "圣诞促销：",
+		"offer": "使用 {code} 享 Premium 五折",
+		"offerShort": "使用 {code} 享按月 Premium 五折",
+		"terms": "月付方案前 3 个月适用 →",
+		"dismiss": "关闭"
+	},
+	"cookies": {
+		"label": "Cookie 同意",
+		"short": "我们使用必要的 Cookie 和注重隐私的统计分析。{privacy}",
+		"long": "我们使用必要的 Cookie 来保持你的登录状态，并使用不依赖 Cookie、注重隐私的统计分析来了解网站的使用情况。你可以选择不参与统计分析。请阅读我们的{privacy}。",
+		"privacy": "隐私政策",
+		"necessary": "仅必要",
+		"accept": "接受"
+	},
+	"auth": {
+		"access_denied": "你取消了 Discord 授权。",
+		"missing_code": "Discord 未发送授权码，请重新登录。",
+		"auth_failed": "抱歉，授权时出现问题，请重新登录。"
+	},
+	"error": {
+		"title": "出错了",
+		"description": "加载此页面时发生意外错误。",
+		"retry": "重试",
+		"home": "首页",
+		"homeLabel": "返回首页"
+	},
+	"notFound": {
+		"eyebrow": "错误 404",
+		"title": "此页面已下线。",
+		"description": "链接可能已失效，或页面已被移动。",
+		"home": "返回首页",
+		"dashboard": "打开控制面板"
+	},
+	"learnMore": "了解更多",
+	"close": "关闭"
+}

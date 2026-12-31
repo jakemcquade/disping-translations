@@ -1,0 +1,29 @@
+{
+	"title": "Статус Disping",
+	"refresh": "Обновить",
+	"main": "Основное",
+	"website": "Сайт",
+	"error": "Произошла ошибка при загрузке.",
+	"poweredBy": "Работает на {provider}",
+	"daysAgo": "{count} дней назад",
+	"today": "Сегодня",
+	"downtime": "{day} — простой: {duration}",
+	"noData": "Нет данных",
+	"heading": {
+		"UP": "Работает",
+		"PARTIAL": "Частичный сбой",
+		"DOWN": "Не в сети",
+		"MAINTENANCE": "Обслуживание",
+		"UNKNOWN": "Неизвестно"
+	},
+	"relays": {
+		"title": "Ретрансляторы TikTok",
+		"description": "Disping распределяет проверки TikTok между этими серверами. Если один из них на паузе или не в сети, уведомления TikTok просто приходят медленнее.",
+		"operational": "Работает",
+		"degraded": "На паузе",
+		"down": "Не в сети",
+		"history": "{name} за последние 24 часа",
+		"hoursAgo": "{count} ч назад",
+		"now": "Сейчас"
+	}
+}

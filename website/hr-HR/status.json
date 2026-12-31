@@ -1,0 +1,29 @@
+{
+	"title": "Disping status",
+	"refresh": "Osvježi",
+	"main": "Glavno",
+	"website": "Web-stranica",
+	"error": "Došlo je do pogreške pri učitavanju.",
+	"poweredBy": "Pokreće {provider}",
+	"daysAgo": "Prije {count} dana",
+	"today": "Danas",
+	"downtime": "{day} - Prekid rada: {duration}",
+	"noData": "Nema podataka",
+	"heading": {
+		"UP": "U funkciji",
+		"PARTIAL": "Djelomični prekid",
+		"DOWN": "Izvan mreže",
+		"MAINTENANCE": "Održavanje",
+		"UNKNOWN": "Nepoznato"
+	},
+	"relays": {
+		"title": "TikTok releji",
+		"description": "Disping raspoređuje TikTok provjere na ove poslužitelje. Ako je jedan pauziran ili izvan mreže, TikTok obavijesti samo stižu sporije.",
+		"operational": "U funkciji",
+		"degraded": "Kratka pauza",
+		"down": "Izvan mreže",
+		"history": "{name} u zadnja 24 sata",
+		"hoursAgo": "Prije {count} h",
+		"now": "Sada"
+	}
+}

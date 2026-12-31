@@ -1,0 +1,29 @@
+{
+	"title": "Status Disping",
+	"refresh": "Muat ulang",
+	"main": "Utama",
+	"website": "Situs web",
+	"error": "Terjadi kesalahan saat memuat.",
+	"poweredBy": "Didukung oleh {provider}",
+	"daysAgo": "{count} hari lalu",
+	"today": "Hari ini",
+	"downtime": "{day} - Waktu henti: {duration}",
+	"noData": "Tidak ada data",
+	"heading": {
+		"UP": "Beroperasi",
+		"PARTIAL": "Gangguan sebagian",
+		"DOWN": "Offline",
+		"MAINTENANCE": "Pemeliharaan",
+		"UNKNOWN": "Tidak diketahui"
+	},
+	"relays": {
+		"title": "Relay TikTok",
+		"description": "Disping membagi pengecekan TikTok ke server-server ini. Jika salah satunya sedang jeda atau offline, notifikasi TikTok hanya menjadi lebih lambat.",
+		"operational": "Beroperasi",
+		"degraded": "Sedang jeda",
+		"down": "Offline",
+		"history": "{name} dalam 24 jam terakhir",
+		"hoursAgo": "{count} jam lalu",
+		"now": "Sekarang"
+	}
+}

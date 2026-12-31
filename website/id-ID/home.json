@@ -1,0 +1,94 @@
+{
+	"announcement": {
+		"badge": "Baru",
+		"text": "Notifikasi X (Twitter) sudah hadir!"
+	},
+	"hero": {
+		"title": "Notifikasi real-time.",
+		"highlight": "Tanpa jeda.",
+		"add": "Tambahkan ke Discord",
+		"dashboard": "Dasbor",
+		"rating": "Rating {value}/5 dari {count} ulasan di Top.gg"
+	},
+	"trusted": "Dipercaya oleh {members} pengguna di {servers} server",
+	"members": "{count} Anggota",
+	"socials": {
+		"title": "Platform yang didukung",
+		"description": "Disping mendukung platform berikut."
+	},
+	"faq": {
+		"title": "Ada pertanyaan?",
+		"more": "Jawaban lainnya ada di {faq}.",
+		"faqLink": "FAQ",
+		"setup": {
+			"q": "Bagaimana cara menyiapkan Disping?",
+			"a": "Undang Disping ke server Anda, lalu tambahkan akun dari dasbor. Jika butuh bantuan, dokumentasi punya panduan langkah demi langkah."
+		},
+		"free": {
+			"q": "Apakah Disping gratis?",
+			"a": "Ya. Melacak akun, pesan kustom, dan embed gratis di semua platform kecuali X, yang khusus Premium selama masa beta. Disping Premium menaikkan batas akun serta menambahkan nama, avatar, dan bio bot kustom, webhook kustom, dan crossposting."
+		},
+		"speed": {
+			"q": "Seberapa cepat notifikasinya?",
+			"a": "YouTube, Twitch, dan Bluesky langsung memberi tahu Disping begitu ada yang tayang, jadi notifikasi tiba dalam hitungan detik. TikTok dan Kick dicek setiap beberapa menit. Pengecekan cadangan menangkap apa pun yang terlewat oleh pembaruan real-time."
+		},
+		"limits": {
+			"q": "Berapa banyak akun yang bisa saya lacak?",
+			"a": "Gratis 12 akun per platform di setiap server, 64 dengan Premium atau 200 dengan Pro. X berbayar selama masa beta, hingga 12 akun di Premium dan 25 di Pro."
+		}
+	},
+	"cta": {
+		"title": "Bergabunglah dengan masa depan.",
+		"subtitle": "Mulai gunakan Disping hari ini.",
+		"add": "Tambahkan ke Discord",
+		"support": "Dukungan",
+		"premium": "Butuh lebih banyak akun atau nama dan avatar bot sendiri? {link}",
+		"premiumLink": "Lihat Premium →",
+		"imageAlt": "Dasbor Disping yang menampilkan kanal YouTube yang dilacak di server Discord, dengan pencarian, tombol tambah, dan pilihan massal"
+	},
+	"features": {
+		"title": "Semua yang dibutuhkan komunitas Anda",
+		"subtitle": "Notifikasi cepat, sesuai keinginan Anda.",
+		"realtime": {
+			"title": "Notifikasi real-time",
+			"description": "YouTube, Twitch, Bluesky, dan lainnya diposting begitu mereka tayang."
+		},
+		"updates": {
+			"title": "Postingan diperbarui otomatis",
+			"description": "Saat kreator mengedit postingannya, Disping juga mengedit pesan Discord-nya.",
+			"before": "Saat diposting",
+			"after": "Setelah kreator memperbaikinya"
+		},
+		"live": {
+			"title": "Siaran langsung, thread, dan acara",
+			"description": "Buat thread diskusi untuk setiap notifikasi dan acara Discord saat kreator mulai siaran langsung.",
+			"thread": "Thread diskusi"
+		},
+		"filters": {
+			"title": "Hanya postingan yang Anda pedulikan",
+			"description": "Filter kata kunci menjaga pengumuman tetap relevan.",
+			"allow": "Hanya beri tahu jika menyebut",
+			"block": "Lewati jika menyebut"
+		},
+		"identity": {
+			"title": "Jadikan Disping milik Anda",
+			"description": "Nama dan avatar komunitas Anda dengan {premium}, plus pesan, embed, dan ping peran kustom.",
+			"premium": "Premium"
+		},
+		"dashboard": {
+			"title": "Satu dasbor untuk semuanya",
+			"description": "Lacak akun, pratinjau pesan secara langsung, dan temukan notifikasi yang rusak dari perangkat apa pun.",
+			"active": "Aktif",
+			"notPosting": "Tidak memposting",
+			"open": "Buka dasbor",
+			"how": "Cara kerjanya"
+		},
+		"messages": {
+			"posted": "{name} baru saja memposting {title}",
+			"newVideo": "{name} baru saja memposting video baru!",
+			"newVideoParty": "{name} baru saja memposting video baru 🎉",
+			"live": "{name} baru saja live di Twitch!",
+			"playing": "Bermain {game}"
+		}
+	}
+}

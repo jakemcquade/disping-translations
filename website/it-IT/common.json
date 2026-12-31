@@ -1,0 +1,90 @@
+{
+	"language": {
+		"label": "Lingua"
+	},
+	"meta": {
+		"site": {
+			"title": "Disping – Notifiche Discord in tempo reale, in modo semplice",
+			"description": "Avvisa la tua community su YouTube, Twitch, TikTok, X, Kick, Bluesky e altro ancora, in modo rapido e semplice con Disping!"
+		},
+		"premium": {
+			"title": "Disping Premium – 2,99 $/mese per 2 server",
+			"description": "Confronta Disping Free e Premium. Premium aumenta il limite a 64 account per piattaforma e aggiunge un'identità del bot personalizzata, webhook personalizzati e crossposting."
+		},
+		"docs": {
+			"title": "Documentazione di Disping – Guida a installazione e configurazione",
+			"description": "Disping pubblica notifiche su Discord per nuovi caricamenti, live e post da YouTube, Twitch, TikTok, Kick, X, Bluesky, Rumble e Mastodon. Inizia da qui per configurarlo."
+		},
+		"status": {
+			"title": "Stato di Disping – Disponibilità e cronologia degli incidenti",
+			"description": "Stato in tempo reale e disponibilità degli ultimi 90 giorni per il bot Discord, l'API e il sito di Disping."
+		},
+		"notFound": "Pagina non trovata"
+	},
+	"nav": {
+		"home": "Home",
+		"docs": "Documentazione",
+		"premium": "Premium",
+		"vote": "Vota",
+		"status": "Stato",
+		"terms": "Termini di servizio",
+		"privacy": "Informativa sulla privacy",
+		"support": "Supporto",
+		"menu": "Menu",
+		"goHome": "Vai alla home",
+		"logoAlt": "Logo di Disping"
+	},
+	"user": {
+		"dashboard": "Dashboard",
+		"analytics": "Statistiche",
+		"logout": "Esci",
+		"login": "Accedi",
+		"menu": "Menu dell'account"
+	},
+	"footer": {
+		"createdBy": "Creato da {name}"
+	},
+	"status": {
+		"UP": "Tutti i sistemi sono operativi",
+		"PARTIAL": "Interruzione parziale del sistema",
+		"DOWN": "Interruzione totale del sistema",
+		"MAINTENANCE": "Manutenzione del sistema",
+		"UNKNOWN": "Stato del sistema sconosciuto"
+	},
+	"sale": {
+		"label": "Saldi di Natale:",
+		"offer": "50% di sconto su Premium con {code}",
+		"offerShort": "50% di sconto su Premium mensile con {code}",
+		"terms": "per i primi 3 mesi sui piani mensili →",
+		"dismiss": "Chiudi"
+	},
+	"cookies": {
+		"label": "Consenso ai cookie",
+		"short": "Usiamo cookie essenziali e statistiche rispettose della privacy. {privacy}",
+		"long": "Usiamo cookie essenziali per mantenere l'accesso, oltre a statistiche senza cookie e rispettose della privacy per capire come viene usato il sito. Puoi rifiutare le statistiche. Leggi la nostra {privacy}.",
+		"privacy": "Informativa sulla privacy",
+		"necessary": "Solo necessari",
+		"accept": "Accetta"
+	},
+	"auth": {
+		"access_denied": "Hai annullato l'autorizzazione di Discord.",
+		"missing_code": "Discord non ha inviato un codice di autorizzazione. Prova ad accedere di nuovo.",
+		"auth_failed": "Spiacenti, si è verificato un problema durante l'autorizzazione. Prova ad accedere di nuovo."
+	},
+	"error": {
+		"title": "Qualcosa è andato storto",
+		"description": "Si è verificato un errore imprevisto durante il caricamento della pagina.",
+		"retry": "Riprova",
+		"home": "Home",
+		"homeLabel": "Vai alla home"
+	},
+	"notFound": {
+		"eyebrow": "Errore 404",
+		"title": "Questa pagina è andata offline.",
+		"description": "Il link potrebbe essere errato, oppure la pagina è stata spostata.",
+		"home": "Torna alla home",
+		"dashboard": "Apri la dashboard"
+	},
+	"learnMore": "Scopri di più",
+	"close": "Chiudi"
+}

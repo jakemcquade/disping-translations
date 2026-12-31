@@ -1,0 +1,94 @@
+{
+	"announcement": {
+		"badge": "Nouveau",
+		"text": "Les notifications X (Twitter) sont arrivées !"
+	},
+	"hero": {
+		"title": "Notifications en temps réel.",
+		"highlight": "Zéro délai.",
+		"add": "Ajouter à Discord",
+		"dashboard": "Tableau de bord",
+		"rating": "Noté {value}/5 sur {count} avis sur Top.gg"
+	},
+	"trusted": "Adopté par {members} d'utilisateurs sur {servers} serveurs",
+	"members": "{count} membres",
+	"socials": {
+		"title": "Réseaux pris en charge",
+		"description": "Disping prend en charge ces plateformes."
+	},
+	"faq": {
+		"title": "Des questions ?",
+		"more": "Plus de réponses dans la {faq}.",
+		"faqLink": "FAQ",
+		"setup": {
+			"q": "Comment configurer Disping ?",
+			"a": "Invitez Disping sur votre serveur, puis ajoutez des comptes depuis le tableau de bord. Besoin d'aide ? La documentation propose un guide pas à pas."
+		},
+		"free": {
+			"q": "Disping est-il gratuit ?",
+			"a": "Oui. Le suivi des comptes, les messages et les embeds personnalisés sont gratuits sur toutes les plateformes sauf X, réservé à Premium pendant sa bêta. Disping Premium augmente la limite de comptes et ajoute un nom, un avatar et une bio personnalisés pour le bot, des webhooks personnalisés et le crossposting."
+		},
+		"speed": {
+			"q": "Les notifications sont-elles rapides ?",
+			"a": "YouTube, Twitch et Bluesky préviennent Disping dès qu'une publication est en ligne : les alertes arrivent en quelques secondes. TikTok et Kick sont vérifiés toutes les quelques minutes. Une vérification de secours rattrape tout ce qu'une mise à jour en temps réel aurait manqué."
+		},
+		"limits": {
+			"q": "Combien de comptes puis-je suivre ?",
+			"a": "12 comptes par plateforme et par serveur gratuitement, 64 avec Premium ou 200 avec Pro. X est payant pendant sa bêta, avec jusqu'à 12 comptes sur Premium et 25 sur Pro."
+		}
+	},
+	"cta": {
+		"title": "Rejoignez le futur.",
+		"subtitle": "Commencez à utiliser Disping dès aujourd'hui.",
+		"add": "Ajouter à Discord",
+		"support": "Support",
+		"premium": "Besoin de plus de comptes ou d'un nom et d'un avatar personnalisés pour le bot ? {link}",
+		"premiumLink": "Voir Premium →",
+		"imageAlt": "Tableau de bord Disping listant les chaînes YouTube suivies sur un serveur Discord, avec recherche, ajout et sélection multiple"
+	},
+	"features": {
+		"title": "Tout ce dont votre communauté a besoin",
+		"subtitle": "Des notifications rapides, à votre façon.",
+		"realtime": {
+			"title": "Notifications en temps réel",
+			"description": "YouTube, Twitch, Bluesky et d'autres sont publiés dès qu'ils sont en ligne."
+		},
+		"updates": {
+			"title": "Les publications se mettent à jour automatiquement",
+			"description": "Quand un créateur modifie sa publication, Disping modifie aussi le message Discord.",
+			"before": "À la publication",
+			"after": "Après la correction du créateur"
+		},
+		"live": {
+			"title": "Lives, fils et événements",
+			"description": "Ouvrez un fil de discussion pour chaque notification et créez un événement Discord quand un créateur passe en live.",
+			"thread": "Fil de discussion"
+		},
+		"filters": {
+			"title": "Seulement les publications qui vous intéressent",
+			"description": "Les filtres par mots-clés évitent les annonces hors sujet.",
+			"allow": "Notifier seulement en cas de mention de",
+			"block": "Ignorer en cas de mention de"
+		},
+		"identity": {
+			"title": "Personnalisez Disping",
+			"description": "Le nom et l'avatar de votre communauté avec {premium}, ainsi que des messages, des embeds et des mentions de rôles personnalisés.",
+			"premium": "Premium"
+		},
+		"dashboard": {
+			"title": "Un seul tableau de bord pour tout",
+			"description": "Suivez des comptes, prévisualisez les messages en direct et repérez les notifications en erreur depuis n'importe quel appareil.",
+			"active": "Actif",
+			"notPosting": "Ne publie pas",
+			"open": "Ouvrir le tableau de bord",
+			"how": "Comment ça marche"
+		},
+		"messages": {
+			"posted": "{name} vient de publier {title}",
+			"newVideo": "{name} vient de publier une nouvelle vidéo !",
+			"newVideoParty": "{name} vient de publier une nouvelle vidéo 🎉",
+			"live": "{name} est en live sur Twitch !",
+			"playing": "Joue à {game}"
+		}
+	}
+}

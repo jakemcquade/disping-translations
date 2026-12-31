@@ -1,0 +1,29 @@
+{
+	"title": "Estado de Disping",
+	"refresh": "Actualizar",
+	"main": "Principal",
+	"website": "Sitio web",
+	"error": "Se ha producido un error al cargar.",
+	"poweredBy": "Con la tecnología de {provider}",
+	"daysAgo": "Hace {count} días",
+	"today": "Hoy",
+	"downtime": "{day} - Inactividad: {duration}",
+	"noData": "Sin datos",
+	"heading": {
+		"UP": "Operativo",
+		"PARTIAL": "Caída parcial",
+		"DOWN": "Sin conexión",
+		"MAINTENANCE": "Mantenimiento",
+		"UNKNOWN": "Desconocido"
+	},
+	"relays": {
+		"title": "Relés de TikTok",
+		"description": "Disping reparte las comprobaciones de TikTok entre estos servidores. Si uno está en pausa o sin conexión, las notificaciones de TikTok solo llegan más despacio.",
+		"operational": "Operativo",
+		"degraded": "En pausa",
+		"down": "Sin conexión",
+		"history": "{name} en las últimas 24 horas",
+		"hoursAgo": "Hace {count} h",
+		"now": "Ahora"
+	}
+}

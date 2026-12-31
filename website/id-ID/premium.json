@@ -1,0 +1,132 @@
+{
+	"description": "Semua yang membuat notifikasi berjalan itu gratis. Premium memberi server yang terus berkembang lebih banyak ruang, notifikasi X, dan bot yang tampak seperti bagian dari komunitas Anda.",
+	"free": {
+		"add": "Tambahkan Disping",
+		"note": "Gratis di setiap server yang Anda tambahkan."
+	},
+	"trialNote": "Gratis 14 hari.",
+	"discord": "Atau berlangganan di Discord",
+	"perksLabel": "Yang ditambahkan Premium",
+	"perks": {
+		"x": {
+			"title": "Notifikasi X",
+			"desc": "Hingga 12 akun X. Khusus Premium selama beta."
+		},
+		"identity": {
+			"title": "Bot Anda sendiri",
+			"desc": "Nama, avatar, dan bio server Anda di setiap postingan."
+		},
+		"accounts": {
+			"title": "5× lebih banyak akun",
+			"desc": "64 per platform, bukan 12, di kedua server."
+		},
+		"checks": {
+			"title": "Pengecekan lebih cepat",
+			"desc": "TikTok, Kick, Rumble, dan Mastodon sekitar setiap menit."
+		}
+	},
+	"lists": {
+		"free": {
+			"accounts": "12 akun per platform",
+			"realtime": "YouTube dan Twitch real-time",
+			"custom": "Pesan dan embed kustom",
+			"threads": "Thread dan acara live"
+		},
+		"premium": {
+			"everything": "Semua fitur Free, di 2 server",
+			"accounts": "64 akun per platform",
+			"x": "12 akun X per server (beta)",
+			"identity": "Nama, avatar, dan bio bot kustom",
+			"webhooks": "Webhook kustom dan crossposting"
+		},
+		"pro": {
+			"everything": "Semua fitur Premium, di 4 server",
+			"accounts": "200 akun per platform",
+			"x": "25 akun X per server (beta)",
+			"identity": "Nama, avatar, dan bio bot kustom",
+			"webhooks": "Webhook kustom dan crossposting"
+		}
+	},
+	"compare": {
+		"title": "Bandingkan paket",
+		"feature": "Fitur",
+		"included": "Termasuk",
+		"notIncluded": "Tidak termasuk",
+		"any": "Tanpa batas",
+		"inTurn": "Bergiliran",
+		"accounts": "{count} akun",
+		"rows": {
+			"servers": "Server yang termasuk",
+			"checks": "TikTok, Kick, Rumble, dan Mastodon dicek sekitar setiap menit",
+			"x": "Notifikasi X (beta)",
+			"accounts": "Akun yang dilacak per platform",
+			"identity": "Nama, avatar, dan bio bot kustom",
+			"webhooks": "Webhook kustom",
+			"crosspost": "Crossposting ke server pengikut",
+			"test": "Pesan uji tanpa vote di top.gg",
+			"realtime": "Notifikasi YouTube dan Twitch real-time",
+			"filter": "Filter video, siaran langsung, dan Shorts",
+			"custom": "Pesan, embed, dan tag kustom",
+			"updates": "Pesan diperbarui saat postingan berubah",
+			"threads": "Thread dan acara live"
+		}
+	},
+	"faq": {
+		"title": "Pertanyaan yang Sering Diajukan",
+		"more": "Detail lengkap ada di {link}.",
+		"docs": "dokumentasi Premium",
+		"servers": {
+			"q": "Berapa server yang dicakup Premium?",
+			"a": "Dua dengan Premium, empat dengan Pro. Setelah berlangganan, pilih Aktifkan Premium pada server di dasbor. Anda bisa memindahkan Premium antar-server kapan saja."
+		},
+		"trial": {
+			"q": "Apakah ada uji coba gratis?",
+			"a": "Ya. Berlangganan dengan kartu dimulai dengan 14 hari gratis, sekali per orang. Anda baru ditagih setelah uji coba berakhir, dan bisa membatalkan kapan saja sebelumnya dari Kelola tagihan. Selama uji coba, X dibatasi 3 akun per server; ke-12 akun terbuka setelah pembayaran pertama."
+		},
+		"pay": {
+			"q": "Bagaimana cara membayar?",
+			"a": "Berlangganan di sini dengan kartu melalui Stripe, bulanan atau tahunan (hemat 20%), atau bulanan di Discord. Premium mencakup dua server dan Pro empat. Kelola langganan kartu dari Kelola tagihan di dasbor, dan langganan Discord di pengaturan Discord Anda."
+		},
+		"cancel": {
+			"q": "Apa yang terjadi jika saya membatalkan?",
+			"a": "Notifikasi tetap berjalan. Batas kembali menjadi 12 akun per platform, akun yang sudah ada di atas batas tetap memposting, dan identitas kustom dihapus tetapi disimpan kalau Anda memperpanjang. Crossposting berhenti, webhook yang sudah diatur tetap berjalan, dan notifikasi X dijeda sampai Anda memperpanjang."
+		},
+		"accounts": {
+			"q": "Berapa banyak akun yang bisa saya lacak?",
+			"a": "Server gratis bisa melacak 12 akun per platform, server Premium 64, dan server Pro 200. X berbayar selama masa beta, hingga 12 akun per server di Premium dan 25 di Pro."
+		},
+		"x": {
+			"q": "Kenapa X hanya untuk Premium?",
+			"a": "Disping dibuat dan dijalankan oleh seorang mahasiswa. Tidak seperti platform lain, X mengenakan biaya untuk setiap postingan yang dibaca Disping, jadi Premium menutup biaya itu selama beta. Paket gratis akan menyusul setelah cukup banyak server yang mendukung."
+		},
+		"speed": {
+			"q": "Apakah server gratis mendapat notifikasi lebih lambat?",
+			"a": "YouTube dan Twitch real-time untuk semua server. TikTok, Kick, Rumble, dan Mastodon dicek bergiliran di server gratis, dan sekitar setiap menit di server Premium."
+		}
+	},
+	"cta": {
+		"title": "Coba Premium gratis selama 14 hari",
+		"description": "Setelah itu mulai {price}/bulan ditagih tahunan, untuk 2 server. Tidak ada biaya jika Anda membatalkan sebelum uji coba berakhir."
+	},
+	"plans": {
+		"period": "Periode tagihan",
+		"monthly": "Bulanan",
+		"yearly": "Tahunan",
+		"save": "Hemat 20%",
+		"perMonth": "/ bulan",
+		"billedYearly": "Ditagih {price} per tahun {full}",
+		"billedMonthly": "Ditagih bulanan",
+		"sale": "Diskon 50% dengan {code}",
+		"noCard": "Tanpa kartu",
+		"popular": "Paling populer",
+		"proNote": "Gratis 14 hari. Batalkan kapan saja.",
+		"free": "Free",
+		"premium": "Premium",
+		"pro": "Pro"
+	},
+	"checkout": {
+		"start": "Mulai uji coba gratis 14 hari",
+		"opening": "Membuka checkout...",
+		"failed": "Tidak dapat memulai checkout. Silakan coba lagi."
+	}
+}

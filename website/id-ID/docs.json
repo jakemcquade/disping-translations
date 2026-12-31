@@ -1,0 +1,113 @@
+{
+	"ui": {
+		"title": "Dokumentasi Disping",
+		"metaTitle": "{page} | Dokumentasi Disping",
+		"crumb": "Dokumentasi /",
+		"menu": "Menu",
+		"navLabel": "Dokumentasi",
+		"search": "Cari di dokumentasi",
+		"searchFailed": "Pencarian sedang tidak tersedia.",
+		"searchHint": "Ketik untuk mencari halaman, tag, dan pengaturan.",
+		"loading": "Memuat…",
+		"noResults": "Tidak ada hasil untuk “{query}”.",
+		"pager": "Halaman sebelumnya dan berikutnya",
+		"previous": "Sebelumnya",
+		"next": "Berikutnya",
+		"onThisPage": "Di halaman ini",
+		"lastUpdated": "Terakhir diperbarui {date}",
+		"untranslated": "Halaman ini belum diterjemahkan, jadi ditampilkan dalam bahasa Inggris."
+	},
+	"sections": {
+		"getting-started": "Memulai",
+		"notifications": "Notifikasi",
+		"platforms": "Platform",
+		"premium": "Premium",
+		"reference": "Referensi"
+	},
+	"pages": {
+		"index": {
+			"name": "Beranda",
+			"description": "Disping mengirim notifikasi Discord untuk unggahan, siaran langsung, dan postingan baru dari YouTube, Twitch, TikTok, Kick, X, Bluesky, Rumble, dan Mastodon. Mulai dari sini untuk mengaturnya."
+		},
+		"getting-started/invite": {
+			"name": "Mengundang Disping",
+			"description": "Cara menambahkan Disping ke server Discord dan izin yang dibutuhkannya."
+		},
+		"getting-started/dashboard": {
+			"name": "Dasbor",
+			"description": "Cara masuk ke dasbor Disping dan menjelajahinya."
+		},
+		"notifications": {
+			"name": "Mengikuti akun",
+			"description": "Cara mengikuti akun, memilih saluran dan peran, mengirim pesan uji, dan berhenti mengikuti."
+		},
+		"notifications/messages": {
+			"name": "Pesan kustom",
+			"description": "Cara menulis pesan notifikasi kustom, dan daftar lengkap tag untuk setiap platform."
+		},
+		"notifications/embeds": {
+			"name": "Embed",
+			"description": "Cara mengatur embed yang dilampirkan pada notifikasi: penulis, judul, deskripsi, warna, dan tombol."
+		},
+		"notifications/advanced": {
+			"name": "Opsi lanjutan",
+			"description": "Thread dan acara live untuk notifikasi Disping, serta izin yang dibutuhkan."
+		},
+		"notifications/webhooks": {
+			"name": "Webhook kustom",
+			"description": "Cara mengirim notifikasi akun melalui webhook Discord dengan nama dan avatarnya sendiri."
+		},
+		"platforms/youtube": {
+			"name": "YouTube",
+			"description": "Mengikuti channel YouTube dengan Disping: format yang diterima, apa yang memicu notifikasi, dan tag yang tersedia."
+		},
+		"platforms/twitch": {
+			"name": "Twitch",
+			"description": "Mengikuti streamer Twitch dengan Disping: format yang diterima, apa yang memicu notifikasi, dan tag yang tersedia."
+		},
+		"platforms/tiktok": {
+			"name": "TikTok",
+			"description": "Mengikuti kreator TikTok dengan Disping: format yang diterima, apa yang memicu notifikasi, dan tag yang tersedia."
+		},
+		"platforms/kick": {
+			"name": "Kick",
+			"description": "Mengikuti streamer Kick dengan Disping: format yang diterima, apa yang memicu notifikasi, dan tag yang tersedia."
+		},
+		"platforms/x": {
+			"name": "X (Twitter)",
+			"description": "Mengikuti akun X (Twitter) dengan Disping: ketersediaan dengan Premium, format yang diterima, apa yang memicu notifikasi, dan tag yang tersedia."
+		},
+		"platforms/bluesky": {
+			"name": "Bluesky",
+			"description": "Mengikuti akun Bluesky dengan Disping: format yang diterima, apa yang memicu notifikasi, dan tag yang tersedia."
+		},
+		"platforms/rumble": {
+			"name": "Rumble",
+			"description": "Mengikuti channel Rumble dengan Disping: format yang diterima, apa yang memicu notifikasi, dan tag yang tersedia."
+		},
+		"platforms/mastodon": {
+			"name": "Mastodon",
+			"description": "Mengikuti akun Mastodon dengan Disping: format yang diterima, apa yang memicu notifikasi, dan tag yang tersedia."
+		},
+		"premium": {
+			"name": "Disping Premium",
+			"description": "Apa saja yang termasuk dalam Disping Premium dan Pro, harga, uji coba gratis, cara mengaktifkannya di server, dan apa yang terjadi saat berakhir."
+		},
+		"custom-identity": {
+			"name": "Identitas kustom",
+			"description": "Beri Disping nama, avatar, dan bio sendiri di servermu."
+		},
+		"commands": {
+			"name": "Perintah slash",
+			"description": "Perintah slash yang disediakan Disping di Discord."
+		},
+		"troubleshooting": {
+			"name": "Pemecahan masalah",
+			"description": "Penyebab dan solusi masalah umum Disping, seperti notifikasi yang tidak masuk."
+		},
+		"faq": {
+			"name": "FAQ",
+			"description": "Jawaban singkat untuk pertanyaan umum tentang Disping."
+		}
+	}
+}

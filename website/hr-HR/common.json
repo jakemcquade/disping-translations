@@ -1,0 +1,90 @@
+{
+	"language": {
+		"label": "Jezik"
+	},
+	"meta": {
+		"site": {
+			"title": "Disping – Discord obavijesti u stvarnom vremenu, jednostavno",
+			"description": "Obavijesti svoju zajednicu o objavama na YouTubeu, Twitchu, TikToku, X-u, Kicku, Blueskyju i drugdje – brzo i jednostavno uz Disping!"
+		},
+		"premium": {
+			"title": "Disping Premium – 2,99 $ mjesečno za 2 poslužitelja",
+			"description": "Usporedi Disping Free i Premium. Premium podiže ograničenje na 64 računa po platformi i dodaje prilagođeni identitet bota, prilagođene webhookove i crossposting."
+		},
+		"docs": {
+			"title": "Disping dokumentacija – vodič za postavljanje i konfiguraciju",
+			"description": "Disping objavljuje Discord obavijesti o novim videozapisima, streamovima i objavama s YouTubea, Twitcha, TikToka, Kicka, X-a, Blueskyja, Rumblea i Mastodona. Počni ovdje s postavljanjem."
+		},
+		"status": {
+			"title": "Disping status – dostupnost i povijest incidenata",
+			"description": "Status uživo i dostupnost u zadnjih 90 dana za Disping Discord bota, API i web-stranicu."
+		},
+		"notFound": "Stranica nije pronađena"
+	},
+	"nav": {
+		"home": "Početna",
+		"docs": "Dokumentacija",
+		"premium": "Premium",
+		"vote": "Glasaj",
+		"status": "Status",
+		"terms": "Uvjeti korištenja",
+		"privacy": "Pravila privatnosti",
+		"support": "Podrška",
+		"menu": "Izbornik",
+		"goHome": "Na početnu",
+		"logoAlt": "Disping logo"
+	},
+	"user": {
+		"dashboard": "Nadzorna ploča",
+		"analytics": "Analitika",
+		"logout": "Odjava",
+		"login": "Prijava",
+		"menu": "Izbornik računa"
+	},
+	"footer": {
+		"createdBy": "Izradio {name}"
+	},
+	"status": {
+		"UP": "Svi sustavi rade",
+		"PARTIAL": "Djelomični prekid rada sustava",
+		"DOWN": "Potpuni prekid rada sustava",
+		"MAINTENANCE": "Održavanje sustava",
+		"UNKNOWN": "Status sustava nepoznat"
+	},
+	"sale": {
+		"label": "Božićna akcija:",
+		"offer": "50 % popusta na Premium uz {code}",
+		"offerShort": "50 % popusta na mjesečni Premium uz {code}",
+		"terms": "za prva 3 mjeseca na mjesečnim planovima →",
+		"dismiss": "Zatvori"
+	},
+	"cookies": {
+		"label": "Pristanak na kolačiće",
+		"short": "Koristimo nužne kolačiće i analitiku koja poštuje privatnost. {privacy}",
+		"long": "Koristimo nužne kolačiće kako bi ostao prijavljen te analitiku bez kolačića koja poštuje privatnost kako bismo vidjeli kako se stranica koristi. Analitiku možeš isključiti. Više: {privacy}.",
+		"privacy": "Pravila privatnosti",
+		"necessary": "Samo nužni",
+		"accept": "Prihvati"
+	},
+	"auth": {
+		"access_denied": "Otkazao si Discord autorizaciju.",
+		"missing_code": "Discord nije poslao autorizacijski kod. Pokušaj se ponovno prijaviti.",
+		"auth_failed": "Nažalost, nešto je pošlo po zlu pri autorizaciji. Pokušaj se ponovno prijaviti."
+	},
+	"error": {
+		"title": "Nešto je pošlo po zlu",
+		"description": "Došlo je do neočekivane pogreške pri učitavanju ove stranice.",
+		"retry": "Pokušaj ponovno",
+		"home": "Početna",
+		"homeLabel": "Na početnu"
+	},
+	"notFound": {
+		"eyebrow": "Pogreška 404",
+		"title": "Ova je stranica otišla offline.",
+		"description": "Poveznica je možda neispravna ili je stranica premještena.",
+		"home": "Natrag na početnu",
+		"dashboard": "Otvori nadzornu ploču"
+	},
+	"learnMore": "Saznaj više",
+	"close": "Zatvori"
+}

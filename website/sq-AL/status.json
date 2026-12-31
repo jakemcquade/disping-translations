@@ -1,0 +1,29 @@
+{
+	"title": "Statusi i Disping",
+	"refresh": "Rifresko",
+	"main": "Kryesore",
+	"website": "Faqja e internetit",
+	"error": "Ndodhi një gabim gjatë ngarkimit.",
+	"poweredBy": "Mundësuar nga {provider}",
+	"daysAgo": "{count} ditë më parë",
+	"today": "Sot",
+	"downtime": "{day} - Ndërprerje: {duration}",
+	"noData": "Nuk ka të dhëna",
+	"heading": {
+		"UP": "Funksionon",
+		"PARTIAL": "Ndërprerje e pjesshme",
+		"DOWN": "Jashtë linje",
+		"MAINTENANCE": "Mirëmbajtje",
+		"UNKNOWN": "I panjohur"
+	},
+	"relays": {
+		"title": "Reletë e TikTok",
+		"description": "Disping i shpërndan kontrollet e TikTok në këta serverë. Nëse njëri është në pauzë ose jashtë linje, njoftimet e TikTok vetëm vijnë më ngadalë.",
+		"operational": "Funksionon",
+		"degraded": "Në pauzë",
+		"down": "Jashtë linje",
+		"history": "{name} gjatë 24 orëve të fundit",
+		"hoursAgo": "{count} orë më parë",
+		"now": "Tani"
+	}
+}

@@ -1,0 +1,132 @@
+{
+	"description": "让通知正常运作的一切功能都是免费的。Premium 为成长中的服务器提供更多空间、X 通知，以及一个看起来像你社区一员的机器人。",
+	"free": {
+		"add": "添加 Disping",
+		"note": "你添加的每个服务器均免费。"
+	},
+	"trialNote": "免费试用 14 天。",
+	"discord": "或在 Discord 中订阅",
+	"perksLabel": "Premium 新增功能",
+	"perks": {
+		"x": {
+			"title": "X 通知",
+			"desc": "最多 12 个 X 账号。测试期间仅限 Premium。"
+		},
+		"identity": {
+			"title": "你自己的机器人",
+			"desc": "每条帖子都使用你服务器的名称、头像和简介。"
+		},
+		"accounts": {
+			"title": "5 倍账号数",
+			"desc": "每个平台 64 个而非 12 个，两个服务器均适用。"
+		},
+		"checks": {
+			"title": "更快的检查",
+			"desc": "TikTok、Kick、Rumble 和 Mastodon 大约每分钟检查一次。"
+		}
+	},
+	"lists": {
+		"free": {
+			"accounts": "每个平台 12 个账号",
+			"realtime": "实时 YouTube 和 Twitch",
+			"custom": "自定义消息和嵌入",
+			"threads": "子区和直播活动"
+		},
+		"premium": {
+			"everything": "包含免费版全部功能，适用于 2 个服务器",
+			"accounts": "每个平台 64 个账号",
+			"x": "每个服务器 12 个 X 账号（测试版）",
+			"identity": "自定义机器人名称、头像和简介",
+			"webhooks": "自定义 Webhook 和跨频道发布"
+		},
+		"pro": {
+			"everything": "包含 Premium 全部功能，适用于 4 个服务器",
+			"accounts": "每个平台 200 个账号",
+			"x": "每个服务器 25 个 X 账号（测试版）",
+			"identity": "自定义机器人名称、头像和简介",
+			"webhooks": "自定义 Webhook 和跨频道发布"
+		}
+	},
+	"compare": {
+		"title": "比较方案",
+		"feature": "功能",
+		"included": "包含",
+		"notIncluded": "不包含",
+		"any": "不限",
+		"inTurn": "轮流",
+		"accounts": "{count} 个账号",
+		"rows": {
+			"servers": "包含的服务器",
+			"checks": "TikTok、Kick、Rumble 和 Mastodon 大约每分钟检查一次",
+			"x": "X 通知（测试版）",
+			"accounts": "每个平台追踪的账号数",
+			"identity": "自定义机器人名称、头像和简介",
+			"webhooks": "自定义 Webhook",
+			"crosspost": "跨频道发布到关注的服务器",
+			"test": "无需在 top.gg 投票即可发送测试消息",
+			"realtime": "实时 YouTube 和 Twitch 通知",
+			"filter": "视频、直播和 Shorts 过滤",
+			"custom": "自定义消息、嵌入和标签",
+			"updates": "帖子更改时消息自动更新",
+			"threads": "子区和直播活动"
+		}
+	},
+	"faq": {
+		"title": "常见问题",
+		"more": "完整详情请查看{link}。",
+		"docs": "Premium 文档",
+		"servers": {
+			"q": "Premium 覆盖多少个服务器？",
+			"a": "Premium 两个，Pro 四个。订阅后，在控制面板中为服务器选择“启用 Premium”。你可以随时在服务器之间转移 Premium。"
+		},
+		"trial": {
+			"q": "有免费试用吗？",
+			"a": "有。使用银行卡订阅可免费试用 14 天，每人限一次。试用结束前不会扣费，你可以在此之前随时通过“管理账单”取消。试用期间，每个服务器的 X 账号限 3 个；首次付款后解锁全部 12 个。"
+		},
+		"pay": {
+			"q": "如何付款？",
+			"a": "在这里通过 Stripe 用银行卡按月或按年订阅（省 20%），或在 Discord 中按月订阅。Premium 包含两个服务器，Pro 包含四个。银行卡订阅可在控制面板的“管理账单”中管理，Discord 订阅则在 Discord 设置中管理。"
+		},
+		"cancel": {
+			"q": "取消后会怎样？",
+			"a": "通知会继续正常工作。上限恢复为每个平台 12 个账号，超出上限的现有账号会继续发帖，自定义身份会被移除，但会保存以便续订时恢复。跨频道发布将停止，已设置的 Webhook 继续有效，X 通知将暂停直到你续订。"
+		},
+		"accounts": {
+			"q": "我可以追踪多少个账号？",
+			"a": "免费服务器每个平台可追踪 12 个账号，Premium 服务器 64 个，Pro 服务器 200 个。X 在测试期间为付费功能，Premium 每个服务器最多 12 个账号，Pro 最多 25 个。"
+		},
+		"x": {
+			"q": "为什么 X 仅限 Premium？",
+			"a": "Disping 由一名大学生独立开发和运营。与其他平台不同，X 对 Disping 读取的每条帖子都收费，因此测试期间由 Premium 承担这笔费用。等到有足够多的服务器支持后，将推出免费档。"
+		},
+		"speed": {
+			"q": "免费服务器的通知会更慢吗？",
+			"a": "YouTube 和 Twitch 对所有服务器都是实时的。TikTok、Kick、Rumble 和 Mastodon 在免费服务器上轮流检查，在 Premium 服务器上大约每分钟检查一次。"
+		}
+	},
+	"cta": {
+		"title": "免费试用 Premium 14 天",
+		"description": "之后按年付费低至每月 {price}，适用于 2 个服务器。试用结束前取消不收取任何费用。"
+	},
+	"plans": {
+		"period": "计费周期",
+		"monthly": "按月",
+		"yearly": "按年",
+		"save": "省 20%",
+		"perMonth": "/ 月",
+		"billedYearly": "按年收费 {price} {full}",
+		"billedMonthly": "按月计费",
+		"sale": "使用 {code} 享五折",
+		"noCard": "无需银行卡",
+		"popular": "最受欢迎",
+		"proNote": "免费试用 14 天，可随时取消。",
+		"free": "免费版",
+		"premium": "Premium",
+		"pro": "Pro"
+	},
+	"checkout": {
+		"start": "开始 14 天免费试用",
+		"opening": "正在打开结账页面...",
+		"failed": "无法开始结账，请重试。"
+	}
+}

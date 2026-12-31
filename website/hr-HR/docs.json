@@ -1,0 +1,113 @@
+{
+	"ui": {
+		"title": "Disping dokumentacija",
+		"metaTitle": "{page} | Disping dokumentacija",
+		"crumb": "Dokumentacija /",
+		"menu": "Izbornik",
+		"navLabel": "Dokumentacija",
+		"search": "Pretraži dokumentaciju",
+		"searchFailed": "Pretraživanje trenutno nije dostupno.",
+		"searchHint": "Upiši za pretraživanje stranica, oznaka i postavki.",
+		"loading": "Učitavanje…",
+		"noResults": "Nema rezultata za „{query}”.",
+		"pager": "Prethodna i sljedeća stranica",
+		"previous": "Prethodno",
+		"next": "Sljedeće",
+		"onThisPage": "Na ovoj stranici",
+		"lastUpdated": "Zadnje ažurirano {date}",
+		"untranslated": "Ova stranica još nije prevedena pa se prikazuje na engleskom."
+	},
+	"sections": {
+		"getting-started": "Prvi koraci",
+		"notifications": "Obavijesti",
+		"platforms": "Platforme",
+		"premium": "Premium",
+		"reference": "Referenca"
+	},
+	"pages": {
+		"index": {
+			"name": "Početna",
+			"description": "Disping objavljuje Discord obavijesti za nove objave, streamove i postove s YouTubea, Twitcha, TikToka, Kicka, X-a, Blueskyja, Rumblea i Mastodona. Kreni odavde s postavljanjem."
+		},
+		"getting-started/invite": {
+			"name": "Pozivanje Dispinga",
+			"description": "Kako dodati Disping na Discord server i koja su mu dopuštenja potrebna."
+		},
+		"getting-started/dashboard": {
+			"name": "Nadzorna ploča",
+			"description": "Kako se prijaviti na Disping nadzornu ploču i snaći se u njoj."
+		},
+		"notifications": {
+			"name": "Praćenje računa",
+			"description": "Kako pratiti račun, odabrati kanal i ulogu, poslati testnu poruku i prestati pratiti."
+		},
+		"notifications/messages": {
+			"name": "Prilagođene poruke",
+			"description": "Kako napisati prilagođenu poruku obavijesti, i potpuni popis oznaka za svaku platformu."
+		},
+		"notifications/embeds": {
+			"name": "Embedovi",
+			"description": "Kako postaviti embed priložen obavijesti: autor, naslov, opis, boja i gumb."
+		},
+		"notifications/advanced": {
+			"name": "Napredne opcije",
+			"description": "Niti i događaji uživo za Disping obavijesti, i dopuštenja koja trebaju."
+		},
+		"notifications/webhooks": {
+			"name": "Prilagođeni webhookovi",
+			"description": "Kako slati obavijesti računa putem Discord webhooka s vlastitim imenom i avatarom."
+		},
+		"platforms/youtube": {
+			"name": "YouTube",
+			"description": "Praćenje YouTube kanala s Dispingom: prihvaćeni formati, što pokreće obavijest i dostupne oznake."
+		},
+		"platforms/twitch": {
+			"name": "Twitch",
+			"description": "Praćenje Twitch streamera s Dispingom: prihvaćeni formati, što pokreće obavijest i dostupne oznake."
+		},
+		"platforms/tiktok": {
+			"name": "TikTok",
+			"description": "Praćenje TikTok kreatora s Dispingom: prihvaćeni formati, što pokreće obavijest i dostupne oznake."
+		},
+		"platforms/kick": {
+			"name": "Kick",
+			"description": "Praćenje Kick streamera s Dispingom: prihvaćeni formati, što pokreće obavijest i dostupne oznake."
+		},
+		"platforms/x": {
+			"name": "X (Twitter)",
+			"description": "Praćenje X (Twitter) računa s Dispingom: dostupnost uz Premium, prihvaćeni formati, što pokreće obavijest i dostupne oznake."
+		},
+		"platforms/bluesky": {
+			"name": "Bluesky",
+			"description": "Praćenje Bluesky računa s Dispingom: prihvaćeni formati, što pokreće obavijest i dostupne oznake."
+		},
+		"platforms/rumble": {
+			"name": "Rumble",
+			"description": "Praćenje Rumble kanala s Dispingom: prihvaćeni formati, što pokreće obavijest i dostupne oznake."
+		},
+		"platforms/mastodon": {
+			"name": "Mastodon",
+			"description": "Praćenje Mastodon računa s Dispingom: prihvaćeni formati, što pokreće obavijest i dostupne oznake."
+		},
+		"premium": {
+			"name": "Disping Premium",
+			"description": "Što uključuju Disping Premium i Pro, cijene, besplatno probno razdoblje, kako ga uključiti na serveru i što se događa kad istekne."
+		},
+		"custom-identity": {
+			"name": "Prilagođeni identitet",
+			"description": "Daj Dispingu vlastito ime, avatar i opis na svom serveru."
+		},
+		"commands": {
+			"name": "Slash naredbe",
+			"description": "Slash naredbe koje Disping nudi u Discordu."
+		},
+		"troubleshooting": {
+			"name": "Rješavanje problema",
+			"description": "Uzroci i rješenja čestih problema s Dispingom, primjerice kad obavijesti ne stižu."
+		},
+		"faq": {
+			"name": "Česta pitanja",
+			"description": "Kratki odgovori na česta pitanja o Dispingu."
+		}
+	}
+}

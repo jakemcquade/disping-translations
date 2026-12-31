@@ -1,0 +1,94 @@
+{
+	"announcement": {
+		"badge": "新",
+		"text": "X（Twitter）通知来了！"
+	},
+	"hero": {
+		"title": "实时通知。",
+		"highlight": "零延迟。",
+		"add": "添加到 Discord",
+		"dashboard": "控制面板",
+		"rating": "在 Top.gg 上 {count} 条评价中获得 {value}/5 分"
+	},
+	"trusted": "深受 {servers} 个服务器中 {members} 位用户的信赖",
+	"members": "{count} 位成员",
+	"socials": {
+		"title": "支持的平台",
+		"description": "Disping 支持以下平台。"
+	},
+	"faq": {
+		"title": "有疑问？",
+		"more": "更多解答请查看{faq}。",
+		"faqLink": "常见问题",
+		"setup": {
+			"q": "如何设置 Disping？",
+			"a": "将 Disping 邀请到你的服务器，然后在控制面板中添加账号。如需帮助，文档中有分步指南。"
+		},
+		"free": {
+			"q": "Disping 免费吗？",
+			"a": "是的。除 X 在测试期间仅限 Premium 外，所有平台都可以免费追踪账号、自定义消息和嵌入。Disping Premium 会提高账号上限，并提供自定义机器人名称、头像和简介、自定义 Webhook 以及跨频道发布。"
+		},
+		"speed": {
+			"q": "通知有多快？",
+			"a": "YouTube、Twitch 和 Bluesky 会在内容上线的瞬间通知 Disping，因此提醒几秒内就会送达。TikTok 和 Kick 每隔几分钟检查一次。备用检查会补上实时更新遗漏的内容。"
+		},
+		"limits": {
+			"q": "我可以追踪多少个账号？",
+			"a": "每个服务器每个平台免费 12 个账号，Premium 64 个，Pro 200 个。X 在测试期间为付费功能，Premium 最多 12 个账号，Pro 最多 25 个。"
+		}
+	},
+	"cta": {
+		"title": "加入未来。",
+		"subtitle": "立即开始使用 Disping。",
+		"add": "添加到 Discord",
+		"support": "支持",
+		"premium": "需要更多账号，或想要自己的机器人名称和头像？{link}",
+		"premiumLink": "查看 Premium →",
+		"imageAlt": "Disping 控制面板，列出了在 Discord 服务器中追踪的 YouTube 频道，带有搜索、添加和批量选择功能"
+	},
+	"features": {
+		"title": "你的社区所需的一切",
+		"subtitle": "快速通知，随你定制。",
+		"realtime": {
+			"title": "实时通知",
+			"description": "YouTube、Twitch、Bluesky 等平台的内容一上线就会发布。"
+		},
+		"updates": {
+			"title": "帖子自动更新",
+			"description": "创作者编辑帖子时，Disping 也会同步编辑 Discord 消息。",
+			"before": "发布时",
+			"after": "创作者修正后"
+		},
+		"live": {
+			"title": "直播、子区和活动",
+			"description": "为每条通知开启讨论子区，并在创作者开播时创建 Discord 活动。",
+			"thread": "讨论子区"
+		},
+		"filters": {
+			"title": "只看你关心的帖子",
+			"description": "关键词过滤让公告始终切题。",
+			"allow": "仅在提到以下内容时通知",
+			"block": "提到以下内容时跳过"
+		},
+		"identity": {
+			"title": "打造专属的 Disping",
+			"description": "通过 {premium} 使用你社区的名称和头像，还有自定义消息、嵌入和身份组提及。",
+			"premium": "Premium"
+		},
+		"dashboard": {
+			"title": "一个控制面板管理一切",
+			"description": "在任何设备上追踪账号、实时预览消息并发现失效的通知。",
+			"active": "正常",
+			"notPosting": "未发帖",
+			"open": "打开控制面板",
+			"how": "工作原理"
+		},
+		"messages": {
+			"posted": "{name} 刚刚发布了 {title}",
+			"newVideo": "{name} 刚刚发布了新视频！",
+			"newVideoParty": "{name} 刚刚发布了新视频 🎉",
+			"live": "{name} 正在 Twitch 直播！",
+			"playing": "正在玩 {game}"
+		}
+	}
+}

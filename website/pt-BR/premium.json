@@ -1,0 +1,132 @@
+{
+	"description": "Tudo o que faz as notificações funcionarem é grátis. O Premium dá aos servidores em crescimento mais espaço, notificações do X e um bot com a cara da sua comunidade.",
+	"free": {
+		"add": "Adicionar o Disping",
+		"note": "Grátis em todo servidor que você adicionar."
+	},
+	"trialNote": "14 dias grátis.",
+	"discord": "Ou assine pelo Discord",
+	"perksLabel": "O que o Premium adiciona",
+	"perks": {
+		"x": {
+			"title": "Notificações do X",
+			"desc": "Até 12 contas do X. Exclusivo do Premium no beta."
+		},
+		"identity": {
+			"title": "Seu próprio bot",
+			"desc": "O nome, o avatar e a bio do seu servidor em cada post."
+		},
+		"accounts": {
+			"title": "5× mais contas",
+			"desc": "64 por plataforma em vez de 12, nos dois servidores."
+		},
+		"checks": {
+			"title": "Verificações mais rápidas",
+			"desc": "TikTok, Kick, Rumble e Mastodon mais ou menos a cada minuto."
+		}
+	},
+	"lists": {
+		"free": {
+			"accounts": "12 contas por plataforma",
+			"realtime": "YouTube e Twitch em tempo real",
+			"custom": "Mensagens e embeds personalizados",
+			"threads": "Tópicos e eventos ao vivo"
+		},
+		"premium": {
+			"everything": "Tudo do Free, em 2 servidores",
+			"accounts": "64 contas por plataforma",
+			"x": "12 contas do X por servidor (beta)",
+			"identity": "Nome, avatar e bio do bot personalizados",
+			"webhooks": "Webhooks personalizados e crossposting"
+		},
+		"pro": {
+			"everything": "Tudo do Premium, em 4 servidores",
+			"accounts": "200 contas por plataforma",
+			"x": "25 contas do X por servidor (beta)",
+			"identity": "Nome, avatar e bio do bot personalizados",
+			"webhooks": "Webhooks personalizados e crossposting"
+		}
+	},
+	"compare": {
+		"title": "Compare os planos",
+		"feature": "Recurso",
+		"included": "Incluído",
+		"notIncluded": "Não incluído",
+		"any": "Ilimitados",
+		"inTurn": "Em fila",
+		"accounts": "{count} contas",
+		"rows": {
+			"servers": "Servidores incluídos",
+			"checks": "TikTok, Kick, Rumble e Mastodon verificados mais ou menos a cada minuto",
+			"x": "Notificações do X (beta)",
+			"accounts": "Contas acompanhadas por plataforma",
+			"identity": "Nome, avatar e bio do bot personalizados",
+			"webhooks": "Webhooks personalizados",
+			"crosspost": "Crossposting para servidores que seguem",
+			"test": "Mensagens de teste sem votar no top.gg",
+			"realtime": "Notificações do YouTube e da Twitch em tempo real",
+			"filter": "Filtro de vídeos, lives e Shorts",
+			"custom": "Mensagens, embeds e tags personalizados",
+			"updates": "As mensagens se atualizam quando um post muda",
+			"threads": "Tópicos e eventos ao vivo"
+		}
+	},
+	"faq": {
+		"title": "Perguntas frequentes",
+		"more": "Todos os detalhes estão na {link}.",
+		"docs": "documentação do Premium",
+		"servers": {
+			"q": "Quantos servidores o Premium cobre?",
+			"a": "Dois com o Premium, quatro com o Pro. Depois de assinar, escolha Ativar Premium em um servidor no painel. Você pode mover o Premium entre servidores quando quiser."
+		},
+		"trial": {
+			"q": "Tem teste grátis?",
+			"a": "Sim. A assinatura com cartão começa com 14 dias grátis, uma vez por pessoa. Você só é cobrado quando o teste termina e pode cancelar antes disso em Gerenciar cobrança. Durante o teste, o X fica limitado a 3 contas por servidor; as 12 são liberadas após o primeiro pagamento."
+		},
+		"pay": {
+			"q": "Como eu pago?",
+			"a": "Assine aqui com cartão pelo Stripe, mensal ou anualmente (economize 20%), ou mensalmente pelo Discord. O Premium inclui dois servidores e o Pro, quatro. Gerencie uma assinatura com cartão em Gerenciar cobrança no painel, e uma do Discord nas configurações do Discord."
+		},
+		"cancel": {
+			"q": "O que acontece se eu cancelar?",
+			"a": "As notificações continuam funcionando. O limite volta para 12 contas por plataforma, as contas que já passam disso continuam postando e a identidade personalizada é removida, mas fica salva caso você renove. O crossposting para, os webhooks já configurados continuam funcionando e as notificações do X ficam pausadas até você renovar."
+		},
+		"accounts": {
+			"q": "Quantas contas posso acompanhar?",
+			"a": "Servidores gratuitos podem acompanhar 12 contas por plataforma, servidores Premium 64 e servidores Pro 200. O X é pago durante o beta, com até 12 contas por servidor no Premium e 25 no Pro."
+		},
+		"x": {
+			"q": "Por que o X é exclusivo do Premium?",
+			"a": "O Disping é criado e mantido por um único estudante universitário. Diferente das outras plataformas, o X cobra por cada post que o Disping lê, então o Premium cobre esse custo durante o beta. Um plano gratuito virá quando servidores suficientes estiverem apoiando."
+		},
+		"speed": {
+			"q": "Servidores gratuitos recebem notificações mais lentas?",
+			"a": "YouTube e Twitch são em tempo real para todos os servidores. TikTok, Kick, Rumble e Mastodon são verificados em fila nos servidores gratuitos e mais ou menos a cada minuto nos servidores Premium."
+		}
+	},
+	"cta": {
+		"title": "Experimente o Premium grátis por 14 dias",
+		"description": "Depois, a partir de {price}/mês no plano anual, para 2 servidores. Sem cobrança se você cancelar antes do fim do teste."
+	},
+	"plans": {
+		"period": "Período de cobrança",
+		"monthly": "Mensal",
+		"yearly": "Anual",
+		"save": "Economize 20%",
+		"perMonth": "/ mês",
+		"billedYearly": "Cobrado {price} por ano {full}",
+		"billedMonthly": "Cobrado mensalmente",
+		"sale": "50% de desconto com {code}",
+		"noCard": "Sem cartão",
+		"popular": "Mais popular",
+		"proNote": "14 dias grátis. Cancele quando quiser.",
+		"free": "Free",
+		"premium": "Premium",
+		"pro": "Pro"
+	},
+	"checkout": {
+		"start": "Começar teste grátis de 14 dias",
+		"opening": "Abrindo o pagamento...",
+		"failed": "Não foi possível iniciar o pagamento. Tente novamente."
+	}
+}

@@ -1,0 +1,132 @@
+{
+	"description": "Gjithçka që i bën njoftimet të funksionojnë është falas. Premium u jep serverëve në rritje më shumë hapësirë, njoftime nga X dhe një bot që duket si pjesë e komunitetit tënd.",
+	"free": {
+		"add": "Shto Disping",
+		"note": "Falas në çdo server që shton."
+	},
+	"trialNote": "14 ditë falas.",
+	"discord": "Ose abonohu në Discord",
+	"perksLabel": "Çfarë shton Premium",
+	"perks": {
+		"x": {
+			"title": "Njoftime nga X",
+			"desc": "Deri në 12 llogari X. Vetëm Premium gjatë beta-s."
+		},
+		"identity": {
+			"title": "Boti yt",
+			"desc": "Emri, avatari dhe bio e serverit tënd në çdo postim."
+		},
+		"accounts": {
+			"title": "5× më shumë llogari",
+			"desc": "64 për platformë në vend të 12, në të dy serverët."
+		},
+		"checks": {
+			"title": "Kontrolle më të shpejta",
+			"desc": "TikTok, Kick, Rumble dhe Mastodon afërsisht çdo minutë."
+		}
+	},
+	"lists": {
+		"free": {
+			"accounts": "12 llogari për platformë",
+			"realtime": "YouTube dhe Twitch në kohë reale",
+			"custom": "Mesazhe dhe embed-e të personalizuara",
+			"threads": "Fije dhe evente live"
+		},
+		"premium": {
+			"everything": "Gjithçka nga Free, në 2 serverë",
+			"accounts": "64 llogari për platformë",
+			"x": "12 llogari X për server (beta)",
+			"identity": "Emër, avatar dhe bio e personalizuar për botin",
+			"webhooks": "Webhook-e të personalizuara dhe crossposting"
+		},
+		"pro": {
+			"everything": "Gjithçka nga Premium, në 4 serverë",
+			"accounts": "200 llogari për platformë",
+			"x": "25 llogari X për server (beta)",
+			"identity": "Emër, avatar dhe bio e personalizuar për botin",
+			"webhooks": "Webhook-e të personalizuara dhe crossposting"
+		}
+	},
+	"compare": {
+		"title": "Krahaso planet",
+		"feature": "Veçoria",
+		"included": "Përfshihet",
+		"notIncluded": "Nuk përfshihet",
+		"any": "Pa kufi",
+		"inTurn": "Me radhë",
+		"accounts": "{count} llogari",
+		"rows": {
+			"servers": "Serverë të përfshirë",
+			"checks": "TikTok, Kick, Rumble dhe Mastodon kontrollohen afërsisht çdo minutë",
+			"x": "Njoftime nga X (beta)",
+			"accounts": "Llogari të ndjekura për platformë",
+			"identity": "Emër, avatar dhe bio e personalizuar për botin",
+			"webhooks": "Webhook-e të personalizuara",
+			"crosspost": "Crossposting te serverët ndjekës",
+			"test": "Mesazhe prove pa votuar në top.gg",
+			"realtime": "Njoftime nga YouTube dhe Twitch në kohë reale",
+			"filter": "Filtër për video, transmetime dhe Shorts",
+			"custom": "Mesazhe, embed-e dhe etiketa të personalizuara",
+			"updates": "Mesazhet përditësohen kur ndryshon një postim",
+			"threads": "Fije dhe evente live"
+		}
+	},
+	"faq": {
+		"title": "Pyetjet e shpeshta",
+		"more": "Të gjitha detajet janë te {link}.",
+		"docs": "dokumentacioni i Premium",
+		"servers": {
+			"q": "Sa serverë mbulon Premium?",
+			"a": "Dy me Premium, katër me Pro. Pasi të abonohesh, zgjidh Aktivizo Premium te një server në panel. Mund ta zhvendosësh Premium mes serverëve kurdo."
+		},
+		"trial": {
+			"q": "A ka provë falas?",
+			"a": "Po. Abonimi me kartë nis me 14 ditë falas, një herë për person. Nuk tarifohesh deri në fund të provës dhe mund ta anulosh para kësaj te Menaxho faturimin. Gjatë provës, X kufizohet në 3 llogari për server; të 12-at zhbllokohen pas pagesës së parë."
+		},
+		"pay": {
+			"q": "Si paguaj?",
+			"a": "Abonohu këtu me kartë përmes Stripe, mujore ose vjetore (kurse 20%), ose mujore në Discord. Premium përfshin dy serverë dhe Pro katër. Abonimin me kartë e menaxhon te Menaxho faturimin në panel, kurse atë të Discord te cilësimet e Discord."
+		},
+		"cancel": {
+			"q": "Çfarë ndodh nëse anuloj?",
+			"a": "Njoftimet vazhdojnë të funksionojnë. Kufiri kthehet në 12 llogari për platformë, llogaritë ekzistuese mbi kufi vazhdojnë të postojnë dhe identiteti i personalizuar hiqet, por ruhet në rast se rinovon. Crossposting ndalon, webhook-et që ke vendosur vazhdojnë të punojnë dhe njoftimet nga X pezullohen deri sa të rinovosh."
+		},
+		"accounts": {
+			"q": "Sa llogari mund të ndjek?",
+			"a": "Serverët falas mund të ndjekin 12 llogari për platformë, serverët Premium 64 dhe serverët Pro 200. X është me pagesë gjatë beta-s, me deri në 12 llogari për server në Premium dhe 25 në Pro."
+		},
+		"x": {
+			"q": "Pse X është vetëm për Premium?",
+			"a": "Disping ndërtohet dhe drejtohet nga një student i vetëm. Ndryshe nga platformat e tjera, X tarifon çdo postim që lexon Disping, ndaj Premium e mbulon këtë kosto gjatë beta-s. Një nivel falas do të vijë kur ta mbështesin mjaftueshëm serverë."
+		},
+		"speed": {
+			"q": "A marrin serverët falas njoftime më të ngadalta?",
+			"a": "YouTube dhe Twitch janë në kohë reale për çdo server. TikTok, Kick, Rumble dhe Mastodon kontrollohen me radhë në serverët falas dhe afërsisht çdo minutë në serverët Premium."
+		}
+	},
+	"cta": {
+		"title": "Provo Premium falas për 14 ditë",
+		"description": "Pastaj nga {price}/muaj me faturim vjetor, për 2 serverë. Pa pagesë nëse anulon para fundit të provës."
+	},
+	"plans": {
+		"period": "Periudha e faturimit",
+		"monthly": "Mujore",
+		"yearly": "Vjetore",
+		"save": "Kurse 20%",
+		"perMonth": "/ muaj",
+		"billedYearly": "{price} në vit {full}",
+		"billedMonthly": "Faturim mujor",
+		"sale": "50% zbritje me {code}",
+		"noCard": "Pa kartë",
+		"popular": "Më i zgjedhuri",
+		"proNote": "14 ditë falas. Anulo kurdo.",
+		"free": "Free",
+		"premium": "Premium",
+		"pro": "Pro"
+	},
+	"checkout": {
+		"start": "Nis provën falas 14-ditore",
+		"opening": "Po hapet pagesa...",
+		"failed": "Pagesa nuk mund të nisej. Provo përsëri."
+	}
+}

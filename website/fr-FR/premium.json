@@ -1,0 +1,132 @@
+{
+	"description": "Tout ce qui fait fonctionner les notifications est gratuit. Premium donne aux serveurs en croissance plus d'espace, les notifications X et un bot qui semble faire partie de votre communauté.",
+	"free": {
+		"add": "Ajouter Disping",
+		"note": "Gratuit sur chaque serveur que vous ajoutez."
+	},
+	"trialNote": "14 jours gratuits.",
+	"discord": "Ou abonnez-vous sur Discord",
+	"perksLabel": "Ce qu'apporte Premium",
+	"perks": {
+		"x": {
+			"title": "Notifications X",
+			"desc": "Jusqu'à 12 comptes X. Réservé à Premium pendant la bêta."
+		},
+		"identity": {
+			"title": "Votre propre bot",
+			"desc": "Le nom, l'avatar et la bio de votre serveur sur chaque publication."
+		},
+		"accounts": {
+			"title": "5 fois plus de comptes",
+			"desc": "64 par plateforme au lieu de 12, sur les deux serveurs."
+		},
+		"checks": {
+			"title": "Vérifications plus rapides",
+			"desc": "TikTok, Kick, Rumble et Mastodon environ toutes les minutes."
+		}
+	},
+	"lists": {
+		"free": {
+			"accounts": "12 comptes par plateforme",
+			"realtime": "YouTube et Twitch en temps réel",
+			"custom": "Messages et embeds personnalisés",
+			"threads": "Fils et événements en direct"
+		},
+		"premium": {
+			"everything": "Tout ce que propose Free, sur 2 serveurs",
+			"accounts": "64 comptes par plateforme",
+			"x": "12 comptes X par serveur (bêta)",
+			"identity": "Nom, avatar et bio du bot personnalisés",
+			"webhooks": "Webhooks personnalisés et crossposting"
+		},
+		"pro": {
+			"everything": "Tout ce que propose Premium, sur 4 serveurs",
+			"accounts": "200 comptes par plateforme",
+			"x": "25 comptes X par serveur (bêta)",
+			"identity": "Nom, avatar et bio du bot personnalisés",
+			"webhooks": "Webhooks personnalisés et crossposting"
+		}
+	},
+	"compare": {
+		"title": "Comparer les offres",
+		"feature": "Fonctionnalité",
+		"included": "Inclus",
+		"notIncluded": "Non inclus",
+		"any": "Illimités",
+		"inTurn": "À tour de rôle",
+		"accounts": "{count} comptes",
+		"rows": {
+			"servers": "Serveurs inclus",
+			"checks": "TikTok, Kick, Rumble et Mastodon vérifiés environ toutes les minutes",
+			"x": "Notifications X (bêta)",
+			"accounts": "Comptes suivis par plateforme",
+			"identity": "Nom, avatar et bio du bot personnalisés",
+			"webhooks": "Webhooks personnalisés",
+			"crosspost": "Crossposting vers les serveurs abonnés",
+			"test": "Messages de test sans voter sur top.gg",
+			"realtime": "Notifications YouTube et Twitch en temps réel",
+			"filter": "Filtre vidéos, lives et Shorts",
+			"custom": "Messages, embeds et balises personnalisés",
+			"updates": "Les messages se mettent à jour quand une publication change",
+			"threads": "Fils et événements en direct"
+		}
+	},
+	"faq": {
+		"title": "Questions fréquentes",
+		"more": "Tous les détails sont dans la {link}.",
+		"docs": "documentation Premium",
+		"servers": {
+			"q": "Combien de serveurs Premium couvre-t-il ?",
+			"a": "Deux avec Premium, quatre avec Pro. Après l'abonnement, choisissez « Activer Premium » sur un serveur dans votre tableau de bord. Vous pouvez déplacer Premium d'un serveur à l'autre à tout moment."
+		},
+		"trial": {
+			"q": "Y a-t-il un essai gratuit ?",
+			"a": "Oui. L'abonnement par carte commence par 14 jours gratuits, une fois par personne. Vous ne serez débité qu'à la fin de l'essai, et vous pouvez résilier à tout moment avant cette date depuis « Gérer la facturation ». Pendant l'essai, X est limité à 3 comptes par serveur ; les 12 sont débloqués après le premier paiement."
+		},
+		"pay": {
+			"q": "Comment payer ?",
+			"a": "Abonnez-vous ici par carte via Stripe, au mois ou à l'année (20 % d'économie), ou au mois sur Discord. Premium inclut deux serveurs, Pro quatre. Gérez un abonnement par carte depuis « Gérer la facturation » dans votre tableau de bord, et un abonnement Discord dans vos paramètres Discord."
+		},
+		"cancel": {
+			"q": "Que se passe-t-il si je résilie ?",
+			"a": "Les notifications continuent de fonctionner. La limite revient à 12 comptes par plateforme, les comptes au-delà continuent de publier, et l'identité personnalisée est retirée mais conservée au cas où vous renouvelleriez. Le crossposting s'arrête, les webhooks déjà configurés continuent de fonctionner, et les notifications X sont suspendues jusqu'au renouvellement."
+		},
+		"accounts": {
+			"q": "Combien de comptes puis-je suivre ?",
+			"a": "Les serveurs gratuits peuvent suivre 12 comptes par plateforme, les serveurs Premium 64 et les serveurs Pro 200. X est payant pendant sa bêta, avec jusqu'à 12 comptes par serveur sur Premium et 25 sur Pro."
+		},
+		"x": {
+			"q": "Pourquoi X est-il réservé à Premium ?",
+			"a": "Disping est créé et géré par un seul étudiant. Contrairement aux autres plateformes, X fait payer chaque publication que Disping lit, donc Premium couvre ce coût pendant la bêta. Une offre gratuite suivra quand assez de serveurs soutiendront le projet."
+		},
+		"speed": {
+			"q": "Les serveurs gratuits reçoivent-ils les notifications plus lentement ?",
+			"a": "YouTube et Twitch sont en temps réel pour tous les serveurs. TikTok, Kick, Rumble et Mastodon sont vérifiés à tour de rôle sur les serveurs gratuits, et environ toutes les minutes sur les serveurs Premium."
+		}
+	},
+	"cta": {
+		"title": "Essayez Premium gratuitement pendant 14 jours",
+		"description": "Ensuite à partir de {price}/mois avec facturation annuelle, pour 2 serveurs. Aucun frais si vous résiliez avant la fin de l'essai."
+	},
+	"plans": {
+		"period": "Période de facturation",
+		"monthly": "Mensuel",
+		"yearly": "Annuel",
+		"save": "-20 %",
+		"perMonth": "/ mois",
+		"billedYearly": "{price} par an {full}",
+		"billedMonthly": "Facturation mensuelle",
+		"sale": "-50 % avec {code}",
+		"noCard": "Sans carte bancaire",
+		"popular": "Le plus populaire",
+		"proNote": "14 jours gratuits. Résiliable à tout moment.",
+		"free": "Free",
+		"premium": "Premium",
+		"pro": "Pro"
+	},
+	"checkout": {
+		"start": "Essai gratuit de 14 jours",
+		"opening": "Ouverture du paiement...",
+		"failed": "Impossible de lancer le paiement. Veuillez réessayer."
+	}
+}

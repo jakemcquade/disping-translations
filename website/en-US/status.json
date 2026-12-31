@@ -1,0 +1,29 @@
+{
+	"title": "Disping status",
+	"refresh": "Refresh",
+	"main": "Main",
+	"website": "Website",
+	"error": "There was an error while loading.",
+	"poweredBy": "Powered by {provider}",
+	"daysAgo": "{count} days ago",
+	"today": "Today",
+	"downtime": "{day} - Downtime: {duration}",
+	"noData": "No data",
+	"heading": {
+		"UP": "Operational",
+		"PARTIAL": "Partial outage",
+		"DOWN": "Offline",
+		"MAINTENANCE": "Maintenance",
+		"UNKNOWN": "Unknown"
+	},
+	"relays": {
+		"title": "TikTok relays",
+		"description": "Disping spreads TikTok checks across these servers. One cooling down or offline only slows TikTok notifications.",
+		"operational": "Operational",
+		"degraded": "Cooling down",
+		"down": "Offline",
+		"history": "{name} over the last 24 hours",
+		"hoursAgo": "{count}h ago",
+		"now": "Now"
+	}
+}

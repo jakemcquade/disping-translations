@@ -1,0 +1,94 @@
+{
+	"announcement": {
+		"badge": "Nowość",
+		"text": "Powiadomienia z X (Twittera) już są!"
+	},
+	"hero": {
+		"title": "Powiadomienia w czasie rzeczywistym.",
+		"highlight": "Zero opóźnień.",
+		"add": "Dodaj do Discorda",
+		"dashboard": "Panel",
+		"rating": "Ocena {value}/5 z {count} opinii na Top.gg"
+	},
+	"trusted": "Zaufało nam {members} użytkowników na {servers} serwerach",
+	"members": "Członkowie: {count}",
+	"socials": {
+		"title": "Obsługiwane platformy",
+		"description": "Disping obsługuje te platformy."
+	},
+	"faq": {
+		"title": "Pytania?",
+		"more": "Więcej odpowiedzi w {faq}.",
+		"faqLink": "FAQ",
+		"setup": {
+			"q": "Jak skonfigurować Disping?",
+			"a": "Zaproś Disping na swój serwer, a potem dodaj konta w panelu. Jeśli potrzebujesz pomocy, w dokumentacji znajdziesz instrukcję krok po kroku."
+		},
+		"free": {
+			"q": "Czy Disping jest darmowy?",
+			"a": "Tak. Śledzenie kont, własne wiadomości i embedy są darmowe na każdej platformie poza X, który w fazie beta jest dostępny tylko w Premium. Disping Premium zwiększa limit kont i dodaje własną nazwę, awatar i opis bota, własne webhooki oraz crossposting."
+		},
+		"speed": {
+			"q": "Jak szybkie są powiadomienia?",
+			"a": "YouTube, Twitch i Bluesky informują Disping, gdy tylko coś się pojawi, więc powiadomienia docierają w kilka sekund. TikTok i Kick są sprawdzane co kilka minut. Zapasowe sprawdzanie wyłapuje wszystko, co umknie aktualizacji w czasie rzeczywistym."
+		},
+		"limits": {
+			"q": "Ile kont mogę śledzić?",
+			"a": "Za darmo 12 kont na platformę na każdym serwerze, 64 w Premium lub 200 w Pro. X jest w fazie beta płatny – do 12 kont w Premium i 25 w Pro."
+		}
+	},
+	"cta": {
+		"title": "Dołącz do przyszłości.",
+		"subtitle": "Zacznij korzystać z Disping już dziś.",
+		"add": "Dodaj do Discorda",
+		"support": "Wsparcie",
+		"premium": "Potrzebujesz więcej kont albo własnej nazwy i awatara bota? {link}",
+		"premiumLink": "Zobacz Premium →",
+		"imageAlt": "Panel Disping z listą kanałów YouTube śledzonych na serwerze Discord, z wyszukiwaniem, dodawaniem i zaznaczaniem wielu pozycji"
+	},
+	"features": {
+		"title": "Wszystko, czego potrzebuje Twoja społeczność",
+		"subtitle": "Szybkie powiadomienia, tak jak lubisz.",
+		"realtime": {
+			"title": "Powiadomienia w czasie rzeczywistym",
+			"description": "YouTube, Twitch, Bluesky i inne publikują się w chwili rozpoczęcia."
+		},
+		"updates": {
+			"title": "Posty aktualizują się same",
+			"description": "Gdy twórca edytuje post, Disping edytuje też wiadomość na Discordzie.",
+			"before": "Po publikacji",
+			"after": "Po poprawce twórcy"
+		},
+		"live": {
+			"title": "Transmisje, wątki i wydarzenia",
+			"description": "Twórz wątek dyskusji przy każdym powiadomieniu i wydarzenie na Discordzie, gdy twórca zaczyna transmisję.",
+			"thread": "Wątek dyskusji"
+		},
+		"filters": {
+			"title": "Tylko posty, które Cię interesują",
+			"description": "Filtry słów kluczowych utrzymują ogłoszenia na temat.",
+			"allow": "Powiadamiaj tylko, jeśli wspomina",
+			"block": "Pomiń, jeśli wspomina"
+		},
+		"identity": {
+			"title": "Spersonalizuj Disping",
+			"description": "Nazwa i awatar Twojej społeczności z {premium}, a do tego własne wiadomości, embedy i oznaczenia ról.",
+			"premium": "Premium"
+		},
+		"dashboard": {
+			"title": "Jeden panel do wszystkiego",
+			"description": "Śledź konta, podglądaj wiadomości na żywo i wychwytuj niedziałające powiadomienia z dowolnego urządzenia.",
+			"active": "Aktywne",
+			"notPosting": "Nie publikuje",
+			"open": "Otwórz panel",
+			"how": "Jak to działa"
+		},
+		"messages": {
+			"posted": "{name} właśnie opublikował(a) {title}",
+			"newVideo": "{name} właśnie opublikował(a) nowy film!",
+			"newVideoParty": "{name} właśnie opublikował(a) nowy film 🎉",
+			"live": "{name} właśnie nadaje na Twitchu!",
+			"playing": "Gra w {game}"
+		}
+	}
+}

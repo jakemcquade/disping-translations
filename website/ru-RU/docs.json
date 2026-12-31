@@ -1,0 +1,113 @@
+{
+	"ui": {
+		"title": "Документация Disping",
+		"metaTitle": "{page} | Документация Disping",
+		"crumb": "Документация /",
+		"menu": "Меню",
+		"navLabel": "Документация",
+		"search": "Поиск по документации",
+		"searchFailed": "Поиск сейчас недоступен.",
+		"searchHint": "Начните вводить, чтобы искать страницы, теги и настройки.",
+		"loading": "Загрузка…",
+		"noResults": "Ничего не найдено по запросу «{query}».",
+		"pager": "Предыдущая и следующая страница",
+		"previous": "Назад",
+		"next": "Далее",
+		"onThisPage": "На этой странице",
+		"lastUpdated": "Обновлено {date}",
+		"untranslated": "Эта страница ещё не переведена, поэтому показана на английском."
+	},
+	"sections": {
+		"getting-started": "Начало работы",
+		"notifications": "Уведомления",
+		"platforms": "Платформы",
+		"premium": "Premium",
+		"reference": "Справка"
+	},
+	"pages": {
+		"index": {
+			"name": "Главная",
+			"description": "Disping публикует уведомления в Discord о новых видео, трансляциях и постах на YouTube, Twitch, TikTok, Kick, X, Bluesky, Rumble и Mastodon. Начните отсюда, чтобы его настроить."
+		},
+		"getting-started/invite": {
+			"name": "Приглашение Disping",
+			"description": "Как добавить Disping на сервер Discord и какие права ему нужны."
+		},
+		"getting-started/dashboard": {
+			"name": "Панель управления",
+			"description": "Как войти в панель управления Disping и разобраться в ней."
+		},
+		"notifications": {
+			"name": "Отслеживание аккаунта",
+			"description": "Как отслеживать аккаунт, выбрать канал и роль, отправить тестовое сообщение и перестать отслеживать."
+		},
+		"notifications/messages": {
+			"name": "Свои сообщения",
+			"description": "Как написать своё сообщение уведомления, и полный список тегов для каждой платформы."
+		},
+		"notifications/embeds": {
+			"name": "Эмбеды",
+			"description": "Как настроить эмбед в уведомлении: автор, заголовок, описание, цвет и кнопка."
+		},
+		"notifications/advanced": {
+			"name": "Дополнительные настройки",
+			"description": "Ветки и события трансляций для уведомлений Disping, и нужные для них права."
+		},
+		"notifications/webhooks": {
+			"name": "Свои вебхуки",
+			"description": "Как отправлять уведомления аккаунта через вебхук Discord со своим именем и аватаром."
+		},
+		"platforms/youtube": {
+			"name": "YouTube",
+			"description": "Отслеживание каналов YouTube в Disping: поддерживаемые форматы, что вызывает уведомление и доступные теги."
+		},
+		"platforms/twitch": {
+			"name": "Twitch",
+			"description": "Отслеживание стримеров Twitch в Disping: поддерживаемые форматы, что вызывает уведомление и доступные теги."
+		},
+		"platforms/tiktok": {
+			"name": "TikTok",
+			"description": "Отслеживание авторов TikTok в Disping: поддерживаемые форматы, что вызывает уведомление и доступные теги."
+		},
+		"platforms/kick": {
+			"name": "Kick",
+			"description": "Отслеживание стримеров Kick в Disping: поддерживаемые форматы, что вызывает уведомление и доступные теги."
+		},
+		"platforms/x": {
+			"name": "X (Twitter)",
+			"description": "Отслеживание аккаунтов X (Twitter) в Disping: доступность в Premium, поддерживаемые форматы, что вызывает уведомление и доступные теги."
+		},
+		"platforms/bluesky": {
+			"name": "Bluesky",
+			"description": "Отслеживание аккаунтов Bluesky в Disping: поддерживаемые форматы, что вызывает уведомление и доступные теги."
+		},
+		"platforms/rumble": {
+			"name": "Rumble",
+			"description": "Отслеживание каналов Rumble в Disping: поддерживаемые форматы, что вызывает уведомление и доступные теги."
+		},
+		"platforms/mastodon": {
+			"name": "Mastodon",
+			"description": "Отслеживание аккаунтов Mastodon в Disping: поддерживаемые форматы, что вызывает уведомление и доступные теги."
+		},
+		"premium": {
+			"name": "Disping Premium",
+			"description": "Что входит в Disping Premium и Pro, цены, бесплатный пробный период, как включить его на сервере и что будет, когда он закончится."
+		},
+		"custom-identity": {
+			"name": "Своя личность",
+			"description": "Задайте Disping собственное имя, аватар и описание на своём сервере."
+		},
+		"commands": {
+			"name": "Слеш-команды",
+			"description": "Слеш-команды, которые Disping предоставляет в Discord."
+		},
+		"troubleshooting": {
+			"name": "Решение проблем",
+			"description": "Причины и решения частых проблем с Disping, например когда уведомления не приходят."
+		},
+		"faq": {
+			"name": "Частые вопросы",
+			"description": "Короткие ответы на частые вопросы о Disping."
+		}
+	}
+}

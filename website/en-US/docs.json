@@ -1,0 +1,113 @@
+{
+	"ui": {
+		"title": "Disping Docs",
+		"metaTitle": "{page} | Disping Docs",
+		"crumb": "Docs /",
+		"menu": "Menu",
+		"navLabel": "Documentation",
+		"search": "Search docs",
+		"searchFailed": "Search is unavailable right now.",
+		"searchHint": "Type to search pages, tags and settings.",
+		"loading": "Loading…",
+		"noResults": "No results for “{query}”.",
+		"pager": "Previous and next page",
+		"previous": "Previous",
+		"next": "Next",
+		"onThisPage": "On this page",
+		"lastUpdated": "Last updated {date}",
+		"untranslated": "This page hasn't been translated yet, so it's shown in English."
+	},
+	"sections": {
+		"getting-started": "Getting started",
+		"notifications": "Notifications",
+		"platforms": "Platforms",
+		"premium": "Premium",
+		"reference": "Reference"
+	},
+	"pages": {
+		"index": {
+			"name": "Home",
+			"description": "Disping posts Discord notifications for new uploads, streams and posts from YouTube, Twitch, TikTok, Kick, X, Bluesky, Rumble and Mastodon. Start here to set it up."
+		},
+		"getting-started/invite": {
+			"name": "Inviting Disping",
+			"description": "How to add Disping to a Discord server and which permissions it needs."
+		},
+		"getting-started/dashboard": {
+			"name": "The dashboard",
+			"description": "How to log in to the Disping dashboard and find your way around it."
+		},
+		"notifications": {
+			"name": "Tracking an account",
+			"description": "How to track an account, choose a channel and role, send a test message and stop tracking."
+		},
+		"notifications/messages": {
+			"name": "Custom messages",
+			"description": "How to write a custom notification message, and the full list of tags for each platform."
+		},
+		"notifications/embeds": {
+			"name": "Embeds",
+			"description": "How to configure the embed attached to a notification: author, title, description, color and button."
+		},
+		"notifications/advanced": {
+			"name": "Advanced options",
+			"description": "Threads and live events for Disping notifications, and the permissions they need."
+		},
+		"notifications/webhooks": {
+			"name": "Custom webhooks",
+			"description": "How to send an account's notifications through a Discord webhook with its own name and avatar."
+		},
+		"platforms/youtube": {
+			"name": "YouTube",
+			"description": "Tracking YouTube channels with Disping: accepted formats, what triggers a notification and available tags."
+		},
+		"platforms/twitch": {
+			"name": "Twitch",
+			"description": "Tracking Twitch streamers with Disping: accepted formats, what triggers a notification and available tags."
+		},
+		"platforms/tiktok": {
+			"name": "TikTok",
+			"description": "Tracking TikTok creators with Disping: accepted formats, what triggers a notification and available tags."
+		},
+		"platforms/kick": {
+			"name": "Kick",
+			"description": "Tracking Kick streamers with Disping: accepted formats, what triggers a notification and available tags."
+		},
+		"platforms/x": {
+			"name": "X (Twitter)",
+			"description": "Tracking X (Twitter) accounts with Disping: Premium availability, accepted formats, what triggers a notification and available tags."
+		},
+		"platforms/bluesky": {
+			"name": "Bluesky",
+			"description": "Tracking Bluesky accounts with Disping: accepted formats, what triggers a notification and available tags."
+		},
+		"platforms/rumble": {
+			"name": "Rumble",
+			"description": "Tracking Rumble channels with Disping: accepted formats, what triggers a notification and available tags."
+		},
+		"platforms/mastodon": {
+			"name": "Mastodon",
+			"description": "Tracking Mastodon accounts with Disping: accepted formats, what triggers a notification and available tags."
+		},
+		"premium": {
+			"name": "Disping Premium",
+			"description": "What Disping Premium and Pro include, pricing, the free trial, how to enable it on a server and what happens when it ends."
+		},
+		"custom-identity": {
+			"name": "Custom identity",
+			"description": "Give Disping its own name, avatar and bio in your server."
+		},
+		"commands": {
+			"name": "Slash commands",
+			"description": "The slash commands Disping provides in Discord."
+		},
+		"troubleshooting": {
+			"name": "Troubleshooting",
+			"description": "Causes and fixes for common Disping problems, such as notifications not arriving."
+		},
+		"faq": {
+			"name": "FAQ",
+			"description": "Short answers to common questions about Disping."
+		}
+	}
+}

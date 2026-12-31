@@ -1,0 +1,94 @@
+{
+	"announcement": {
+		"badge": "Neu",
+		"text": "X (Twitter)-Benachrichtigungen sind da!"
+	},
+	"hero": {
+		"title": "Benachrichtigungen in Echtzeit.",
+		"highlight": "Ohne Verzögerung.",
+		"add": "Zu Discord hinzufügen",
+		"dashboard": "Dashboard",
+		"rating": "{value}/5 bei {count} Bewertungen auf Top.gg"
+	},
+	"trusted": "Über {members} Nutzer auf {servers} Servern vertrauen Disping",
+	"members": "{count} Mitglieder",
+	"socials": {
+		"title": "Unterstützte Plattformen",
+		"description": "Disping unterstützt diese Plattformen."
+	},
+	"faq": {
+		"title": "Fragen?",
+		"more": "Weitere Antworten in den {faq}.",
+		"faqLink": "FAQ",
+		"setup": {
+			"q": "Wie richte ich Disping ein?",
+			"a": "Lade Disping auf deinen Server ein und füge dann im Dashboard Konten hinzu. Falls du Hilfe brauchst, findest du in der Doku eine Schritt-für-Schritt-Anleitung."
+		},
+		"free": {
+			"q": "Ist Disping kostenlos?",
+			"a": "Ja. Konten verfolgen, eigene Nachrichten und Embeds sind auf jeder Plattform kostenlos – außer auf X, das während der Beta nur mit Premium verfügbar ist. Disping Premium erhöht das Kontolimit und bietet einen eigenen Bot-Namen, Avatar und Bio, eigene Webhooks und Crossposting."
+		},
+		"speed": {
+			"q": "Wie schnell kommen Benachrichtigungen an?",
+			"a": "YouTube, Twitch und Bluesky melden sich bei Disping, sobald etwas online geht, daher kommen Benachrichtigungen in Sekunden an. TikTok und Kick werden alle paar Minuten geprüft. Eine zusätzliche Prüfung fängt alles ab, was ein Echtzeit-Update verpasst."
+		},
+		"limits": {
+			"q": "Wie viele Konten kann ich verfolgen?",
+			"a": "Kostenlos 12 Konten pro Plattform und Server, 64 mit Premium oder 200 mit Pro. X ist während der Beta kostenpflichtig, mit bis zu 12 Konten bei Premium und 25 bei Pro."
+		}
+	},
+	"cta": {
+		"title": "Starte in die Zukunft.",
+		"subtitle": "Nutze Disping noch heute.",
+		"add": "Zu Discord hinzufügen",
+		"support": "Support",
+		"premium": "Mehr Konten oder ein eigener Bot-Name und Avatar? {link}",
+		"premiumLink": "Zu Premium →",
+		"imageAlt": "Disping-Dashboard mit den YouTube-Kanälen, die auf einem Discord-Server verfolgt werden, mit Suche, Hinzufügen und Mehrfachauswahl"
+	},
+	"features": {
+		"title": "Alles, was deine Community braucht",
+		"subtitle": "Schnelle Benachrichtigungen, ganz nach deinen Wünschen.",
+		"realtime": {
+			"title": "Benachrichtigungen in Echtzeit",
+			"description": "Neues von YouTube, Twitch, Bluesky und mehr wird sofort gepostet."
+		},
+		"updates": {
+			"title": "Beiträge aktualisieren sich automatisch",
+			"description": "Wenn ein Creator seinen Beitrag bearbeitet, bearbeitet Disping auch die Discord-Nachricht.",
+			"before": "Beim Posten",
+			"after": "Nachdem der Creator es korrigiert hat"
+		},
+		"live": {
+			"title": "Livestreams, Threads und Events",
+			"description": "Starte zu jeder Benachrichtigung einen Diskussions-Thread und erstelle ein Discord-Event, wenn ein Creator live geht.",
+			"thread": "Diskussions-Thread"
+		},
+		"filters": {
+			"title": "Nur die Beiträge, die dich interessieren",
+			"description": "Stichwortfilter halten Ankündigungen beim Thema.",
+			"allow": "Nur benachrichtigen bei Erwähnung von",
+			"block": "Überspringen bei Erwähnung von"
+		},
+		"identity": {
+			"title": "Mach Disping zu deinem Bot",
+			"description": "Name und Avatar deiner Community mit {premium}, dazu eigene Nachrichten, Embeds und Rollen-Pings.",
+			"premium": "Premium"
+		},
+		"dashboard": {
+			"title": "Ein Dashboard für alles",
+			"description": "Verfolge Konten, sieh dir Nachrichten live in der Vorschau an und erkenne fehlerhafte Benachrichtigungen – auf jedem Gerät.",
+			"active": "Aktiv",
+			"notPosting": "Postet nicht",
+			"open": "Dashboard öffnen",
+			"how": "So funktioniert's"
+		},
+		"messages": {
+			"posted": "{name} hat gerade {title} gepostet",
+			"newVideo": "{name} hat gerade ein neues Video gepostet!",
+			"newVideoParty": "{name} hat gerade ein neues Video gepostet 🎉",
+			"live": "{name} ist gerade live auf Twitch!",
+			"playing": "Spielt {game}"
+		}
+	}
+}

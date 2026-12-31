@@ -1,0 +1,132 @@
+{
+	"description": "Sve što čini da obavijesti rade je besplatno. Premium daje rastućim poslužiteljima više prostora, obavijesti za X i bota koji izgleda kao dio tvoje zajednice.",
+	"free": {
+		"add": "Dodaj Disping",
+		"note": "Besplatno na svakom poslužitelju koji dodaš."
+	},
+	"trialNote": "14 dana besplatno.",
+	"discord": "Ili se pretplati na Discordu",
+	"perksLabel": "Što donosi Premium",
+	"perks": {
+		"x": {
+			"title": "Obavijesti za X",
+			"desc": "Do 12 X računa. Tijekom bete samo uz Premium."
+		},
+		"identity": {
+			"title": "Tvoj vlastiti bot",
+			"desc": "Ime, avatar i opis tvog poslužitelja na svakoj objavi."
+		},
+		"accounts": {
+			"title": "5× više računa",
+			"desc": "64 po platformi umjesto 12, na oba poslužitelja."
+		},
+		"checks": {
+			"title": "Brže provjere",
+			"desc": "TikTok, Kick, Rumble i Mastodon otprilike svake minute."
+		}
+	},
+	"lists": {
+		"free": {
+			"accounts": "12 računa po platformi",
+			"realtime": "YouTube i Twitch u stvarnom vremenu",
+			"custom": "Prilagođene poruke i embedovi",
+			"threads": "Niti i događaji uživo"
+		},
+		"premium": {
+			"everything": "Sve iz Free, na 2 poslužitelja",
+			"accounts": "64 računa po platformi",
+			"x": "12 X računa po poslužitelju (beta)",
+			"identity": "Prilagođeno ime, avatar i opis bota",
+			"webhooks": "Prilagođeni webhookovi i crossposting"
+		},
+		"pro": {
+			"everything": "Sve iz Premiuma, na 4 poslužitelja",
+			"accounts": "200 računa po platformi",
+			"x": "25 X računa po poslužitelju (beta)",
+			"identity": "Prilagođeno ime, avatar i opis bota",
+			"webhooks": "Prilagođeni webhookovi i crossposting"
+		}
+	},
+	"compare": {
+		"title": "Usporedi planove",
+		"feature": "Značajka",
+		"included": "Uključeno",
+		"notIncluded": "Nije uključeno",
+		"any": "Neograničeno",
+		"inTurn": "Redom",
+		"accounts": "{count} računa",
+		"rows": {
+			"servers": "Uključeni poslužitelji",
+			"checks": "TikTok, Kick, Rumble i Mastodon provjeravaju se otprilike svake minute",
+			"x": "Obavijesti za X (beta)",
+			"accounts": "Praćeni računi po platformi",
+			"identity": "Prilagođeno ime, avatar i opis bota",
+			"webhooks": "Prilagođeni webhookovi",
+			"crosspost": "Crossposting na poslužitelje koji prate",
+			"test": "Probne poruke bez glasanja na top.gg",
+			"realtime": "YouTube i Twitch obavijesti u stvarnom vremenu",
+			"filter": "Filtar za videozapise, streamove i Shorts",
+			"custom": "Prilagođene poruke, embedovi i oznake",
+			"updates": "Poruke se ažuriraju kad se objava promijeni",
+			"threads": "Niti i događaji uživo"
+		}
+	},
+	"faq": {
+		"title": "Česta pitanja",
+		"more": "Sve pojedinosti su u {link}.",
+		"docs": "Premium dokumentaciji",
+		"servers": {
+			"q": "Koliko poslužitelja pokriva Premium?",
+			"a": "Dva uz Premium, četiri uz Pro. Nakon pretplate odaberi „Uključi Premium” na poslužitelju u nadzornoj ploči. Premium možeš u bilo kojem trenutku premjestiti na drugi poslužitelj."
+		},
+		"trial": {
+			"q": "Postoji li besplatno probno razdoblje?",
+			"a": "Da. Pretplata karticom počinje s 14 besplatnih dana, jednom po osobi. Naplata kreće tek nakon probnog razdoblja, a do tada možeš otkazati u „Upravljanje naplatom”. Tijekom probnog razdoblja X je ograničen na 3 računa po poslužitelju; svih 12 otključava se nakon prve uplate."
+		},
+		"pay": {
+			"q": "Kako plaćam?",
+			"a": "Pretplati se ovdje karticom preko Stripea, mjesečno ili godišnje (uštedi 20 %), ili mjesečno na Discordu. Premium uključuje dva poslužitelja, a Pro četiri. Pretplatom karticom upravljaš u „Upravljanje naplatom” na nadzornoj ploči, a Discord pretplatom u postavkama Discorda."
+		},
+		"cancel": {
+			"q": "Što se događa ako otkažem?",
+			"a": "Obavijesti i dalje rade. Ograničenje se vraća na 12 računa po platformi, postojeći računi iznad toga nastavljaju objavljivati, a prilagođeni identitet se uklanja, ali čuva za slučaj obnove. Crossposting prestaje, već postavljeni webhookovi i dalje rade, a obavijesti za X pauziraju se do obnove."
+		},
+		"accounts": {
+			"q": "Koliko računa mogu pratiti?",
+			"a": "Besplatni poslužitelji mogu pratiti 12 računa po platformi, Premium poslužitelji 64, a Pro poslužitelji 200. X se tijekom bete plaća, s do 12 računa po poslužitelju uz Premium i 25 uz Pro."
+		},
+		"x": {
+			"q": "Zašto je X samo uz Premium?",
+			"a": "Disping izrađuje i održava jedan student. Za razliku od drugih platformi, X naplaćuje svaku objavu koju Disping pročita, pa Premium pokriva taj trošak tijekom bete. Besplatna razina stići će kad ga podrži dovoljno poslužitelja."
+		},
+		"speed": {
+			"q": "Dobivaju li besplatni poslužitelji sporije obavijesti?",
+			"a": "YouTube i Twitch rade u stvarnom vremenu za svaki poslužitelj. TikTok, Kick, Rumble i Mastodon provjeravaju se redom na besplatnim poslužiteljima, a otprilike svake minute na Premium poslužiteljima."
+		}
+	},
+	"cta": {
+		"title": "Isprobaj Premium besplatno 14 dana",
+		"description": "Zatim od {price} mjesečno uz godišnju naplatu, za 2 poslužitelja. Bez naplate ako otkažeš prije kraja probnog razdoblja."
+	},
+	"plans": {
+		"period": "Razdoblje naplate",
+		"monthly": "Mjesečno",
+		"yearly": "Godišnje",
+		"save": "Uštedi 20 %",
+		"perMonth": "/ mjesečno",
+		"billedYearly": "{price} godišnje {full}",
+		"billedMonthly": "Mjesečna naplata",
+		"sale": "50 % popusta uz {code}",
+		"noCard": "Bez kartice",
+		"popular": "Najpopularnije",
+		"proNote": "14 dana besplatno. Otkaži bilo kada.",
+		"free": "Free",
+		"premium": "Premium",
+		"pro": "Pro"
+	},
+	"checkout": {
+		"start": "Započni besplatno probno razdoblje od 14 dana",
+		"opening": "Otvaranje plaćanja...",
+		"failed": "Plaćanje nije moguće pokrenuti. Pokušaj ponovno."
+	}
+}

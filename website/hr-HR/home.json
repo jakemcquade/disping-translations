@@ -1,0 +1,94 @@
+{
+	"announcement": {
+		"badge": "Novo",
+		"text": "Stigle su obavijesti za X (Twitter)!"
+	},
+	"hero": {
+		"title": "Obavijesti u stvarnom vremenu.",
+		"highlight": "Bez kašnjenja.",
+		"add": "Dodaj na Discord",
+		"dashboard": "Nadzorna ploča",
+		"rating": "Ocjena {value}/5 iz {count} recenzija na Top.gg"
+	},
+	"trusted": "Vjeruje nam {members} korisnika na {servers} poslužitelja",
+	"members": "{count} članova",
+	"socials": {
+		"title": "Podržane mreže",
+		"description": "Disping podržava ove platforme."
+	},
+	"faq": {
+		"title": "Pitanja?",
+		"more": "Više odgovora u {faq}.",
+		"faqLink": "čestim pitanjima",
+		"setup": {
+			"q": "Kako postaviti Disping?",
+			"a": "Pozovi Disping na svoj poslužitelj, a zatim dodaj račune na nadzornoj ploči. Ako trebaš pomoć, dokumentacija ima vodič korak po korak."
+		},
+		"free": {
+			"q": "Je li Disping besplatan?",
+			"a": "Da. Praćenje računa, prilagođene poruke i embedovi besplatni su na svim platformama osim X-a, koji je tijekom bete dostupan samo uz Premium. Disping Premium podiže ograničenje računa i dodaje prilagođeno ime, avatar i opis bota, prilagođene webhookove i crossposting."
+		},
+		"speed": {
+			"q": "Koliko su brze obavijesti?",
+			"a": "YouTube, Twitch i Bluesky javljaju Dispingu čim nešto bude objavljeno, pa obavijesti stižu za nekoliko sekundi. TikTok i Kick provjeravaju se svakih nekoliko minuta. Rezervna provjera hvata sve što ažuriranje u stvarnom vremenu propusti."
+		},
+		"limits": {
+			"q": "Koliko računa mogu pratiti?",
+			"a": "Besplatno 12 računa po platformi na svakom poslužitelju, 64 uz Premium ili 200 uz Pro. X se tijekom bete plaća, s do 12 računa uz Premium i 25 uz Pro."
+		}
+	},
+	"cta": {
+		"title": "Pridruži se budućnosti.",
+		"subtitle": "Počni koristiti Disping već danas.",
+		"add": "Dodaj na Discord",
+		"support": "Podrška",
+		"premium": "Trebaš više računa ili vlastito ime i avatar bota? {link}",
+		"premiumLink": "Pogledaj Premium →",
+		"imageAlt": "Disping nadzorna ploča s popisom YouTube kanala praćenih na Discord poslužitelju, s pretraživanjem, dodavanjem i višestrukim odabirom"
+	},
+	"features": {
+		"title": "Sve što tvojoj zajednici treba",
+		"subtitle": "Brze obavijesti, baš kako želiš.",
+		"realtime": {
+			"title": "Obavijesti u stvarnom vremenu",
+			"description": "YouTube, Twitch, Bluesky i ostali objavljuju se čim krenu uživo."
+		},
+		"updates": {
+			"title": "Objave se same ažuriraju",
+			"description": "Kad autor uredi objavu, Disping uredi i Discord poruku.",
+			"before": "Pri objavi",
+			"after": "Nakon što autor ispravi"
+		},
+		"live": {
+			"title": "Streamovi, niti i događaji",
+			"description": "Pokreni nit za raspravu uz svaku obavijest i stvori Discord događaj kad autor krene uživo.",
+			"thread": "Nit za raspravu"
+		},
+		"filters": {
+			"title": "Samo objave koje te zanimaju",
+			"description": "Filtri ključnih riječi drže obavijesti u temi.",
+			"allow": "Obavijesti samo ako spominje",
+			"block": "Preskoči ako spominje"
+		},
+		"identity": {
+			"title": "Prilagodi Disping sebi",
+			"description": "Ime i avatar tvoje zajednice uz {premium}, plus prilagođene poruke, embedovi i pingovi uloga.",
+			"premium": "Premium"
+		},
+		"dashboard": {
+			"title": "Jedna nadzorna ploča za sve",
+			"description": "Prati račune, pregledaj poruke uživo i uoči neispravne obavijesti s bilo kojeg uređaja.",
+			"active": "Aktivno",
+			"notPosting": "Ne objavljuje",
+			"open": "Otvori nadzornu ploču",
+			"how": "Kako radi"
+		},
+		"messages": {
+			"posted": "{name} je upravo objavio {title}",
+			"newVideo": "{name} je upravo objavio novi video!",
+			"newVideoParty": "{name} je upravo objavio novi video 🎉",
+			"live": "{name} je upravo uživo na Twitchu!",
+			"playing": "Igra {game}"
+		}
+	}
+}

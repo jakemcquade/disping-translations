@@ -1,0 +1,94 @@
+{
+	"announcement": {
+		"badge": "New",
+		"text": "X (Twitter) notifications are here!"
+	},
+	"hero": {
+		"title": "Real-time notifications.",
+		"highlight": "Zero delays.",
+		"add": "Add to Discord",
+		"dashboard": "Dashboard",
+		"rating": "Rated {value}/5 from {count} reviews on Top.gg"
+	},
+	"trusted": "Trusted by {members} users across {servers} servers",
+	"members": "{count} Members",
+	"socials": {
+		"title": "Supported socials",
+		"description": "Disping supports these platforms."
+	},
+	"faq": {
+		"title": "Questions?",
+		"more": "More answers in the {faq}.",
+		"faqLink": "FAQ",
+		"setup": {
+			"q": "How do I set up Disping?",
+			"a": "Invite Disping to your server, then add accounts from the dashboard. If you need help, the docs have a step-by-step guide."
+		},
+		"free": {
+			"q": "Is Disping free?",
+			"a": "Yes. Tracking accounts, custom messages and embeds are free on every platform except X, which is Premium-only during its beta. Disping Premium raises the account limit and adds a custom bot name, avatar and bio, custom webhooks and crossposting."
+		},
+		"speed": {
+			"q": "How fast are notifications?",
+			"a": "YouTube, Twitch and Bluesky notify Disping the moment something goes live, so alerts arrive in seconds. TikTok and Kick are checked every few minutes. A backup check catches anything a real-time update misses."
+		},
+		"limits": {
+			"q": "How many accounts can I track?",
+			"a": "12 accounts per platform in each server for free, 64 with Premium or 200 with Pro. X is paid-only during its beta, with up to 12 accounts on Premium and 25 on Pro."
+		}
+	},
+	"cta": {
+		"title": "Join the future.",
+		"subtitle": "Start using Disping today.",
+		"add": "Add to Discord",
+		"support": "Support",
+		"premium": "Need more accounts or your own bot name and avatar? {link}",
+		"premiumLink": "See Premium →",
+		"imageAlt": "Disping dashboard listing the YouTube channels tracked in a Discord server, with search, add, and bulk-select controls"
+	},
+	"features": {
+		"title": "Everything your community needs",
+		"subtitle": "Fast notifications, done your way.",
+		"realtime": {
+			"title": "Real-time notifications",
+			"description": "YouTube, Twitch, Bluesky and more post the moment they go live."
+		},
+		"updates": {
+			"title": "Posts update automatically",
+			"description": "When a creator edits their post, Disping edits the Discord message too.",
+			"before": "When posted",
+			"after": "After the creator fixes it"
+		},
+		"live": {
+			"title": "Live streams, threads and events",
+			"description": "Start a discussion thread on every notification and create a Discord event when a creator goes live.",
+			"thread": "Discussion thread"
+		},
+		"filters": {
+			"title": "Only the posts you care about",
+			"description": "Keyword filters keep announcements on topic.",
+			"allow": "Only notify if it mentions",
+			"block": "Skip if it mentions"
+		},
+		"identity": {
+			"title": "Make Disping your own",
+			"description": "Your community's name and avatar with {premium}, plus custom messages, embeds and role pings.",
+			"premium": "Premium"
+		},
+		"dashboard": {
+			"title": "One dashboard for everything",
+			"description": "Track accounts, preview messages live and spot broken notifications from any device.",
+			"active": "Active",
+			"notPosting": "Not posting",
+			"open": "Open the dashboard",
+			"how": "How it works"
+		},
+		"messages": {
+			"posted": "{name} just posted {title}",
+			"newVideo": "{name} just posted a new video!",
+			"newVideoParty": "{name} just posted a new video 🎉",
+			"live": "{name} just went live on Twitch!",
+			"playing": "Playing {game}"
+		}
+	}
+}

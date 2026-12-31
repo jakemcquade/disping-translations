@@ -1,0 +1,90 @@
+{
+	"language": {
+		"label": "Langue"
+	},
+	"meta": {
+		"site": {
+			"title": "Disping – Notifications Discord en temps réel, en toute simplicité",
+			"description": "Prévenez votre communauté des nouveautés YouTube, Twitch, TikTok, X, Kick, Bluesky et plus encore, rapidement et facilement avec Disping !"
+		},
+		"premium": {
+			"title": "Disping Premium – 2,99 $/mois pour 2 serveurs",
+			"description": "Comparez Disping Free et Premium. Premium porte votre limite à 64 comptes par plateforme et ajoute une identité de bot personnalisée, des webhooks personnalisés et le crossposting."
+		},
+		"docs": {
+			"title": "Documentation Disping – Guide d'installation et de configuration",
+			"description": "Disping publie des notifications Discord pour les nouvelles vidéos, les lives et les publications de YouTube, Twitch, TikTok, Kick, X, Bluesky, Rumble et Mastodon. Commencez ici pour le configurer."
+		},
+		"status": {
+			"title": "Statut de Disping – Disponibilité et historique des incidents",
+			"description": "Statut en direct et disponibilité sur 90 jours du bot Discord, de l'API et du site Disping."
+		},
+		"notFound": "Page introuvable"
+	},
+	"nav": {
+		"home": "Accueil",
+		"docs": "Docs",
+		"premium": "Premium",
+		"vote": "Voter",
+		"status": "Statut",
+		"terms": "Conditions d'utilisation",
+		"privacy": "Politique de confidentialité",
+		"support": "Support",
+		"menu": "Menu",
+		"goHome": "Retour à l'accueil",
+		"logoAlt": "Logo de Disping"
+	},
+	"user": {
+		"dashboard": "Tableau de bord",
+		"analytics": "Statistiques",
+		"logout": "Déconnexion",
+		"login": "Connexion",
+		"menu": "Menu du compte"
+	},
+	"footer": {
+		"createdBy": "Créé par {name}"
+	},
+	"status": {
+		"UP": "Tous les systèmes sont opérationnels",
+		"PARTIAL": "Panne partielle du système",
+		"DOWN": "Panne totale du système",
+		"MAINTENANCE": "Maintenance du système",
+		"UNKNOWN": "Statut du système inconnu"
+	},
+	"sale": {
+		"label": "Promo de Noël :",
+		"offer": "-50 % sur Premium avec {code}",
+		"offerShort": "-50 % sur Premium mensuel avec {code}",
+		"terms": "pendant vos 3 premiers mois sur les forfaits mensuels →",
+		"dismiss": "Fermer"
+	},
+	"cookies": {
+		"label": "Consentement aux cookies",
+		"short": "Nous utilisons des cookies essentiels et des statistiques respectueuses de la vie privée. {privacy}",
+		"long": "Nous utilisons des cookies essentiels pour vous garder connecté, ainsi que des statistiques sans cookies et respectueuses de la vie privée pour savoir comment le site est utilisé. Vous pouvez refuser les statistiques. Consultez notre {privacy}.",
+		"privacy": "Politique de confidentialité",
+		"necessary": "Nécessaires uniquement",
+		"accept": "Accepter"
+	},
+	"auth": {
+		"access_denied": "Vous avez annulé l'autorisation Discord.",
+		"missing_code": "Discord n'a pas envoyé de code d'autorisation. Veuillez vous reconnecter.",
+		"auth_failed": "Désolé, une erreur s'est produite lors de votre autorisation. Veuillez vous reconnecter."
+	},
+	"error": {
+		"title": "Une erreur s'est produite",
+		"description": "Une erreur inattendue s'est produite lors du chargement de cette page.",
+		"retry": "Réessayer",
+		"home": "Accueil",
+		"homeLabel": "Retour à l'accueil"
+	},
+	"notFound": {
+		"eyebrow": "Erreur 404",
+		"title": "Cette page s'est déconnectée.",
+		"description": "Le lien est peut-être cassé, ou la page a été déplacée.",
+		"home": "Retour à l'accueil",
+		"dashboard": "Ouvrir le tableau de bord"
+	},
+	"learnMore": "En savoir plus",
+	"close": "Fermer"
+}

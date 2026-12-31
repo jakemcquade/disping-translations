@@ -1,0 +1,90 @@
+{
+	"language": {
+		"label": "Język"
+	},
+	"meta": {
+		"site": {
+			"title": "Disping – powiadomienia na Discordzie w czasie rzeczywistym, bez wysiłku",
+			"description": "Powiadamiaj swoją społeczność o nowościach z YouTube, Twitcha, TikToka, X, Kicka, Bluesky i nie tylko – szybko i łatwo z Disping!"
+		},
+		"premium": {
+			"title": "Disping Premium – 2,99 $/mies. za 2 serwery",
+			"description": "Porównaj Disping Free i Premium. Premium zwiększa limit do 64 kont na platformę i dodaje własną tożsamość bota, własne webhooki oraz crossposting."
+		},
+		"docs": {
+			"title": "Dokumentacja Disping – konfiguracja krok po kroku",
+			"description": "Disping publikuje powiadomienia na Discordzie o nowych filmach, transmisjach i postach z YouTube, Twitcha, TikToka, Kicka, X, Bluesky, Rumble i Mastodona. Zacznij tutaj, aby go skonfigurować."
+		},
+		"status": {
+			"title": "Status Disping – dostępność i historia incydentów",
+			"description": "Status na żywo i dostępność z ostatnich 90 dni dla bota Disping, API i strony internetowej."
+		},
+		"notFound": "Nie znaleziono strony"
+	},
+	"nav": {
+		"home": "Strona główna",
+		"docs": "Dokumentacja",
+		"premium": "Premium",
+		"vote": "Zagłosuj",
+		"status": "Status",
+		"terms": "Regulamin",
+		"privacy": "Polityka prywatności",
+		"support": "Wsparcie",
+		"menu": "Menu",
+		"goHome": "Przejdź do strony głównej",
+		"logoAlt": "Logo Disping"
+	},
+	"user": {
+		"dashboard": "Panel",
+		"analytics": "Statystyki",
+		"logout": "Wyloguj się",
+		"login": "Zaloguj się",
+		"menu": "Menu konta"
+	},
+	"footer": {
+		"createdBy": "Autor: {name}"
+	},
+	"status": {
+		"UP": "Wszystkie systemy działają",
+		"PARTIAL": "Częściowa awaria systemu",
+		"DOWN": "Całkowita awaria systemu",
+		"MAINTENANCE": "Prace konserwacyjne",
+		"UNKNOWN": "Status systemu nieznany"
+	},
+	"sale": {
+		"label": "Świąteczna promocja:",
+		"offer": "50% zniżki na Premium z kodem {code}",
+		"offerShort": "50% zniżki na miesięczne Premium z kodem {code}",
+		"terms": "przez pierwsze 3 miesiące w planach miesięcznych →",
+		"dismiss": "Zamknij"
+	},
+	"cookies": {
+		"label": "Zgoda na pliki cookie",
+		"short": "Używamy niezbędnych plików cookie i analityki szanującej prywatność. {privacy}",
+		"long": "Używamy niezbędnych plików cookie, aby utrzymać Twoje zalogowanie, oraz analityki bez plików cookie, szanującej prywatność, aby sprawdzać, jak korzystasz ze strony. Możesz zrezygnować z analityki. Szczegóły: {privacy}.",
+		"privacy": "Polityka prywatności",
+		"necessary": "Tylko niezbędne",
+		"accept": "Akceptuję"
+	},
+	"auth": {
+		"access_denied": "Anulowano autoryzację w Discordzie.",
+		"missing_code": "Discord nie przesłał kodu autoryzacji. Spróbuj zalogować się ponownie.",
+		"auth_failed": "Przepraszamy, coś poszło nie tak podczas autoryzacji. Spróbuj zalogować się ponownie."
+	},
+	"error": {
+		"title": "Coś poszło nie tak",
+		"description": "Podczas ładowania tej strony wystąpił nieoczekiwany błąd.",
+		"retry": "Spróbuj ponownie",
+		"home": "Strona główna",
+		"homeLabel": "Przejdź do strony głównej"
+	},
+	"notFound": {
+		"eyebrow": "Błąd 404",
+		"title": "Ta strona przeszła w tryb offline.",
+		"description": "Link może być nieprawidłowy albo strona została przeniesiona.",
+		"home": "Wróć na stronę główną",
+		"dashboard": "Otwórz panel"
+	},
+	"learnMore": "Dowiedz się więcej",
+	"close": "Zamknij"
+}

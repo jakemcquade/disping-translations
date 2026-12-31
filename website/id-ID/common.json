@@ -1,0 +1,90 @@
+{
+	"language": {
+		"label": "Bahasa"
+	},
+	"meta": {
+		"site": {
+			"title": "Disping – Notifikasi Discord Real-Time dengan Mudah",
+			"description": "Beri tahu komunitas Anda tentang YouTube, Twitch, TikTok, X, Kick, Bluesky, dan lainnya—cepat dan mudah dengan Disping!"
+		},
+		"premium": {
+			"title": "Disping Premium – $2,99/bulan untuk 2 server",
+			"description": "Bandingkan Disping Gratis dan Premium. Premium menaikkan batas akun Anda menjadi 64 per platform serta menambahkan identitas bot kustom, webhook kustom, dan crossposting."
+		},
+		"docs": {
+			"title": "Dokumentasi Disping – Panduan Penyiapan & Konfigurasi",
+			"description": "Disping mengirim notifikasi Discord untuk unggahan, siaran langsung, dan postingan baru dari YouTube, Twitch, TikTok, Kick, X, Bluesky, Rumble, dan Mastodon. Mulai dari sini untuk menyiapkannya."
+		},
+		"status": {
+			"title": "Status Disping – Uptime & Riwayat Insiden",
+			"description": "Status langsung dan riwayat uptime 90 hari untuk bot Discord, API, dan situs web Disping."
+		},
+		"notFound": "Halaman tidak ditemukan"
+	},
+	"nav": {
+		"home": "Beranda",
+		"docs": "Dokumentasi",
+		"premium": "Premium",
+		"vote": "Vote",
+		"status": "Status",
+		"terms": "Ketentuan Layanan",
+		"privacy": "Kebijakan Privasi",
+		"support": "Dukungan",
+		"menu": "Menu",
+		"goHome": "Ke beranda",
+		"logoAlt": "Logo Disping"
+	},
+	"user": {
+		"dashboard": "Dasbor",
+		"analytics": "Analitik",
+		"logout": "Keluar",
+		"login": "Masuk",
+		"menu": "Menu akun"
+	},
+	"footer": {
+		"createdBy": "Dibuat oleh {name}"
+	},
+	"status": {
+		"UP": "Semua sistem berjalan normal",
+		"PARTIAL": "Gangguan sistem sebagian",
+		"DOWN": "Gangguan sistem total",
+		"MAINTENANCE": "Pemeliharaan sistem",
+		"UNKNOWN": "Status sistem tidak diketahui"
+	},
+	"sale": {
+		"label": "Promo Natal:",
+		"offer": "Diskon 50% untuk Premium dengan {code}",
+		"offerShort": "Diskon 50% untuk Premium bulanan dengan {code}",
+		"terms": "selama 3 bulan pertama pada paket bulanan →",
+		"dismiss": "Tutup"
+	},
+	"cookies": {
+		"label": "Persetujuan cookie",
+		"short": "Kami menggunakan cookie penting dan analitik yang menjaga privasi. {privacy}",
+		"long": "Kami menggunakan cookie penting agar Anda tetap masuk, serta analitik tanpa cookie yang menjaga privasi untuk melihat cara situs digunakan. Anda dapat menolak analitik. Baca {privacy} kami.",
+		"privacy": "Kebijakan Privasi",
+		"necessary": "Hanya yang diperlukan",
+		"accept": "Terima"
+	},
+	"auth": {
+		"access_denied": "Anda membatalkan permintaan otorisasi Discord.",
+		"missing_code": "Discord tidak mengirim kode otorisasi. Silakan coba masuk lagi.",
+		"auth_failed": "Maaf, terjadi kesalahan saat mengotorisasi Anda. Silakan coba masuk lagi."
+	},
+	"error": {
+		"title": "Terjadi kesalahan",
+		"description": "Terjadi kesalahan tak terduga saat memuat halaman ini.",
+		"retry": "Coba lagi",
+		"home": "Beranda",
+		"homeLabel": "Ke beranda"
+	},
+	"notFound": {
+		"eyebrow": "Error 404",
+		"title": "Halaman ini sedang offline.",
+		"description": "Tautannya mungkin rusak, atau halamannya sudah dipindahkan.",
+		"home": "Kembali ke beranda",
+		"dashboard": "Buka dasbor"
+	},
+	"learnMore": "Pelajari lebih lanjut",
+	"close": "Tutup"
+}

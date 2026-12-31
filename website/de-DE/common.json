@@ -1,0 +1,90 @@
+{
+	"language": {
+		"label": "Sprache"
+	},
+	"meta": {
+		"site": {
+			"title": "Disping – Discord-Benachrichtigungen in Echtzeit, ganz einfach",
+			"description": "Benachrichtige deine Community über YouTube, Twitch, TikTok, X, Kick, Bluesky und mehr – schnell und einfach mit Disping!"
+		},
+		"premium": {
+			"title": "Disping Premium – 2,99 $/Monat für 2 Server",
+			"description": "Vergleiche Disping Free und Premium. Premium erhöht dein Kontolimit auf 64 pro Plattform und bietet eine eigene Bot-Identität, eigene Webhooks und Crossposting."
+		},
+		"docs": {
+			"title": "Disping-Dokumentation – Einrichtung & Konfiguration",
+			"description": "Disping postet Discord-Benachrichtigungen zu neuen Uploads, Streams und Beiträgen von YouTube, Twitch, TikTok, Kick, X, Bluesky, Rumble und Mastodon. Hier geht's los mit der Einrichtung."
+		},
+		"status": {
+			"title": "Disping-Status – Verfügbarkeit & Störungsverlauf",
+			"description": "Live-Status und 90-Tage-Verfügbarkeit für den Disping-Discord-Bot, die API und die Website."
+		},
+		"notFound": "Seite nicht gefunden"
+	},
+	"nav": {
+		"home": "Startseite",
+		"docs": "Doku",
+		"premium": "Premium",
+		"vote": "Abstimmen",
+		"status": "Status",
+		"terms": "Nutzungsbedingungen",
+		"privacy": "Datenschutzerklärung",
+		"support": "Support",
+		"menu": "Menü",
+		"goHome": "Zur Startseite",
+		"logoAlt": "Disping-Logo"
+	},
+	"user": {
+		"dashboard": "Dashboard",
+		"analytics": "Statistiken",
+		"logout": "Abmelden",
+		"login": "Anmelden",
+		"menu": "Kontomenü"
+	},
+	"footer": {
+		"createdBy": "Erstellt von {name}"
+	},
+	"status": {
+		"UP": "Alle Systeme laufen",
+		"PARTIAL": "Teilweiser Systemausfall",
+		"DOWN": "Vollständiger Systemausfall",
+		"MAINTENANCE": "Systemwartung",
+		"UNKNOWN": "Systemstatus unbekannt"
+	},
+	"sale": {
+		"label": "Weihnachtsangebot:",
+		"offer": "50 % Rabatt auf Premium mit {code}",
+		"offerShort": "50 % Rabatt auf monatliches Premium mit {code}",
+		"terms": "für deine ersten 3 Monate bei Monatsabos →",
+		"dismiss": "Schließen"
+	},
+	"cookies": {
+		"label": "Cookie-Einwilligung",
+		"short": "Wir verwenden notwendige Cookies und datenschutzfreundliche Statistiken. {privacy}",
+		"long": "Wir verwenden notwendige Cookies, damit du angemeldet bleibst, sowie cookiefreie, datenschutzfreundliche Statistiken, um zu sehen, wie die Website genutzt wird. Du kannst die Statistiken ablehnen. Mehr dazu in unserer {privacy}.",
+		"privacy": "Datenschutzerklärung",
+		"necessary": "Nur notwendige",
+		"accept": "Akzeptieren"
+	},
+	"auth": {
+		"access_denied": "Du hast die Discord-Autorisierung abgebrochen.",
+		"missing_code": "Discord hat keinen Autorisierungscode gesendet. Bitte melde dich erneut an.",
+		"auth_failed": "Bei der Autorisierung ist leider etwas schiefgelaufen. Bitte melde dich erneut an."
+	},
+	"error": {
+		"title": "Etwas ist schiefgelaufen",
+		"description": "Beim Laden dieser Seite ist ein unerwarteter Fehler aufgetreten.",
+		"retry": "Erneut versuchen",
+		"home": "Startseite",
+		"homeLabel": "Zur Startseite"
+	},
+	"notFound": {
+		"eyebrow": "Fehler 404",
+		"title": "Diese Seite ist offline gegangen.",
+		"description": "Der Link ist vielleicht kaputt, oder die Seite wurde verschoben.",
+		"home": "Zurück zur Startseite",
+		"dashboard": "Dashboard öffnen"
+	},
+	"learnMore": "Mehr erfahren",
+	"close": "Schließen"
+}

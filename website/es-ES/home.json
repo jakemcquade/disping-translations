@@ -1,0 +1,94 @@
+{
+	"announcement": {
+		"badge": "Nuevo",
+		"text": "¡Ya han llegado las notificaciones de X (Twitter)!"
+	},
+	"hero": {
+		"title": "Notificaciones en tiempo real.",
+		"highlight": "Sin retrasos.",
+		"add": "Añadir a Discord",
+		"dashboard": "Panel",
+		"rating": "Valorado con {value}/5 en {count} reseñas en Top.gg"
+	},
+	"trusted": "Con la confianza de {members} de usuarios en {servers} servidores",
+	"members": "{count} miembros",
+	"socials": {
+		"title": "Redes compatibles",
+		"description": "Disping es compatible con estas plataformas."
+	},
+	"faq": {
+		"title": "¿Preguntas?",
+		"more": "Más respuestas en las {faq}.",
+		"faqLink": "preguntas frecuentes",
+		"setup": {
+			"q": "¿Cómo configuro Disping?",
+			"a": "Invita a Disping a tu servidor y añade cuentas desde el panel. Si necesitas ayuda, la documentación tiene una guía paso a paso."
+		},
+		"free": {
+			"q": "¿Disping es gratis?",
+			"a": "Sí. Seguir cuentas, los mensajes personalizados y los embeds son gratis en todas las plataformas excepto X, que es solo para Premium durante su beta. Disping Premium aumenta el límite de cuentas y añade nombre, avatar y biografía personalizados para el bot, webhooks personalizados y crossposting."
+		},
+		"speed": {
+			"q": "¿Con qué rapidez llegan las notificaciones?",
+			"a": "YouTube, Twitch y Bluesky avisan a Disping en cuanto algo se publica, así que los avisos llegan en segundos. TikTok y Kick se revisan cada pocos minutos. Una comprobación de respaldo detecta cualquier cosa que se le escape a una actualización en tiempo real."
+		},
+		"limits": {
+			"q": "¿Cuántas cuentas puedo seguir?",
+			"a": "12 cuentas por plataforma en cada servidor gratis, 64 con Premium o 200 con Pro. X es de pago durante su beta, con hasta 12 cuentas en Premium y 25 en Pro."
+		}
+	},
+	"cta": {
+		"title": "Únete al futuro.",
+		"subtitle": "Empieza a usar Disping hoy.",
+		"add": "Añadir a Discord",
+		"support": "Soporte",
+		"premium": "¿Necesitas más cuentas o tu propio nombre y avatar para el bot? {link}",
+		"premiumLink": "Ver Premium →",
+		"imageAlt": "Panel de Disping con la lista de canales de YouTube seguidos en un servidor de Discord, con búsqueda, botón de añadir y selección múltiple"
+	},
+	"features": {
+		"title": "Todo lo que tu comunidad necesita",
+		"subtitle": "Notificaciones rápidas, a tu manera.",
+		"realtime": {
+			"title": "Notificaciones en tiempo real",
+			"description": "Las novedades de YouTube, Twitch, Bluesky y más se publican al instante."
+		},
+		"updates": {
+			"title": "Las publicaciones se actualizan solas",
+			"description": "Cuando un creador edita su publicación, Disping también edita el mensaje de Discord.",
+			"before": "Al publicarse",
+			"after": "Después de que el creador lo corrija"
+		},
+		"live": {
+			"title": "Directos, hilos y eventos",
+			"description": "Abre un hilo de debate en cada notificación y crea un evento de Discord cuando un creador empieza un directo.",
+			"thread": "Hilo de debate"
+		},
+		"filters": {
+			"title": "Solo las publicaciones que te interesan",
+			"description": "Los filtros de palabras clave evitan avisos que no vienen a cuento.",
+			"allow": "Notificar solo si menciona",
+			"block": "Omitir si menciona"
+		},
+		"identity": {
+			"title": "Haz que Disping sea tuyo",
+			"description": "El nombre y el avatar de tu comunidad con {premium}, además de mensajes, embeds y menciones de roles personalizados.",
+			"premium": "Premium"
+		},
+		"dashboard": {
+			"title": "Un panel para todo",
+			"description": "Sigue cuentas, previsualiza mensajes en tiempo real y detecta notificaciones que fallan desde cualquier dispositivo.",
+			"active": "Activa",
+			"notPosting": "No publica",
+			"open": "Abrir el panel",
+			"how": "Cómo funciona"
+		},
+		"messages": {
+			"posted": "{name} acaba de publicar {title}",
+			"newVideo": "¡{name} acaba de publicar un vídeo nuevo!",
+			"newVideoParty": "{name} acaba de publicar un vídeo nuevo 🎉",
+			"live": "¡{name} acaba de empezar un directo en Twitch!",
+			"playing": "Jugando a {game}"
+		}
+	}
+}

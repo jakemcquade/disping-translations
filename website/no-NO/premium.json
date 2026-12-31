@@ -1,0 +1,132 @@
+{
+	"description": "Alt som får varslene til å fungere, er gratis. Premium gir voksende servere mer plass, X-varsler og en bot som ser ut som en del av fellesskapet ditt.",
+	"free": {
+		"add": "Legg til Disping",
+		"note": "Gratis på alle servere du legger til."
+	},
+	"trialNote": "14 dager gratis.",
+	"discord": "Eller abonner i Discord",
+	"perksLabel": "Dette gir Premium",
+	"perks": {
+		"x": {
+			"title": "X-varsler",
+			"desc": "Opptil 12 X-kontoer. Bare Premium i betaperioden."
+		},
+		"identity": {
+			"title": "Din egen bot",
+			"desc": "Serverens navn, avatar og bio på hvert innlegg."
+		},
+		"accounts": {
+			"title": "5× så mange kontoer",
+			"desc": "64 per plattform i stedet for 12, på begge serverne."
+		},
+		"checks": {
+			"title": "Raskere sjekker",
+			"desc": "TikTok, Kick, Rumble og Mastodon omtrent hvert minutt."
+		}
+	},
+	"lists": {
+		"free": {
+			"accounts": "12 kontoer per plattform",
+			"realtime": "YouTube og Twitch i sanntid",
+			"custom": "Egne meldinger og embeds",
+			"threads": "Tråder og live-arrangementer"
+		},
+		"premium": {
+			"everything": "Alt i Free, på 2 servere",
+			"accounts": "64 kontoer per plattform",
+			"x": "12 X-kontoer per server (beta)",
+			"identity": "Eget botnavn, avatar og bio",
+			"webhooks": "Egne webhooks og kryssposting"
+		},
+		"pro": {
+			"everything": "Alt i Premium, på 4 servere",
+			"accounts": "200 kontoer per plattform",
+			"x": "25 X-kontoer per server (beta)",
+			"identity": "Eget botnavn, avatar og bio",
+			"webhooks": "Egne webhooks og kryssposting"
+		}
+	},
+	"compare": {
+		"title": "Sammenlign abonnementer",
+		"feature": "Funksjon",
+		"included": "Inkludert",
+		"notIncluded": "Ikke inkludert",
+		"any": "Ubegrenset",
+		"inTurn": "Etter tur",
+		"accounts": "{count} kontoer",
+		"rows": {
+			"servers": "Servere inkludert",
+			"checks": "TikTok, Kick, Rumble og Mastodon sjekkes omtrent hvert minutt",
+			"x": "X-varsler (beta)",
+			"accounts": "Fulgte kontoer per plattform",
+			"identity": "Eget botnavn, avatar og bio",
+			"webhooks": "Egne webhooks",
+			"crosspost": "Kryssposting til servere som følger",
+			"test": "Testmeldinger uten å stemme på top.gg",
+			"realtime": "YouTube- og Twitch-varsler i sanntid",
+			"filter": "Filter for videoer, strømmer og Shorts",
+			"custom": "Egne meldinger, embeds og tagger",
+			"updates": "Meldinger oppdateres når et innlegg endres",
+			"threads": "Tråder og live-arrangementer"
+		}
+	},
+	"faq": {
+		"title": "Ofte stilte spørsmål",
+		"more": "Alle detaljer står i {link}.",
+		"docs": "Premium-dokumentasjonen",
+		"servers": {
+			"q": "Hvor mange servere dekker Premium?",
+			"a": "To med Premium, fire med Pro. Når du har abonnert, velger du Aktiver Premium på en server i kontrollpanelet. Du kan flytte Premium mellom servere når som helst."
+		},
+		"trial": {
+			"q": "Finnes det en gratis prøveperiode?",
+			"a": "Ja. Abonnement med kort starter med 14 dager gratis, én gang per person. Du belastes ikke før prøveperioden er over, og du kan si opp når som helst før det under Administrer fakturering. I prøveperioden er X begrenset til 3 kontoer per server; alle 12 låses opp etter første betaling."
+		},
+		"pay": {
+			"q": "Hvordan betaler jeg?",
+			"a": "Abonner her med kort via Stripe, månedlig eller årlig (spar 20 %), eller månedlig i Discord. Premium inkluderer to servere og Pro fire. Et kortabonnement administrerer du under Administrer fakturering i kontrollpanelet, og et Discord-abonnement i Discord-innstillingene."
+		},
+		"cancel": {
+			"q": "Hva skjer hvis jeg sier opp?",
+			"a": "Varslene fortsetter å fungere. Grensen går tilbake til 12 kontoer per plattform, eksisterende kontoer over grensen fortsetter å poste, og den egne identiteten fjernes, men lagres i tilfelle du fornyer. Krysspostingen stopper, webhooks du allerede har satt opp fortsetter å fungere, og X-varsler settes på pause til du fornyer."
+		},
+		"accounts": {
+			"q": "Hvor mange kontoer kan jeg følge?",
+			"a": "Gratisservere kan følge 12 kontoer per plattform, Premium-servere 64 og Pro-servere 200. X koster penger i betaperioden, med opptil 12 kontoer per server på Premium og 25 på Pro."
+		},
+		"x": {
+			"q": "Hvorfor er X bare for Premium?",
+			"a": "Disping lages og drives av én student. I motsetning til de andre plattformene tar X betalt for hvert innlegg Disping leser, så Premium dekker den kostnaden i betaperioden. Et gratisnivå kommer når nok servere støtter det."
+		},
+		"speed": {
+			"q": "Får gratisservere tregere varsler?",
+			"a": "YouTube og Twitch er i sanntid for alle servere. TikTok, Kick, Rumble og Mastodon sjekkes etter tur på gratisservere, og omtrent hvert minutt på Premium-servere."
+		}
+	},
+	"cta": {
+		"title": "Prøv Premium gratis i 14 dager",
+		"description": "Deretter fra {price}/måned ved årlig betaling, for 2 servere. Ingen kostnad hvis du sier opp før prøveperioden er over."
+	},
+	"plans": {
+		"period": "Faktureringsperiode",
+		"monthly": "Månedlig",
+		"yearly": "Årlig",
+		"save": "Spar 20 %",
+		"perMonth": "/ måned",
+		"billedYearly": "{price} per år {full}",
+		"billedMonthly": "Faktureres månedlig",
+		"sale": "50 % rabatt med {code}",
+		"noCard": "Ingen kort nødvendig",
+		"popular": "Mest populær",
+		"proNote": "14 dager gratis. Si opp når som helst.",
+		"free": "Free",
+		"premium": "Premium",
+		"pro": "Pro"
+	},
+	"checkout": {
+		"start": "Start 14 dagers gratis prøveperiode",
+		"opening": "Åpner betaling...",
+		"failed": "Kunne ikke starte betalingen. Prøv igjen."
+	}
+}

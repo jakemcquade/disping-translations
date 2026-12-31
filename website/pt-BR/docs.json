@@ -1,0 +1,113 @@
+{
+	"ui": {
+		"title": "Documentação do Disping",
+		"metaTitle": "{page} | Documentação do Disping",
+		"crumb": "Documentação /",
+		"menu": "Menu",
+		"navLabel": "Documentação",
+		"search": "Buscar na documentação",
+		"searchFailed": "A busca está indisponível no momento.",
+		"searchHint": "Digite para buscar páginas, tags e configurações.",
+		"loading": "Carregando…",
+		"noResults": "Nenhum resultado para “{query}”.",
+		"pager": "Página anterior e próxima",
+		"previous": "Anterior",
+		"next": "Próxima",
+		"onThisPage": "Nesta página",
+		"lastUpdated": "Atualizado em {date}",
+		"untranslated": "Esta página ainda não foi traduzida, por isso aparece em inglês."
+	},
+	"sections": {
+		"getting-started": "Primeiros passos",
+		"notifications": "Notificações",
+		"platforms": "Plataformas",
+		"premium": "Premium",
+		"reference": "Referência"
+	},
+	"pages": {
+		"index": {
+			"name": "Início",
+			"description": "O Disping posta notificações no Discord sobre novos envios, lives e posts do YouTube, Twitch, TikTok, Kick, X, Bluesky, Rumble e Mastodon. Comece aqui para configurá-lo."
+		},
+		"getting-started/invite": {
+			"name": "Convidar o Disping",
+			"description": "Como adicionar o Disping a um servidor do Discord e de quais permissões ele precisa."
+		},
+		"getting-started/dashboard": {
+			"name": "O painel",
+			"description": "Como entrar no painel do Disping e se orientar nele."
+		},
+		"notifications": {
+			"name": "Acompanhar uma conta",
+			"description": "Como acompanhar uma conta, escolher canal e cargo, enviar uma mensagem de teste e parar de acompanhar."
+		},
+		"notifications/messages": {
+			"name": "Mensagens personalizadas",
+			"description": "Como escrever uma mensagem de notificação personalizada, e a lista completa de tags de cada plataforma."
+		},
+		"notifications/embeds": {
+			"name": "Embeds",
+			"description": "Como configurar o embed da notificação: autor, título, descrição, cor e botão."
+		},
+		"notifications/advanced": {
+			"name": "Opções avançadas",
+			"description": "Tópicos e eventos ao vivo nas notificações do Disping, e as permissões necessárias."
+		},
+		"notifications/webhooks": {
+			"name": "Webhooks personalizados",
+			"description": "Como enviar as notificações de uma conta por um webhook do Discord com nome e avatar próprios."
+		},
+		"platforms/youtube": {
+			"name": "YouTube",
+			"description": "Acompanhar canais do YouTube com o Disping: formatos aceitos, o que dispara uma notificação e tags disponíveis."
+		},
+		"platforms/twitch": {
+			"name": "Twitch",
+			"description": "Acompanhar streamers da Twitch com o Disping: formatos aceitos, o que dispara uma notificação e tags disponíveis."
+		},
+		"platforms/tiktok": {
+			"name": "TikTok",
+			"description": "Acompanhar criadores do TikTok com o Disping: formatos aceitos, o que dispara uma notificação e tags disponíveis."
+		},
+		"platforms/kick": {
+			"name": "Kick",
+			"description": "Acompanhar streamers da Kick com o Disping: formatos aceitos, o que dispara uma notificação e tags disponíveis."
+		},
+		"platforms/x": {
+			"name": "X (Twitter)",
+			"description": "Acompanhar contas do X (Twitter) com o Disping: disponibilidade no Premium, formatos aceitos, o que dispara uma notificação e tags disponíveis."
+		},
+		"platforms/bluesky": {
+			"name": "Bluesky",
+			"description": "Acompanhar contas do Bluesky com o Disping: formatos aceitos, o que dispara uma notificação e tags disponíveis."
+		},
+		"platforms/rumble": {
+			"name": "Rumble",
+			"description": "Acompanhar canais do Rumble com o Disping: formatos aceitos, o que dispara uma notificação e tags disponíveis."
+		},
+		"platforms/mastodon": {
+			"name": "Mastodon",
+			"description": "Acompanhar contas do Mastodon com o Disping: formatos aceitos, o que dispara uma notificação e tags disponíveis."
+		},
+		"premium": {
+			"name": "Disping Premium",
+			"description": "O que o Disping Premium e o Pro incluem, preços, o teste grátis, como ativar em um servidor e o que acontece quando termina."
+		},
+		"custom-identity": {
+			"name": "Identidade personalizada",
+			"description": "Dê ao Disping nome, avatar e bio próprios no seu servidor."
+		},
+		"commands": {
+			"name": "Comandos de barra",
+			"description": "Os comandos de barra que o Disping oferece no Discord."
+		},
+		"troubleshooting": {
+			"name": "Solução de problemas",
+			"description": "Causas e soluções de problemas comuns do Disping, como notificações que não chegam."
+		},
+		"faq": {
+			"name": "Perguntas frequentes",
+			"description": "Respostas curtas para perguntas comuns sobre o Disping."
+		}
+	}
+}

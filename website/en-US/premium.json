@@ -1,0 +1,99 @@
+{
+	"description": "Everything that makes notifications work is free. Premium gives growing servers more room, X notifications and a bot that looks like part of your community.",
+	"free": {
+		"add": "Add Disping",
+		"note": "Free on every server you add."
+	},
+	"trialNote": "14 days free.",
+	"discord": "Or subscribe in Discord",
+	"perksLabel": "What Premium adds",
+	"perks": {
+		"x": { "title": "X notifications", "desc": "Up to 12 X accounts. Premium-only in beta." },
+		"identity": { "title": "Your own bot", "desc": "Your server's name, avatar and bio on every post." },
+		"accounts": { "title": "5× the accounts", "desc": "64 per platform instead of 12, on both servers." },
+		"checks": { "title": "Faster checks", "desc": "TikTok, Kick, Rumble and Mastodon about every minute." }
+	},
+	"lists": {
+		"free": {
+			"accounts": "12 accounts per platform",
+			"realtime": "Real-time YouTube and Twitch",
+			"custom": "Custom messages and embeds",
+			"threads": "Threads and live events"
+		},
+		"premium": {
+			"everything": "Everything in Free, on 2 servers",
+			"accounts": "64 accounts per platform",
+			"x": "12 X accounts per server (beta)",
+			"identity": "Custom bot name, avatar and bio",
+			"webhooks": "Custom webhooks and crossposting"
+		},
+		"pro": {
+			"everything": "Everything in Premium, on 4 servers",
+			"accounts": "200 accounts per platform",
+			"x": "25 X accounts per server (beta)",
+			"identity": "Custom bot name, avatar and bio",
+			"webhooks": "Custom webhooks and crossposting"
+		}
+	},
+	"compare": {
+		"title": "Compare plans",
+		"feature": "Feature",
+		"included": "Included",
+		"notIncluded": "Not included",
+		"any": "Any",
+		"inTurn": "In turn",
+		"accounts": "{count} accounts",
+		"rows": {
+			"servers": "Servers included",
+			"checks": "TikTok, Kick, Rumble and Mastodon checked about every minute",
+			"x": "X notifications (beta)",
+			"accounts": "Tracked accounts per platform",
+			"identity": "Custom bot name, avatar and bio",
+			"webhooks": "Custom webhooks",
+			"crosspost": "Crossposting to following servers",
+			"test": "Test messages without voting on top.gg",
+			"realtime": "Real-time YouTube and Twitch notifications",
+			"filter": "Videos, live streams and Shorts filter",
+			"custom": "Custom messages, embeds and tags",
+			"updates": "Messages update when a post changes",
+			"threads": "Threads and live events"
+		}
+	},
+	"faq": {
+		"title": "Frequently Asked Questions",
+		"more": "Full details are in the {link}.",
+		"docs": "Premium docs",
+		"servers": { "q": "How many servers does Premium cover?", "a": "Two with Premium, four with Pro. After subscribing, choose Enable Premium on a server in your dashboard. You can move Premium between servers at any time." },
+		"trial": { "q": "Is there a free trial?", "a": "Yes. Subscribing by card starts with 14 days free, once per person. You won't be charged until the trial ends, and you can cancel any time before then from Manage billing. During the trial, X is limited to 3 accounts per server; all 12 unlock after the first payment." },
+		"pay": { "q": "How do I pay?", "a": "Subscribe here by card through Stripe, monthly or yearly (save 20%), or monthly in Discord. Premium includes two servers and Pro four. Manage a card subscription from Manage billing in your dashboard, and a Discord one in your Discord settings." },
+		"cancel": { "q": "What happens if I cancel?", "a": "Notifications keep working. The limit goes back to 12 accounts per platform, existing accounts above that keep posting, and the custom identity is removed but saved in case you renew. Crossposting stops, webhooks you already set up keep working, and X notifications pause until you renew." },
+		"accounts": { "q": "How many accounts can I track?", "a": "Free servers can track 12 accounts per platform, Premium servers 64 and Pro servers 200. X is paid-only while it is in beta, with up to 12 accounts per server on Premium and 25 on Pro." },
+		"x": { "q": "Why is X Premium-only?", "a": "Disping is built and run by one college student. Unlike the other platforms, X charges for every post Disping reads, so Premium covers that cost during the beta. A free tier will follow once enough servers are supporting it." },
+		"speed": { "q": "Do free servers get slower notifications?", "a": "YouTube and Twitch are real-time for every server. TikTok, Kick, Rumble and Mastodon are checked in turn on free servers, and about every minute on Premium servers." }
+	},
+	"cta": {
+		"title": "Try Premium free for 14 days",
+		"description": "Then from {price}/month billed yearly, for 2 servers. No charge if you cancel before the trial ends."
+	},
+	"plans": {
+		"period": "Billing period",
+		"monthly": "Monthly",
+		"yearly": "Yearly",
+		"save": "Save 20%",
+		"perMonth": "/ month",
+		"billedYearly": "Billed {price} yearly {full}",
+		"billedMonthly": "Billed monthly",
+		"sale": "50% off with {code}",
+		"noCard": "No card needed",
+		"popular": "Most popular",
+		"proNote": "14 days free. Cancel any time.",
+		"free": "Free",
+		"premium": "Premium",
+		"pro": "Pro"
+	},
+	"checkout": {
+		"start": "Start 14-day free trial",
+		"opening": "Opening checkout...",
+		"failed": "Couldn't start checkout. Please try again."
+	}
+}

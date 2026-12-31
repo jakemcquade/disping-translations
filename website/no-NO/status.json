@@ -1,0 +1,29 @@
+{
+	"title": "Disping-status",
+	"refresh": "Oppdater",
+	"main": "Hovedsystem",
+	"website": "Nettsted",
+	"error": "Det oppstod en feil under lasting.",
+	"poweredBy": "Drevet av {provider}",
+	"daysAgo": "For {count} dager siden",
+	"today": "I dag",
+	"downtime": "{day} – Nedetid: {duration}",
+	"noData": "Ingen data",
+	"heading": {
+		"UP": "I drift",
+		"PARTIAL": "Delvis nedetid",
+		"DOWN": "Frakoblet",
+		"MAINTENANCE": "Vedlikehold",
+		"UNKNOWN": "Ukjent"
+	},
+	"relays": {
+		"title": "TikTok-releer",
+		"description": "Disping fordeler TikTok-sjekker på disse serverne. Hvis én tar pause eller er frakoblet, blir TikTok-varsler bare tregere.",
+		"operational": "I drift",
+		"degraded": "Tar pause",
+		"down": "Frakoblet",
+		"history": "{name} de siste 24 timene",
+		"hoursAgo": "For {count} t siden",
+		"now": "Nå"
+	}
+}
